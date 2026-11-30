@@ -41,7 +41,7 @@
       "Samples": 108,
       "Tissue_samples": 108,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8499,
+      "UniProt_proteins": 8505,
       "Ensembl_proteins": 8510,
       "PMID": "32529193",
       "Source": "PDC000110_summary.csv"
@@ -67,7 +67,7 @@
       "Samples": 197,
       "Tissue_samples": 197,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 7401,
+      "UniProt_proteins": 7403,
       "Ensembl_proteins": 7414,
       "PMID": "31031003",
       "Source": "PDC000116_summary.csv"
@@ -93,7 +93,7 @@
       "Samples": 103,
       "Tissue_samples": 103,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8802,
+      "UniProt_proteins": 8805,
       "Ensembl_proteins": 8811,
       "PMID": "32529193",
       "Source": "PDC000118_summary.csv"
@@ -119,7 +119,7 @@
       "Samples": 151,
       "Tissue_samples": 153,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10465,
+      "UniProt_proteins": 10476,
       "Ensembl_proteins": 10486,
       "PMID": "33212010",
       "Source": "PDC000120_summary.csv"
@@ -145,7 +145,7 @@
       "Samples": 153,
       "Tissue_samples": 153,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10740,
+      "UniProt_proteins": 10751,
       "Ensembl_proteins": 10760,
       "PMID": "32059776",
       "Source": "PDC000125_summary.csv"
@@ -171,7 +171,7 @@
       "Samples": 194,
       "Tissue_samples": 194,
       "Cell_line_samples": 5,
-      "UniProt_proteins": 9940,
+      "UniProt_proteins": 9948,
       "Ensembl_proteins": 9960,
       "PMID": "31675502",
       "Source": "PDC000127_summary.csv"
@@ -197,7 +197,7 @@
       "Samples": 215,
       "Tissue_samples": 215,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11000,
+      "UniProt_proteins": 11011,
       "Ensembl_proteins": 11022,
       "PMID": "40749670",
       "Source": "PDC000153_summary.csv"
@@ -223,7 +223,7 @@
       "Samples": 223,
       "Tissue_samples": 230,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 7144,
+      "UniProt_proteins": 7145,
       "Ensembl_proteins": 7152,
       "PMID": "33242424",
       "Source": "PDC000180_summary.csv"
@@ -249,7 +249,7 @@
       "Samples": 330,
       "Tissue_samples": 330,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10224,
+      "UniProt_proteins": 10231,
       "Ensembl_proteins": 10242,
       "PMID": "31585088",
       "Source": "PDC000198_summary.csv"
@@ -275,7 +275,7 @@
       "Samples": 110,
       "Tissue_samples": 110,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10943,
+      "UniProt_proteins": 10957,
       "Ensembl_proteins": 10968,
       "PMID": "33577785",
       "Source": "PDC000204_summary.csv"
@@ -301,7 +301,7 @@
       "Samples": 432,
       "Tissue_samples": 432,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11183,
+      "UniProt_proteins": 11191,
       "Ensembl_proteins": 11200,
       "PMID": "40749670",
       "Source": "PDC000219_summary.csv"
@@ -327,7 +327,7 @@
       "Samples": 185,
       "Tissue_samples": 185,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10227,
+      "UniProt_proteins": 10234,
       "Ensembl_proteins": 10244,
       "PMID": "33417831",
       "Source": "PDC000221_summary.csv"
@@ -353,7 +353,7 @@
       "Samples": 212,
       "Tissue_samples": 212,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11453,
+      "UniProt_proteins": 11464,
       "Ensembl_proteins": 11476,
       "PMID": "34358469",
       "Source": "PDC000234_summary.csv"
@@ -379,7 +379,7 @@
       "Samples": 153,
       "Tissue_samples": 153,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10476,
+      "UniProt_proteins": 10500,
       "Ensembl_proteins": 10496,
       "PMID": "36550235",
       "Source": "PDC000248_summary.csv"
@@ -405,7 +405,7 @@
       "Samples": 216,
       "Tissue_samples": 216,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10088,
+      "UniProt_proteins": 10099,
       "Ensembl_proteins": 10109,
       "PMID": "34534465",
       "Source": "PDC000270_summary.csv"
@@ -431,7 +431,7 @@
       "Samples": 9,
       "Tissue_samples": 0,
       "Cell_line_samples": 9,
-      "UniProt_proteins": 5704,
+      "UniProt_proteins": 5705,
       "Ensembl_proteins": 5712,
       "PMID": "29718670",
       "Source": "PDC000295_summary.csv"
@@ -457,7 +457,7 @@
       "Samples": 40,
       "Tissue_samples": 0,
       "Cell_line_samples": 40,
-      "UniProt_proteins": 6549,
+      "UniProt_proteins": 6553,
       "Ensembl_proteins": 6557,
       "PMID": "34171263",
       "Source": "PDC000315_summary.csv"
@@ -483,7 +483,7 @@
       "Samples": 30,
       "Tissue_samples": 0,
       "Cell_line_samples": 30,
-      "UniProt_proteins": 6919,
+      "UniProt_proteins": 6923,
       "Ensembl_proteins": 6927,
       "PMID": "34171263",
       "Source": "PDC000316_summary.csv"
@@ -509,7 +509,7 @@
       "Samples": 20,
       "Tissue_samples": 0,
       "Cell_line_samples": 20,
-      "UniProt_proteins": 6187,
+      "UniProt_proteins": 6191,
       "Ensembl_proteins": 6194,
       "PMID": "34171263",
       "Source": "PDC000317_summary.csv"
@@ -535,7 +535,7 @@
       "Samples": 35,
       "Tissue_samples": 35,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8824,
+      "UniProt_proteins": 8828,
       "Ensembl_proteins": 8838,
       "PMID": "31988290",
       "Source": "PDC000325_summary.csv"
@@ -561,7 +561,7 @@
       "Samples": 150,
       "Tissue_samples": 150,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11358,
+      "UniProt_proteins": 11372,
       "Ensembl_proteins": 11396,
       "PMID": "40087745",
       "Source": "PDC000342_summary.csv"
@@ -587,7 +587,7 @@
       "Samples": 208,
       "Tissue_samples": 208,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8251,
+      "UniProt_proteins": 8258,
       "Ensembl_proteins": 8275,
       "PMID": "36898552",
       "Source": "PDC000356_summary.csv"
@@ -613,7 +613,7 @@
       "Samples": 20,
       "Tissue_samples": 20,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 6727,
+      "UniProt_proteins": 6730,
       "Ensembl_proteins": 6735,
       "PMID": "37541199",
       "Source": "PDC000358_summary.csv"
@@ -639,7 +639,7 @@
       "Samples": 168,
       "Tissue_samples": 168,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 9213,
+      "UniProt_proteins": 9222,
       "Ensembl_proteins": 9230,
       "PMID": "37541199",
       "Source": "PDC000360_summary.csv"
@@ -665,7 +665,7 @@
       "Samples": 72,
       "Tissue_samples": 72,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8064,
+      "UniProt_proteins": 8068,
       "Ensembl_proteins": 8078,
       "PMID": "37541199",
       "Source": "PDC000362_summary.csv"
@@ -691,7 +691,7 @@
       "Samples": 27,
       "Tissue_samples": 27,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 7392,
+      "UniProt_proteins": 7398,
       "Ensembl_proteins": 7409,
       "PMID": "36266629",
       "Source": "PDC000393_summary.csv"
@@ -717,7 +717,7 @@
       "Samples": 16,
       "Tissue_samples": 16,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 7002,
+      "UniProt_proteins": 7007,
       "Ensembl_proteins": 7010,
       "PMID": "35896960",
       "Source": "PDC000398_summary.csv"
@@ -743,7 +743,7 @@
       "Samples": 16,
       "Tissue_samples": 16,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 6472,
+      "UniProt_proteins": 6474,
       "Ensembl_proteins": 6481,
       "PMID": "35896960",
       "Source": "PDC000400_summary.csv"
@@ -769,7 +769,7 @@
       "Samples": 20,
       "Tissue_samples": 20,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 6325,
+      "UniProt_proteins": 6329,
       "Ensembl_proteins": 6333,
       "PMID": "35896960",
       "Source": "PDC000402_summary.csv"
@@ -795,7 +795,7 @@
       "Samples": 72,
       "Tissue_samples": 72,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8826,
+      "UniProt_proteins": 8832,
       "Ensembl_proteins": 8841,
       "PMID": "36001024",
       "Source": "PDC000408_summary.csv"
@@ -821,7 +821,7 @@
       "Samples": 100,
       "Tissue_samples": 100,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8991,
+      "UniProt_proteins": 8997,
       "Ensembl_proteins": 9005,
       "PMID": "36384096",
       "Source": "PDC000434_summary.csv"
@@ -847,7 +847,7 @@
       "Samples": 160,
       "Tissue_samples": 160,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10906,
+      "UniProt_proteins": 10919,
       "Ensembl_proteins": 10924,
       "PMID": "37567170",
       "Source": "PDC000439_summary.csv"
@@ -873,7 +873,7 @@
       "Samples": 149,
       "Tissue_samples": 149,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11126,
+      "UniProt_proteins": 11141,
       "Ensembl_proteins": 11150,
       "PMID": "38981438",
       "Source": "PDC000446_summary.csv"
@@ -899,7 +899,7 @@
       "Samples": 68,
       "Tissue_samples": 68,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 8298,
+      "UniProt_proteins": 8305,
       "Ensembl_proteins": 8314,
       "PMID": "38703764",
       "Source": "PDC000464_summary.csv"
@@ -925,7 +925,7 @@
       "Samples": 186,
       "Tissue_samples": 186,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 9112,
+      "UniProt_proteins": 9124,
       "Ensembl_proteins": 9138,
       "PMID": "38232702",
       "Source": "PDC000477_summary.csv"
@@ -951,7 +951,7 @@
       "Samples": 235,
       "Tissue_samples": 235,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11371,
+      "UniProt_proteins": 11384,
       "Ensembl_proteins": 11407,
       "PMID": "40749670",
       "Source": "PDC000489_summary.csv"
@@ -977,7 +977,7 @@
       "Samples": 221,
       "Tissue_samples": 221,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11276,
+      "UniProt_proteins": 11292,
       "Ensembl_proteins": 11313,
       "PMID": "38215747",
       "Source": "PDC000514_summary.csv"
@@ -1003,7 +1003,7 @@
       "Samples": 448,
       "Tissue_samples": 448,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11824,
+      "UniProt_proteins": 11844,
       "Ensembl_proteins": 11867,
       "PMID": "39842500",
       "Source": "PDC000519_summary.csv"
@@ -1029,7 +1029,7 @@
       "Samples": 248,
       "Tissue_samples": 248,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 11677,
+      "UniProt_proteins": 11694,
       "Ensembl_proteins": 11712,
       "PMID": "40749670",
       "Source": "PDC000563_summary.csv"
@@ -1055,7 +1055,7 @@
       "Samples": 75,
       "Tissue_samples": 75,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 9157,
+      "UniProt_proteins": 9161,
       "Ensembl_proteins": 9180,
       "PMID": "40480221",
       "Source": "PDC000582_summary.csv"
@@ -1081,7 +1081,7 @@
       "Samples": 70,
       "Tissue_samples": 70,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 9502,
+      "UniProt_proteins": 9507,
       "Ensembl_proteins": 9527,
       "PMID": "38480868",
       "Source": "PDC000585_summary.csv"
@@ -1107,7 +1107,7 @@
       "Samples": 74,
       "Tissue_samples": 74,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10016,
+      "UniProt_proteins": 10028,
       "Ensembl_proteins": 10047,
       "PMID": "40185092",
       "Source": "PDC000588_summary.csv"
@@ -1133,7 +1133,7 @@
       "Samples": 230,
       "Tissue_samples": 230,
       "Cell_line_samples": 0,
-      "UniProt_proteins": 10776,
+      "UniProt_proteins": 10792,
       "Ensembl_proteins": 10812,
       "PMID": "40185092",
       "Source": "PDC000590_summary.csv"

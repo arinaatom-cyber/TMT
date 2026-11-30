@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Monitor human TMT in PRIDE, PDC, MassIVE, iProX · LLM abstract screening · large literature cohorts"/>
+  <meta name="description" content="Saved TMT Discovery scan, 2026-08-10; historical catalog of 123 records. Provisional screening findings require manual review."/>
   <title>Human Cancer-Associated TMT Proteome Atlas</title>
   <link rel="stylesheet" href="assets/theme.css"/>
-  <script src="assets/i18n.js?v=20261117-en" defer></script>
+  <script src="assets/i18n.js?v=20261130-discovery-review" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -27,18 +27,25 @@
   </div>
 </header>
 <main class="site-main">
+<aside class="note-box" aria-label="Historical scan and access notice">
+  <strong>Saved scan: 2026-08-10 — catalog at that time: 123 records.</strong>
+  Candidates are relative to that historical catalog; current membership has not been rechecked.
+  File listings and automated labels are provisional and require manual review.
+  <a href="../data/projects.csv">Current public curated catalog</a> · <a href="../index.html">Current organ map</a>.
+  Source workbook not exported. Project files on GitHub are private and require access.
+</aside>
 
 <div class="page-hero">
   <h1 data-i18n="portal_title">Human Cancer-Associated TMT Proteome Atlas</h1>
-  <p class="lead" data-i18n="portal_lead">Monitor human TMT in PRIDE, PDC, MassIVE, iProX · LLM abstract screening · large literature cohorts</p>
-  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Updated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok">3</span> <span class="meta-pill badge badge-ok" data-i18n="meta_candidates">candidates</span><span class="meta-pill badge badge-muted">123</span> <span class="meta-pill badge badge-muted" data-i18n="meta_atlas_ids">atlas IDs</span></div>
+  <p class="lead" data-i18n="portal_lead">Saved Discovery scan, 2026-08-10, based on the catalog of 123 records used then. Browse historical screening findings separately from the current organ map and catalog.</p>
+  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Scan snapshot dated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok">3</span> <span class="meta-pill badge badge-ok" data-i18n="meta_candidates">candidates</span><span class="meta-pill badge badge-muted">123</span> <span class="meta-pill badge badge-muted" data-i18n="meta_atlas_ids">catalog IDs at scan date</span></div>
 </div>
 <div class="page-content">
   <div class="card-grid">
     
     <div class="card">
       <h2 data-i18n="card_ai_title">AI keyword search</h2>
-      <p data-i18n="card_ai_desc">Search PRIDE, PDC, Europe PMC by atlas profile · LLM abstract screening</p>
+      <p data-i18n="card_ai_desc">Saved repository and literature screening; this interface does not run a new search.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="ai_search.html" data-i18n="card_open">Open</a>
         
@@ -47,7 +54,7 @@
     
     <div class="card">
       <h2 data-i18n="card_map_title">Interactive map</h2>
-      <p data-i18n="card_map_desc">TMT projects by organ · deep links ?organ= · read-only catalog</p>
+      <p data-i18n="card_map_desc">Current curated catalog by organ — separate from the historical Discovery snapshot.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="../index.html" target="_blank" rel="noopener" data-i18n="card_open">Open</a>
         
@@ -55,8 +62,8 @@
     </div>
     
     <div class="card">
-      <h2 data-i18n="card_discovery_title">Full Discovery analysis</h2>
-      <p data-i18n="card_discovery_desc">Unified table: new PXD/PDC · papers · cohorts · QC · data files</p>
+      <h2 data-i18n="card_discovery_title">Saved Discovery report</h2>
+      <p data-i18n="card_discovery_desc">Historical candidates, papers, cohort-related literature and file listings; manual review required.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="discovery.html" data-i18n="card_open">Open</a>
         
@@ -64,8 +71,8 @@
     </div>
     
     <div class="card">
-      <h2 data-i18n="card_atlas_title">Atlas profile</h2>
-      <p data-i18n="card_atlas_desc">Catalog stats: repositories, organs, diseases, TMT plexes</p>
+      <h2 data-i18n="card_atlas_title">Historical atlas profile</h2>
+      <p data-i18n="card_atlas_desc">Catalog statistics at the 2026-08-10 scan: 123 records, repositories, organs, diseases and TMT plexes.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="atlas.html" data-i18n="card_open">Open</a>
         
@@ -81,9 +88,9 @@
       </div>
     </div>
     <div class="card">
-      <h2 data-i18n="card_update_title">Update data</h2>
-      <p data-i18n="card_update_desc">Run: python run_discovery.py scan · publish · export for GitHub Pages</p>
-      <p class="muted"><code>python run_discovery.py scan</code></p>
+      <h2 data-i18n="card_update_title">Snapshot status</h2>
+      <p data-i18n="card_update_desc">This page displays saved results. No scan was rerun for this presentation update; no automatic refresh or execution schedule is implied.</p>
+      <p class="muted">This presentation update does not rerun screening or change the saved results.</p>
     </div>
   </div>
   <p class="note muted" style="margin-top:1rem">
@@ -93,11 +100,12 @@
 </div>
 </main>
 <footer class="footer">
-  <p data-i18n="footer_policy">Excel catalog is not published. Site shows new candidates, literature, and analysis only.</p>
+  <p data-i18n="footer_policy">Source workbook not exported; the curated catalog is public. Discovery is a saved scan from 2026-08-10, not a current catalog or a live monitoring service.</p>
   <p>
-    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener" data-i18n="footer_projects">tmt-projects</a> ·
+    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener" data-i18n="footer_projects">Project files (private GitHub; access required)</a> ·
     <a href="https://arinaatom-cyber.github.io/TMT/" target="_blank" rel="noopener" data-i18n="footer_live">Live (GitHub Pages)</a>
   </p>
 </footer>
 </body>
 </html>
+

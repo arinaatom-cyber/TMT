@@ -18,17 +18,19 @@ in‑app **project dossier** are marked ★.
 
 ## Cohort composition
 
+The map and Streamlit use cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. The definitions below describe intended units, not independently verified donor counts or units. Catalog-to-Summary differences remain unresolved; protein-count verification does not validate cohorts or donors.
+
 | Column | Description |
 |---|---|
-| `Total Samples` | Number of analysed specimens. ⚠️ Sometimes reflects TMT channels/files. ★ |
+| `Total Samples` | Biological profiles included in the project count under its documented inclusion rules; not the number of Result columns or unique donors. Technical/reference profiles may remain in Result without being counted here. ★ |
 | `preCancer` | Count of pre‑cancerous / dysplastic samples (if reported). |
-| `Case Cancer Untreated` | Cancer cases sampled before treatment. ★ |
-| `Case Cancer Treated` | Cancer cases sampled after/with treatment. ★ |
-| `Control Healthy` | Healthy/normal control samples. ★ |
-| `Healthy Treated` | Healthy samples under an intervention (rare). |
-| `Patients / donors` | Number of biological individuals (0 for cell‑line studies). ★ |
+| `Case Cancer Untreated` | Profiles assigned to the Atlas untreated-case category; not a count of people or proof of tumor origin for every model. ★ |
+| `Case Cancer Treated` | Profiles assigned to the Atlas treated-case category; interpret the actual intervention in the project metadata. ★ |
+| `Control Healthy` | Profiles assigned to the Atlas control category; not proof of non-tumor histology or healthy-donor origin. ★ |
+| `Healthy_treated` | Profiles assigned to the treated-control category; the label does not establish donor health. |
+| `Patients / donors` | Documented unique individuals contributing included biological profiles within a project; not channels, cell lines, or a deduplicated total across projects. Unknown is not automatically zero. ★ |
 | `Samples Original N` | Samples originally acquired. |
-| `Samples Used N` | Samples retained for the final analysis. ★ |
+| `Samples Used N` | Reported samples/profiles retained for analysis; check project-specific units and technical-profile exclusions before equating this with `Total Samples`. ★ |
 
 ## Biological annotation
 
@@ -62,7 +64,7 @@ in‑app **project dossier** are marked ★.
 |---|---|
 | `Platform MS (Unified)` | Mass spectrometer / platform. ★ |
 | `TMT Label (Unified)` | Normalised TMT label (e.g. `TMT 10-plex`, `TMTpro 16-plex`). ★ |
-| `Proteins Quantified` | Number of proteins quantified. ★ |
+| `Proteins Quantified` | Legacy field name for the production count of unique **base UniProt IDs**, using the first meaningful token of the first group. Includes IDs on rows without measurements; not a count of measured proteins or Result rows. See counting conventions below. ★ |
 | `TMT Channels Used` | Channel layout / sample‑to‑channel mapping. ★ |
 | `TMT Channels Comparison` | Comparison structure across channels. |
 | `TMT Additional Channels` | Bridge / reference channels. |
@@ -81,6 +83,14 @@ in‑app **project dossier** are marked ★.
 |---|---|
 | `Result Files` | Result file name(s) parsed for the protein index. ★ (GitHub results link) |
 
+### Counting conventions
+
+- **Measurement column:** one Result column for a specified metric, linked by `Column name` to Annotation. A single profile may have multiple columns, such as Log Ratio and Unshared Log Ratio.
+- **Profile and person:** identify profiles from the project sample/channel mapping, not from the number of metric columns. Use `Record role` and `Included in atlas sample count` where supplied; a technical profile can remain in Result without entering the biological count. One donor may contribute several profiles.
+- **Protein row and ID:** rows remain separate; the production headline count deduplicates accepted first-token IDs after collapsing isoform suffixes to **base** accessions. A **full** accession retains its suffix. Rows without measurements still contribute accepted IDs; the count is not restricted to numerically quantified rows.
+- **ID validation limit:** acceptance uses dictionary lookup first, then a fallback accession-pattern check. This is not fully validated human-only filtering and does not prove species, source-ID provenance, or biological uniqueness. A missing ID is not evidence that the protein is absent.
+- **Non-tumor and healthy:** adjacent non-tumor tissue, an uninduced engineered model, or a vehicle control does not by itself establish healthy-donor origin. Atlas count categories do not replace the actual material and intervention description.
+
 ---
 
 ### Normalisation rules applied by the app
@@ -91,3 +101,4 @@ in‑app **project dossier** are marked ★.
 - **Accession** — `IPX… (PXD…)` → `PXD…`.
 
 See `METHODS.md` for the full classification and QC logic.
+

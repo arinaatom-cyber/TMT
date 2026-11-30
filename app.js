@@ -134,7 +134,7 @@ const PASTEL_PAN='#d4c48a';
 const PASTEL_MIXED='#c4a8d4';
 const SYSTEMIC=new Set(['Bone_Marrow','Lymph_Node','Nerve',
   'Adipose_Tissue','Soft_Tissue','Multiple_Organs','Other','Muscle']);
-const FEMALE_ONLY=new Set(['Uterus','Ovary','Cervix','Breast']);
+const FEMALE_ONLY=new Set(['Uterus','Ovary','Cervix']);
 const MALE_ONLY=new Set(['Prostate','Testis']);
 const MAP_MODE='dual'; /* 'dual' | 'single' — set 'single' to restore one combined body */
 const MAP_HIDE_SIDEBAR=true; /* dual: hide left organ list (Nervous, Digestive, …) */
@@ -180,7 +180,7 @@ const I18N={
     uvpTitle:'Атлас TMT-протеомики человека',
     patients:'пациентов',samples:'образцов',patientsShort:'пациент.',samplesShort:'обр.',
     sumPatients:'Σ пациентов',sumSamples:'Σ образцов',
-    patSampHint:'Показаны поля каталога с применением proteomics_stats.json и pdc-summary-overrides.json. Нулевые значения и единицы учёта требуют сверки с аннотацией: это не проверенная сумма уникальных доноров или биообразцов.',
+    patSampHint:'Сообщённые значения общего каталога сайта и Streamlit; старые когортные подстановки отключены. Суммы не дедуплицированы; единицы учёта требуют проверки по аннотации, это не независимо подтверждённые числа доноров.',
     validWarn:'Проверьте фильтр или источник данных',validFilter:'Показано с фильтром',searchOrgan:'Поиск органа…',
     allDb:'Все базы',refresh:'Обновить',share:'Ссылка',legend:'Легенда · точки',
     legNormal:'Проекты non-tumor',legCancer:'Проекты tumor',legPan:'Несколько органов',legMixed:'Обе категории проектов',
@@ -195,7 +195,7 @@ const I18N={
     sortBy:'Сортировка',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Диагноз',
     projSearch:'Поиск в проектах…',updated:'Загружено в браузер',dataFromSheet:'Google Sheet (fallback)',dataFromBundle:'копия на сайте',
     linkCopied:'Ссылка скопирована',openSheet:'Каталог GitHub',
-    protSummary:'Белки в органе',protIndexHint:'Индекс в data/organ-proteome.json: белки из Result Files (tmt-projects), гены CPTAC/Ensembl сопоставлены с UniProt (GeneCards→Swiss-Prot, человек). Счётчики на карточках — из data/projects.csv.',
+    protSummary:'Белки в органе',protIndexHint:'data/organ-proteome.json — отдельно собранный исторический справочный индекс со своей датой сборки (поле built). В этой проверке индекс не пересобирался и не проверялся; это не новый пересчёт текущих 120 пакетов. Счётчики на карточках берутся отдельно из каталога.',
     sheetCountHint:'Proteins Quantified — из каталога data/projects.csv; для большинства проектов — UniProt из Atlas summary.',
     resultFile:'Result Files',geneIds:'гены',compareBy:'UniProt или ген',
     fromIndex:'записей индекса',inIndex:'записей индекса',showOrganProt:'Показать белки органа',
@@ -259,7 +259,7 @@ const I18N={
     uvpTitle:'Human TMT proteomics atlas',
     patients:'patients',samples:'samples',patientsShort:'pat.',samplesShort:'smp.',
     sumPatients:'Σ patients',sumSamples:'Σ samples',
-    patSampHint:'Catalog fields with proteomics_stats.json and pdc-summary-overrides.json applied. Check zero values and counting units against project annotations: these are not verified totals of unique donors or biological samples.',
+    patSampHint:'Reported values from the catalogue shared with Streamlit; legacy cohort overrides are disabled. Sums are not deduplicated. Check counting units against annotations; these are not independently validated donor totals.',
     validWarn:'Check filter or data source',validFilter:'Showing filtered set',searchOrgan:'Search organ…',
     allDb:'All databases',refresh:'Refresh',share:'Copy link',legend:'Legend · dots',
     legNormal:'Non-tumor projects',legCancer:'Tumor projects',legPan:'Multi-site',legMixed:'Both project categories',
@@ -274,7 +274,7 @@ const I18N={
     sortBy:'Sort',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Disease',
     projSearch:'Search projects…',updated:'Loaded in browser',dataFromSheet:'Google Sheet (fallback)',dataFromBundle:'site bundle',
     linkCopied:'Link copied',openSheet:'Catalog on GitHub',
-    protSummary:'Proteins in organ',protIndexHint:'Index in data/organ-proteome.json: proteins from tmt-projects Result Files; CPTAC/Ensembl genes mapped to UniProt (GeneCards→Swiss-Prot, human). Card counts from data/projects.csv.',
+    protSummary:'Proteins in organ',protIndexHint:'data/organ-proteome.json is a separately built legacy reference index with its own build date (built field). It was neither rebuilt nor verified in this review and is not a fresh recount of the current 120 packages. Card counts come separately from the catalog.',
     sheetCountHint:'Proteins Quantified — from data/projects.csv; for most projects this is unique UniProt from the Atlas summary.',
     resultFile:'Result Files',geneIds:'genes',compareBy:'UniProt or gene',
     fromIndex:'index records',inIndex:'index records',showOrganProt:'Show organ proteins',
@@ -356,12 +356,16 @@ function organSearchText(o){
   return [base,term?.label_en,term?.label_ru,ORGAN_LABELS.en?.[o],ORGAN_LABELS.ru?.[o]].filter(Boolean).join(' ').toLowerCase();
 }
 Object.assign(I18N.en, {
+  proteins:'UniProt base IDs',
+  sheetCountHint:'Catalog count of unique UniProt base IDs (isoform suffixes collapsed), not matrix rows or individual measurements. ID presence does not guarantee a quantified value in every sample; consult Result and Annotation.',
   noOrganMatches:'No projects for this category match the selected filters. Clear or change the filters.',
-  wholeOrganIndex:'Protein coverage of complete datasets in this category; not an organ-specific or sample-filtered proteome. Project filters do not narrow this category index.'
+  wholeOrganIndex:'The legacy index is not filtered to samples from the selected organ and does not establish an organ-specific measured proteome. Project filters do not narrow this category index.'
 });
 Object.assign(I18N.ru, {
+  proteins:'базовых ID UniProt',
+  sheetCountHint:'Число уникальных базовых ID UniProt в каталоге (суффиксы изоформ объединены), не число строк матрицы или отдельных измерений. Наличие ID не гарантирует количественного значения в каждом образце; см. Result и Annotation.',
   noOrganMatches:'Для этой категории нет проектов с выбранными фильтрами. Сбросьте или измените фильтры.',
-  wholeOrganIndex:'Белковое покрытие полных наборов данных этой категории; это не органоспецифичный протеом и не результат отбора образцов. Фильтры проектов не сужают этот индекс категории.'
+  wholeOrganIndex:'Исторический индекс не отфильтрован по образцам выбранного органа и не подтверждает измеренный органоспецифичный протеом. Фильтры проектов не сужают этот индекс категории.'
 });
 Object.assign(I18N.en, {"explore0":"Explore TMT Atlas","explore1":"Browse studies, discover candidates and access project data.","explore2":"Organ Map","explore3":"Explore studies by organ. View cohorts, study design, methods and limitations.","explore4":"Open Organ Map →","explore5":"Discovery","explore6":"Find candidate datasets and review screening results, data availability and sources.","explore7":"AI keyword search →","explore8":"Discovery results →","explore9":"QC report →","explore10":"Atlas profile →","explore11":"Candidates require review before inclusion.","explore12":"Data and downloads","explore13":"Project descriptions, protein data, sample annotations and archived releases.","explore14":"GitHub Projects →","explore15":"Zenodo archive →","explore16":"Data Dictionary →","explore17":"Show details","explore18":"Study description, file contents and limitations.","explore19":"Study metadata and dataset counts.","explore20":"Links between measurement columns, samples and experimental conditions.","explore21":"Protein identifiers and quantitative values.","explore22":"Available sample or donor information.","explore23":"Excel workbook","explore24":"Project tables in separate worksheets.","explore25":"Tables are provided as CSV and Excel files, often in a ZIP archive. Check the project README for the exact contents.","explore26":"GitHub access is required. Zenodo file access is restricted."});
 Object.assign(I18N.ru, {"explore0":"Исследуйте TMT Atlas","explore1":"Исследования, поиск кандидатов и данные проектов.","explore2":"Карта органов","explore3":"Просматривайте исследования по органам: когорты, дизайн, методы и ограничения.","explore4":"Открыть карту органов →","explore5":"Поиск кандидатов","explore6":"Находите наборы данных и просматривайте результаты отбора, доступность данных и источники.","explore7":"ИИ-поиск по ключевым словам →","explore8":"Результаты поиска →","explore9":"Отчёт контроля качества →","explore10":"Профиль атласа →","explore11":"Кандидаты требуют проверки перед включением.","explore12":"Данные и загрузки","explore13":"Описания проектов, белковые данные, аннотации образцов и архивные версии.","explore14":"Проекты на GitHub →","explore15":"Архив Zenodo →","explore16":"Словарь данных →","explore17":"Подробнее","explore18":"Описание исследования, содержимое файлов и ограничения.","explore19":"Метаданные исследования и счётчики набора данных.","explore20":"Связи между столбцами измерений, образцами и условиями эксперимента.","explore21":"Идентификаторы белков и количественные значения.","explore22":"Доступные сведения об образцах или донорах.","explore23":"Книга Excel","explore24":"Таблицы проекта на отдельных листах.","explore25":"Таблицы доступны в форматах CSV и Excel, часто в ZIP-архиве. Точный состав указан в README проекта.","explore26":"Для GitHub необходим доступ. Доступ к файлам Zenodo ограничен."});
@@ -1053,14 +1057,11 @@ function normalizeSampleType(raw){
    organ bucket so users can find them by browsing any organ. */
 const PAN_ORGAN_THRESHOLD=8;
 
-/* PDC counts from disk Atlas *_summary.csv (data/pdc-summary-overrides.json).
-   Prefer these over projects.csv when a matching Project ID exists. */
+/* Only the audited protein metric may override the shared catalogue.
+   Legacy cohort overrides are retained as historical files, not applied to the UI. */
 const PDC_OVERRIDES_URL='data/pdc-summary-overrides.json';
 const PDC_OVERRIDE_FIELDS=[
-  'Patients / donors','Total Samples','Samples Used N','Proteins Quantified',
-  'Organ','Disease','Sample Type','Control Healthy','Case Cancer Untreated',
-  'Case Cancer Treated','preCancer','Healthy_treated','PMID',
-  'Male','Female','Sex unknown','Male_patients','Female_patients','Sex_unknown'
+  'Proteins Quantified'
 ];
 let pdcOverrides={};
 
@@ -1171,26 +1172,7 @@ function applyProteomicsOverrides(rows){
     const o=PROTEOMICS_STATS.projects[pid];
     if(!o) return x;
     const y={...x};
-    if(o.Patients!=null) y['Patients / donors']=String(o.Patients);
-    if(o.Total_Samples!=null||o.Samples!=null){
-      const n=o.Total_Samples!=null?o.Total_Samples:o.Samples;
-      y['Total Samples']=String(n);
-      y['Samples Used N']=String(n);
-    }
-    if(o.preCancer!=null) y['preCancer']=String(o.preCancer);
-    if(o.Case_Cancer_Untreated!=null) y['Case Cancer Untreated']=String(o.Case_Cancer_Untreated);
-    if(o.Case_Cancer_Treated!=null) y['Case Cancer Treated']=String(o.Case_Cancer_Treated);
-    if(o.Control_Healthy!=null) y['Control Healthy']=String(o.Control_Healthy);
-    if(o.Healthy_treated!=null) y['Healthy_treated']=String(o.Healthy_treated);
     if(o.UniProt_proteins!=null) y['Proteins Quantified']=String(o.UniProt_proteins);
-    if(o.Organ) y['Organ']=o.Organ;
-    if(o.Disease) y['Disease']=o.Disease;
-    if(o.Biospecimen_type) y['Sample Type']=o.Biospecimen_type;
-    if(o.Male!=null) y['Male']=String(o.Male);
-    if(o.Female!=null) y['Female']=String(o.Female);
-    if(o.Sex_unknown!=null) y['Sex unknown']=String(o.Sex_unknown);
-    if(o.Tissue_samples!=null) y['Tissue samples']=String(o.Tissue_samples);
-    if(o.Cell_line_samples!=null) y['Cell line samples']=String(o.Cell_line_samples);
     y._proteomicsSource=o.Source||'proteomics_stats.json';
     return y;
   });
@@ -1386,13 +1368,17 @@ function mapAnatomyOrgans(){
   return Object.keys(ANATOMY).filter(mapOrganVisible);
 }
 
+function mapActivationAttrs(o){
+  return `role="button" tabindex="0" aria-label="${esc(organDisplayName(o))}" onmouseenter="st(event,'${o}')" onmouseleave="ht()"`;
+}
+
 function organGroup(o){
   if(!mapOrganVisible(o)) return '';
   const a=ANATOMY[o];
   const n=organCount(o);
   const ghost=n===0;
   const fill=ghost?'#9a9088':organColor(o);
-  const eh=ghost?'':`onclick="sel('${o}')" onmouseenter="st(event,'${o}')" onmouseleave="ht()"`;
+  const eh=ghost?'':mapActivationAttrs(o);
 
   if(a.emoji){
     const sz=a.size||28;
@@ -1456,7 +1442,8 @@ function projectCard(r){
   const pan=r.isPan?`<span class="status pan">${t('panBadge')}</span>`:'';
   const organs=r.organs.map(x=>organDisplayName(x)).join(', ');
   const tmt=r.tmt?`<span class="meta-pill">${esc(r.tmt)}</span>`:'';
-  const proteins=window.ProteinAtlas?.proteinBadgesHtml?.(r)||'';
+  const proteinBadges=window.ProteinAtlas?.proteinBadgesHtml?.(r)||'';
+  const proteins=proteinBadges?`<span title="${esc(t('sheetCountHint'))}">${proteinBadges}</span>`:'';
   const platform=r.platform?`<span class="meta-pill">${esc(r.platform.slice(0,28))}</span>`:'';
   const sexBits=[
     r.male!=null?`M ${r.male}`:'',
@@ -1516,14 +1503,14 @@ function projDossier(r){
   /* Selection rationale (mirrors the formal inclusion criteria in METHODS.md) */
   const crit=[L2('Человек','Human')];
   if(r.tmt) crit.push('TMT: '+r.tmt);
-  if(r.proteinCount) crit.push(`${r.proteinCount.toLocaleString()} ${L2('белков','proteins')}`);
+  if(r.proteinCount) crit.push(`${r.proteinCount.toLocaleString()} ${t('proteins')}`);
   crit.push(`${L2('категории материала','material categories')}: ${organs}`);
   if(r.st) crit.push(r.st);
   const critChips=crit.map(c=>`<span class="dos-chip">${esc(c)}</span>`).join('');
   /* Cohort composition */
   const cohort=[
-    fld(L2('Всего образцов','Total samples'),v('Total Samples')),
-    fld(L2('Пациенты / доноры','Patients / donors'),v('Patients / donors')),
+    fld(L2('Образцы по каталогу','Reported samples'),v('Total Samples')),
+    fld(L2('Пациенты / доноры по каталогу','Reported patients / donors'),v('Patients / donors')),
     fld(L2('Мужчины','Male'), (r.male!=null?String(r.male):v('Male')) || ''),
     fld(L2('Женщины','Female'), (r.female!=null?String(r.female):v('Female')) || ''),
     fld(L2('Пол не указан','Sex unknown'), (r.sexUnknown!=null?String(r.sexUnknown):v('Sex unknown')) || ''),
@@ -1542,7 +1529,7 @@ function projDossier(r){
     fld('FDR (%)',v('FDR (Unified %)')),
     fld(L2('База FASTA','FASTA database'),[v('FASTA (Unified)'),v('FASTA Year')].filter(Boolean).join(' · ')),
     fld(L2('Модификации','Modifications'),v('Modifications')),
-    fld(L2('Количественно определено белков','Proteins quantified'),v('Proteins Quantified'))
+    fld(`<span title="${esc(t('sheetCountHint'))}">${L2('Базовые ID UniProt (каталог)','UniProt base IDs (catalog)')}</span>`,v('Proteins Quantified'))
   ].join('');
   const sec=(title,html)=>html?`<div class="dos-section"><h4>${title}</h4>${html}</div>`:'';
   const findings=v('Main_Finding');
@@ -1565,7 +1552,7 @@ function projDossier(r){
        <a href="https://github.com/arinaatom-cyber/TMT/blob/main/METHODS.md" target="_blank" rel="noopener">METHODS.md</a>.</p>`)}
     ${sec(L('Материал и анатомический контекст','Material and anatomical context'),anatomicalContextHtml(r))}
     ${sec(L('Дизайн исследования','Study design'),design?`<p class="dos-text">${esc(design)}</p>`:'')}
-    ${sec(L('Что собрано · когорта','What was collected · cohort'),cohort?`<div class="dos-grid">${cohort}</div>`:'')}
+    ${sec(L('Что собрано · когорта','What was collected · cohort'),cohort?`<p class="dos-note">${L('Значения из общего каталога сайта и Streamlit. Старые когортные подстановки отключены. Числа доноров, единицы пола и категории профилей требуют сверки с исходной аннотацией; проверка белковых ID не подтверждает эти числа.','Values from the catalogue shared with Streamlit; legacy cohort overrides are disabled. Donor totals, sex-count units and profile categories require source-annotation review. The protein-ID audit does not validate these cohort totals.')}</p><div class="dos-grid">${cohort}</div>`:'')}
     ${sec(L('Ключевой вывод статьи','Main finding of the article'),findings?`<p class="dos-find">${esc(findings)}</p>`:'')}
     ${sec(L('Аннотация','Summary'),summary?`<p class="dos-text">${esc(summary)}</p>`:'')}
     ${sec(L('Методы · получение и количественная оценка','Methods · acquisition & quantification'),methods?`<div class="dos-grid">${methods}</div>`:'')}
@@ -1574,7 +1561,8 @@ function projDossier(r){
       `<div class="dos-links">
         ${projHref?`<a class="plink plink-db" href="${esc(projHref)}" target="_blank" rel="noopener"><span class="li">DB</span><span class="lt">${esc(r.db||'Database')}</span></a>`:''}
         ${pmHref?`<a class="plink plink-art" href="${esc(pmHref)}" target="_blank" rel="noopener"><span class="li">PMID</span><span class="lt">${esc(r.pmid)}</span></a>`:''}
-        <a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener"><span class="li">GH</span><span class="lt">${L('Файлы результатов','Result files')}</span></a>
+        <a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener"><span class="li">GH</span><span class="lt">${L('Файлы результатов · нужен доступ','Result files · access required')}</span></a>
+        <a class="plink" href="${esc(ghHref.replace('/tree/','/blob/')+'/README.md')}" target="_blank" rel="noopener">${L('Описание проекта · README','Project README')}</a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/projects.csv" target="_blank" rel="noopener"><span class="li">CSV</span><span class="lt">${L('Каталог CSV','Catalog CSV')}</span></a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/proteomics_stats.json" target="_blank" rel="noopener">proteomics_stats.json</a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/pdc-summary-overrides.json" target="_blank" rel="noopener">pdc-summary-overrides.json</a>
@@ -1672,7 +1660,7 @@ function organLabel(o, labelY){
   const badge=organBadgeColor(o);
   const dotR=Math.max(3.5, Math.min(9, 2.4+Math.sqrt(s.n)*0.65));
   const panTag=s.nPan?` · ${s.nPan} pan`:'';
-  const eh=`onclick="sel('${o}')" onmouseenter="st(event,'${o}')" onmouseleave="ht()"`;
+  const eh=mapActivationAttrs(o);
   const lead=`M ${ox} ${oy} L ${turnX} ${oy} L ${turnX} ${labelY} L ${lineEnd} ${labelY}`;
   const tx=labelX+(isL?14:-14);
   return `<g class="lbl-g" data-cb="${o}" opacity="0.95" ${eh}>
@@ -1880,9 +1868,19 @@ function bindMapClicks(){
   const bw=document.getElementById('bw');
   if(!bw||bw._mapBound) return;
   bw._mapBound=true;
+  const target=e=>e.target.closest('.organ-g[role="button"][data-o],.lbl-g[role="button"][data-cb]');
   bw.addEventListener('click',e=>{
-    const g=e.target.closest('.organ-g[data-o],.lbl-g[data-cb]');
+    const g=target(e);
     if(!g) return;
+    const o=g.dataset.o||g.dataset.cb;
+    if(o) sel(o);
+  });
+  bw.addEventListener('keydown',e=>{
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    const g=target(e);
+    if(!g) return;
+    e.preventDefault();
+    if(e.repeat) return;
     const o=g.dataset.o||g.dataset.cb;
     if(o) sel(o);
   });
@@ -2095,3 +2093,4 @@ window.getOrganRows=getOrganRows;
 window.uniqProjects=uniqProjects;
 
 window.getAtlasProject=pid=>D.find(r=>r.pid===pid);
+

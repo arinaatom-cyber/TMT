@@ -36,12 +36,15 @@ tr:nth-child(even) td{background:rgba(255,255,255,.02)}
 <header>
   <h1>Atlas data dictionary</h1>
   <p>Definitions for projects.csv, pack CSV/XLSX files (*_summary, *_annotation, *_result, patients/samples), and common cell labels. Original field names and definitions are shown in English.</p>
+  <p>Count measurement columns, biological profiles, and donors separately. The production headline protein count uses unique base UniProt IDs from the first meaningful token of the first group, including rows without measurements; it is not a quantified-only count.</p>
+  <p>The map and Streamlit display cohort fields as reported in projects.csv; donor units and counts are not independently verified. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. Protein-count verification does not validate donors or reconcile catalog-to-Summary differences.</p>
+  <p>ID acceptance uses dictionary lookup, then a fallback accession-pattern check. It does not establish human-only membership or source-ID provenance. Control categories do not prove healthy-donor origin. See the reader guide for counting conventions; this site revision does not update pack or dictionary workbooks.</p>
   <nav class="nav" aria-label="Downloads">
     <a href="./">← Organ map</a>
     <a href="data/Atlas_data_dictionary.csv" download>Download CSV</a>
     <a href="data/Atlas_projects_catalog_values.csv" download>Catalog values (CSV)</a>
     <a href="data/Atlas_reader_guide.md">Reader guide</a>
-    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener">Project files (GitHub)</a>
+    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener">Project files (GitHub; access required)</a>
   </nav>
 </header>
 <div class="toolbar">
@@ -101,3 +104,4 @@ if(localStorage.getItem('tmt-theme')==='light')document.documentElement.setAttri
 </script>
 </body>
 </html>
+

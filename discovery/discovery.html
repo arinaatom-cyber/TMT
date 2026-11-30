@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Monitor human TMT in PRIDE, PDC, MassIVE, iProX · LLM abstract screening · large literature cohorts"/>
+  <meta name="description" content="Saved TMT Discovery scan, 2026-08-10; historical catalog of 123 records. Provisional screening findings require manual review."/>
   <title>Human Cancer-Associated TMT Proteome Atlas</title>
   <link rel="stylesheet" href="assets/theme.css"/>
-  <script src="assets/i18n.js?v=20261117-en" defer></script>
+  <script src="assets/i18n.js?v=20261130-discovery-review" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -27,50 +27,54 @@
   </div>
 </header>
 <main class="site-main">
+<aside class="note-box" aria-label="Historical scan and access notice">
+  <strong>Saved scan: 2026-08-10 — catalog at that time: 123 records.</strong>
+  Candidates are relative to that historical catalog; current membership has not been rechecked.
+  File listings and automated labels are provisional and require manual review.
+  <a href="../data/projects.csv">Current public curated catalog</a> · <a href="../index.html">Current organ map</a>.
+  Source workbook not exported. Project files on GitHub are private and require access.
+</aside>
 
 <div class="page-hero">
-  <h1 data-i18n="disc_title">Discovery — full analysis</h1>
-  <p class="lead" data-i18n="disc_lead">New human TMT projects · semantic abstract screening · material QC · data availability</p>
-  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Updated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok" data-i18n="disc_catalog_hidden">catalog hidden</span><span class="meta-pill badge badge-muted">123</span> <span class="meta-pill badge badge-muted" data-i18n="disc_catalog_n"></span></div>
-</div><div class="kpi-grid"><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_new"></span></div><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_with_table"></span></div><div class="kpi"><span class="kpi-value">4</span><span class="kpi-label" data-i18n="kpi_papers_no_id"></span></div><div class="kpi"><span class="kpi-value">13</span><span class="kpi-label" data-i18n="kpi_cohorts"></span></div><div class="kpi"><span class="kpi-value">1</span><span class="kpi-label" data-i18n="kpi_pride"></span></div><div class="kpi"><span class="kpi-value">2</span><span class="kpi-label" data-i18n="kpi_pdc"></span></div></div>
+  <h1 data-i18n="disc_title">Discovery — saved scan</h1>
+  <p class="lead" data-i18n="disc_lead">Saved repository and literature screening, 2026-08-10. Candidates are relative to the catalog of 123 records used then; current inclusion has not been rechecked.</p>
+  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Scan snapshot dated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok" data-i18n="disc_catalog_hidden">source workbook not exported</span><span class="meta-pill badge badge-muted">123</span> <span class="meta-pill badge badge-muted" data-i18n="disc_catalog_n"></span></div>
+</div><div class="kpi-grid"><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_new">repository candidates at scan date</span></div><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_with_table">candidate file listings; unverified</span></div><div class="kpi"><span class="kpi-value">4</span><span class="kpi-label" data-i18n="kpi_papers_no_id"></span></div><div class="kpi"><span class="kpi-value">13</span><span class="kpi-label" data-i18n="kpi_cohorts"></span></div><div class="kpi"><span class="kpi-value">1</span><span class="kpi-label" data-i18n="kpi_pride"></span></div><div class="kpi"><span class="kpi-value">2</span><span class="kpi-label" data-i18n="kpi_pdc"></span></div></div>
 <div class="page-content page-content-wide">
   <section class="section" id="discovery">
     <div class="section-head"><h2 data-i18n="sec_unified_discovery"></h2><span class="section-count">20</span></div>
-    <p class="section-desc" data-i18n="sec_unified_discovery_desc"></p>
-    <div class="note" data-i18n="note_kpi_new_projects"></div>
-    <div class="note" data-i18n="note_unified_table"></div>
+    <p class="section-desc" data-i18n="sec_unified_discovery_desc">Saved project candidates, papers without an accession, and cohort-related literature. These are screening findings, not confirmed eligible datasets.</p>
+    <div class="note" data-i18n="note_kpi_new_projects">The 3 repository candidates were identified against the 123-record catalog used on 2026-08-10. The 20 table rows include projects and papers; they are not 20 new datasets. Current catalog membership requires a fresh comparison.</div>
+    <div class="note" data-i18n="note_unified_table">All 3 project candidates require manual review of file contents, protein-level measurements and sample mapping. Saved A–D tiers are rule-based priorities, not validation or calibrated probabilities. Reported N is auto-extracted from text: verify its unit and scope; it is not a verified donor count. Literature selection allowed N≥50 OR large-scale/multi-omics, so the 13 papers are not 13 confirmed large human TMT cohorts.</div>
     
 <section class="section methods-panel" id="methods">
-  <h2 class="section-title" data-i18n="sec_methods"></h2>
-  <p class="section-desc" data-i18n="sec_methods_desc"></p>
+  <h2 class="section-title" data-i18n="sec_methods">Historical scan policy and counters</h2>
+  <p class="section-desc" data-i18n="sec_methods_desc">Saved scan: 2026-08-10. The policy below comes from methods_manifest.json for that run, not universal Atlas inclusion rules. Counters have different or unspecified populations and must not be read as a sequential funnel.</p>
   <div class="methods-grid">
     <div class="methods-card">
-      <h3 data-i18n="methods_funnel"></h3>
+      <h3 data-i18n="methods_funnel">Independent scan counters</h3>
       <ul class="methods-stats">
-        <li>Raw repos (PRIDE+PDC): <b>85</b></li>
-        <li>Candidates: <b>3</b></li>
-        <li>Technical filtered: <b>166</b></li>
-        <li>Literature LLM-read: <b>8</b></li>
-        <li>IDs resolved (EPMC DA): <b>0</b></li>
+        <li>Repository-record counter (PRIDE + PDC only): <b>85</b></li>
+        <li>Repository-candidate counter: <b>3</b></li>
+        <li>Technical-filter counter (scope/overlap unspecified): <b>166</b></li>
+        <li>Literature abstracts reported as LLM-read: <b>8</b></li>
+        <li>Repository IDs resolved from EPMC data availability: <b>0</b></li>
       </ul>
     </div>
     <div class="methods-card">
-      <h3 data-i18n="methods_confidence"></h3>
-      <p data-i18n="methods_tier_legend"></p>
+      <h3 data-i18n="methods_confidence">Small benchmark agreement</h3>
+      <p data-i18n="methods_tier_legend">Saved tiers A–D are rule-based, not calibrated probabilities. A file listing or an LLM decision does not confirm a usable matrix. The small benchmark ratios below do not establish general accuracy; an independently verified truth set was not audited here.</p>
       <ul class="methods-stats">
-        <li>Benchmark literature: <b>3/4</b></li>
-        <li>Benchmark projects: <b>3/3</b></li>
+        <li>Literature benchmark agreement (saved labels): <b>3/4</b></li>
+        <li>Project benchmark agreement (saved labels): <b>3/3</b></li>
       </ul>
     </div>
     <div class="methods-card">
-      <h3 data-i18n="methods_inclusion"></h3>
-      <ul class="methods-stats">
-        <li></li>
-        <li></li>
-        <li></li>
-      </ul>
-      <h4 data-i18n="methods_exclusion"></h4>
-      <ul class="methods-stats"></ul>
+      <h3 data-i18n="methods_inclusion">Historical inclusion criteria</h3>
+      <ul class="methods-stats" id="manifest-inclusion"><li>Loading historical inclusion criteria…</li></ul>
+      <h4 data-i18n="methods_exclusion">Historical exclusion criteria</h4>
+      <ul class="methods-stats" id="manifest-exclusion"><li>Loading historical exclusion criteria…</li></ul>
+      <p id="manifest-status" role="status"><a href="methods_manifest.json">Historical methods manifest</a></p>
     </div>
   </div>
 </section>
@@ -102,18 +106,18 @@
           <th data-i18n="th_source" class="col-split"></th>
           <th data-i18n="th_design"></th>
           <th data-i18n="th_omics"></th>
-          <th data-i18n="th_patients"></th>
-          <th data-i18n="th_n"></th>
+          <th data-i18n="th_patients">Patient mention (text-mined)</th>
+          <th data-i18n="th_n">Reported N (auto-extracted; verify unit)</th>
           <th data-i18n="th_verdict" class="col-split"></th>
-          <th data-i18n="th_confidence"></th>
+          <th data-i18n="th_confidence">Saved screening tier</th>
           <th data-i18n="th_fit"></th>
           <th data-i18n="th_analysis"></th>
           <th data-i18n="th_data"></th>
           <th data-i18n="th_links"></th>
         </tr></thead>
-        <tbody><tr data-type='project' data-src='pride' data-search='pxd077831 the baseline vitreous proteome in rhegmatogenous retinal detachment: a case–control study of proliferative vitreoretinopathy 2026 ' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PRIDE</span><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PXD077831</b></a></div></td><td class='col-year cell-mono'><b>2026</b></td><td class='col-title'><a href="https://pubmed.ncbi.nlm.nih.gov/42432032/" target="_blank" rel="noopener" class="cell-title">The baseline vitreous proteome in rhegmatogenous retinal detachment: a case–control study of proliferative vitreoretinopathy</a></td><td class='col-src col-split'><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="cell-src"><b>PRIDE</b></a></td><td class='col-design'>case-control</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-ok" title="Protein quant table confirmed">Candidate</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Protein quant table confirmed; TMT 10; design: case_control"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Protein quant table confirmed</li><li>TMT 10</li><li>design: case_control</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-ok">Protein table</span></div><code class="file-name" title="Protein.txt">Protein.txt</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="link-chip">PRIDE</a></div><div class="link-row"><a href="https://pubmed.ncbi.nlm.nih.gov/42432032/" target="_blank" rel="noopener" class="link-chip">PubMed</a></div><div class="link-row"><a href="https://europepmc.org/article/MED/42432032" target="_blank" rel="noopener" class="link-chip">EPMC</a></div></div></div></td></tr>
-<tr data-type='project' data-src='pdc' data-search='pdc000495 proteogenomics analysis of glioma across pediatric adolescent and young adult age groups — pediatric brain tumor atlas - cbtn — pediatric brain tumor atlas - cbtn' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PDC</span><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PDC000495</b></a></div></td><td class='col-year cell-mono'><b>—</b></td><td class='col-title'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-title">Proteogenomics Analysis of Glioma across Pediatric Adolescent and Young Adult age groups — Pediatric Brain Tumor Atlas - CBTN</a></td><td class='col-src col-split'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-src"><b>PDC</b></a></td><td class='col-design'>cancer-only</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-ok" title="Protein quant table confirmed">Candidate</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Protein quant table confirmed; TMT 11; design: cancer_only"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Protein quant table confirmed</li><li>TMT 11</li><li>design: cancer_only</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-ok">Protein table</span></div><code class="file-name" title="CPTAC3_PNNL_HOPE_AYA_GBM_CompRef_Proteome.tmt11.tsv">CPTAC3_PNNL_HOPE_AYA_GBM_CompRef_Proteome.tmt11.tsv</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="link-chip">PDC</a></div></div></div></td></tr>
-<tr data-type='project' data-src='pdc' data-search='pdc000498 proteogenomics analysis of glioma across pediatric adolescent and young adult age groups — pediatric brain tumor atlas - cbtn — pediatric brain tumor atlas - cbtn' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PDC</span><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PDC000498</b></a></div></td><td class='col-year cell-mono'><b>—</b></td><td class='col-title'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-title">Proteogenomics Analysis of Glioma across Pediatric Adolescent and Young Adult age groups — Pediatric Brain Tumor Atlas - CBTN</a></td><td class='col-src col-split'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-src"><b>PDC</b></a></td><td class='col-design'>cancer-only</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-ok" title="Protein quant table confirmed">Candidate</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Protein quant table confirmed; TMT 11; design: cancer_only"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Protein quant table confirmed</li><li>TMT 11</li><li>design: cancer_only</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-ok">Protein table</span></div><code class="file-name" title="CPTAC3_PNNL_HOPE_AYA_GBM_Proteome.label.txt">CPTAC3_PNNL_HOPE_AYA_GBM_Proteome.label.txt</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="link-chip">PDC</a></div></div></div></td></tr>
+        <tbody><tr data-type='project' data-src='pride' data-search='pxd077831 the baseline vitreous proteome in rhegmatogenous retinal detachment: a case–control study of proliferative vitreoretinopathy 2026 ' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PRIDE</span><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PXD077831</b></a></div></td><td class='col-year cell-mono'><b>2026</b></td><td class='col-title'><a href="https://pubmed.ncbi.nlm.nih.gov/42432032/" target="_blank" rel="noopener" class="cell-title">The baseline vitreous proteome in rhegmatogenous retinal detachment: a case–control study of proliferative vitreoretinopathy</a></td><td class='col-src col-split'><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="cell-src"><b>PRIDE</b></a></td><td class='col-design'>case-control</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="Candidate file listed; content and sample mapping require manual review">Candidate — manual review needed</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Candidate file listed; content and sample mapping require manual review; TMT 10; design: case_control"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Candidate file listed; content and sample mapping require manual review</li><li>TMT 10</li><li>design: case_control</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-warn">Listed file — matrix not verified</span></div><code class="file-name" title="Protein.txt">Protein.txt</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD077831" target="_blank" rel="noopener" class="link-chip">PRIDE</a></div><div class="link-row"><a href="https://pubmed.ncbi.nlm.nih.gov/42432032/" target="_blank" rel="noopener" class="link-chip">PubMed</a></div><div class="link-row"><a href="https://europepmc.org/article/MED/42432032" target="_blank" rel="noopener" class="link-chip">EPMC</a></div></div></div></td></tr>
+<tr data-type='project' data-src='pdc' data-search='pdc000495 proteogenomics analysis of glioma across pediatric adolescent and young adult age groups — pediatric brain tumor atlas - cbtn — pediatric brain tumor atlas - cbtn' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PDC</span><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PDC000495</b></a></div></td><td class='col-year cell-mono'><b>—</b></td><td class='col-title'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-title">Proteogenomics Analysis of Glioma across Pediatric Adolescent and Young Adult age groups — Pediatric Brain Tumor Atlas - CBTN</a></td><td class='col-src col-split'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="cell-src"><b>PDC</b></a></td><td class='col-design'>cancer-only</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="Candidate file listed; content and sample mapping require manual review">Candidate — manual review needed</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Candidate file listed; content and sample mapping require manual review; TMT 11; design: cancer_only"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Candidate file listed; content and sample mapping require manual review</li><li>TMT 11</li><li>design: cancer_only</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-warn">Listed file — matrix not verified</span></div><code class="file-name" title="CPTAC3_PNNL_HOPE_AYA_GBM_CompRef_Proteome.tmt11.tsv">CPTAC3_PNNL_HOPE_AYA_GBM_CompRef_Proteome.tmt11.tsv</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000495" target="_blank" rel="noopener" class="link-chip">PDC</a></div></div></div></td></tr>
+<tr data-type='project' data-src='pdc' data-search='pdc000498 proteogenomics analysis of glioma across pediatric adolescent and young adult age groups — pediatric brain tumor atlas - cbtn — pediatric brain tumor atlas - cbtn' data-patients='' data-tier='A'><td class='col-type'><span class="badge badge-ok">Project</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">PDC</span><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-mono id-acc"><b>PDC000498</b></a></div></td><td class='col-year cell-mono'><b>—</b></td><td class='col-title'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-title">Proteogenomics Analysis of Glioma across Pediatric Adolescent and Young Adult age groups — Pediatric Brain Tumor Atlas - CBTN</a></td><td class='col-src col-split'><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="cell-src"><b>PDC</b></a></td><td class='col-design'>cancer-only</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class='cell-empty'>—</span></td><td class='col-n'><span class='cell-empty'>—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="Candidate file listed; content and sample mapping require manual review">Candidate — manual review needed</span></td><td class='col-confidence'><span class="badge tier-badge tier-a" title="Candidate file listed; content and sample mapping require manual review; TMT 11; design: cancer_only"><b>A</b></span></td><td class='col-weight'><span class='cell-empty'>—</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><ul class="cell-bullets"><li>Candidate file listed; content and sample mapping require manual review</li><li>TMT 11</li><li>design: cancer_only</li></ul></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-warn">Listed file — matrix not verified</span></div><code class="file-name" title="CPTAC3_PNNL_HOPE_AYA_GBM_Proteome.label.txt">CPTAC3_PNNL_HOPE_AYA_GBM_Proteome.label.txt</code></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000498" target="_blank" rel="noopener" class="link-chip">PDC</a></div></div></div></td></tr>
 <tr data-type='paper' data-src='epmc' data-search='endoplasmic reticulum stress-mediated epithelial-mesenchymal transition contributes to cardiac biomarker-induced kidney injury. 41812996  ' data-patients='' data-tier='C'><td class='col-type'><span class="badge badge-muted">Paper</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">Paper</span><a href="https://pubmed.ncbi.nlm.nih.gov/41812996/" target="_blank" rel="noopener" class="id-no-acc">No PXD/PDC</a></div></td><td class='col-year cell-mono'><b>2026</b></td><td class='col-title'><a href="https://pubmed.ncbi.nlm.nih.gov/41812996/" target="_blank" rel="noopener" class="cell-title">Endoplasmic reticulum stress-mediated epithelial-mesenchymal transition contributes to cardiac biomarker-induced kidney injury.</a></td><td class='col-src col-split'><a href="https://europepmc.org/article/MED/41812996" target="_blank" rel="noopener" class="link-epmc cell-src"><b>Europe PMC</b></a></td><td class='col-design'>plasma</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class="cell-empty">—</span></td><td class='col-n cell-mono'><span class="cell-empty">—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="LLM maybe — literature watch">Watch</span></td><td class='col-confidence'><span class="badge tier-badge tier-c" title="LLM maybe — literature watch; quantitative proteomics; human kidney tubular epithelial cells"><b>C</b></span></td><td class='col-weight'><span class="badge fit-maybe" title="LLM atlas screening (trained on catalog exclusions)">LLM maybe</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><p class="cell-summary cell-clip">The automated fit assessment needs manual review against the paper and its available data.</p><ul class="cell-bullets evidence-bullets"><li>llm_medium · reader=ollama:qwen2.5:3b; fit=maybe; regex=maybe</li></ul><ul class="cell-bullets"><li>LLM maybe — literature watch</li><li>quantitative proteomics</li><li>human kidney tubular epithelial cells</li></ul><span class="badge badge-muted">LLM maybe</span></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-bad">No files</span></div><span class="muted file-hint">No files in API — check Data availability / paper Supplementary</span></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://pubmed.ncbi.nlm.nih.gov/41812996/" target="_blank" rel="noopener" class="link-chip">PubMed</a></div><div class="link-row"><a href="https://europepmc.org/article/MED/41812996" target="_blank" rel="noopener" class="link-chip">EPMC</a></div></div></div></td></tr>
 <tr data-type='paper' data-src='epmc' data-search='the ubiquitin ligase chip accelerates papillary thyroid carcinoma metastasis via the transgelin-matrix metalloproteinase-9 axis. 39869438  ' data-patients='' data-tier='C'><td class='col-type'><span class="badge badge-muted">Paper</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">Paper</span><a href="https://pubmed.ncbi.nlm.nih.gov/39869438/" target="_blank" rel="noopener" class="id-no-acc">No PXD/PDC</a></div></td><td class='col-year cell-mono'><b>2025</b></td><td class='col-title'><a href="https://pubmed.ncbi.nlm.nih.gov/39869438/" target="_blank" rel="noopener" class="cell-title">The Ubiquitin Ligase CHIP Accelerates Papillary Thyroid Carcinoma Metastasis via the Transgelin-Matrix Metalloproteinase-9 Axis.</a></td><td class='col-src col-split'><a href="https://europepmc.org/article/MED/39869438" target="_blank" rel="noopener" class="link-epmc cell-src"><b>Europe PMC</b></a></td><td class='col-design'>tumor tissue, adjacent normal</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class="cell-empty">—</span></td><td class='col-n cell-mono'><span class="cell-empty">—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="LLM maybe — literature watch">Watch</span></td><td class='col-confidence'><span class="badge tier-badge tier-c" title="LLM maybe — literature watch; human TMT/isobaric quantitative proteomics; patients, tumor tissue, adjacent normal"><b>C</b></span></td><td class='col-weight'><span class="badge fit-maybe" title="LLM atlas screening (trained on catalog exclusions)">LLM maybe</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><p class="cell-summary cell-clip">The automated fit assessment needs manual review against the paper and its available data.</p><ul class="cell-bullets evidence-bullets"><li>llm_medium · reader=ollama:qwen2.5:3b; fit=maybe; regex=maybe</li></ul><ul class="cell-bullets"><li>LLM maybe — literature watch</li><li>human TMT/isobaric quantitative proteomics</li><li>patients, tumor tissue, adjacent normal</li></ul><span class="badge badge-muted">LLM maybe</span></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-bad">No files</span></div><span class="muted file-hint">No files in API — check Data availability / paper Supplementary</span></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://pubmed.ncbi.nlm.nih.gov/39869438/" target="_blank" rel="noopener" class="link-chip">PubMed</a></div><div class="link-row"><a href="https://europepmc.org/article/MED/39869438" target="_blank" rel="noopener" class="link-chip">EPMC</a></div></div></div></td></tr>
 <tr data-type='paper' data-src='epmc' data-search='tmt-based proteomics analysis identifies rplp1 as a key protein target in ursolic acid inhibition of colorectal cancer. 40889039  ' data-patients='' data-tier='C'><td class='col-type'><span class="badge badge-muted">Paper</span></td><td class='col-id'><div class="cell-stack id-cell"><span class="cell-label">Paper</span><a href="https://pubmed.ncbi.nlm.nih.gov/40889039/" target="_blank" rel="noopener" class="id-no-acc">No PXD/PDC</a></div></td><td class='col-year cell-mono'><b>2025</b></td><td class='col-title'><a href="https://pubmed.ncbi.nlm.nih.gov/40889039/" target="_blank" rel="noopener" class="cell-title">TMT-based proteomics analysis identifies RPLP1 as a key protein target in ursolic acid Inhibition of colorectal cancer.</a></td><td class='col-src col-split'><a href="https://europepmc.org/article/MED/40889039" target="_blank" rel="noopener" class="link-epmc cell-src"><b>Europe PMC</b></a></td><td class='col-design'>tumor tissue, adjacent normal</td><td class='col-omics'><span class="cell-empty">—</span></td><td class='col-pat'><span class="cell-empty">—</span></td><td class='col-n cell-mono'><span class="cell-empty">—</span></td><td class='col-verdict col-split'><span class="badge badge-warn" title="LLM maybe — literature watch">Watch</span></td><td class='col-confidence'><span class="badge tier-badge tier-c" title="LLM maybe — literature watch; TMT-based proteomics; colorectal cancer (CRC); UA inhibition of RPLP1"><b>C</b></span></td><td class='col-weight'><span class="badge fit-maybe" title="LLM atlas screening (trained on catalog exclusions)">LLM maybe</span></td><td class='col-analysis analysis-cell'><div class="cell-stack cell-analysis"><p class="cell-summary cell-clip">The automated fit assessment needs manual review against the paper and its available data.</p><ul class="cell-bullets evidence-bullets"><li>llm_medium · reader=ollama:qwen2.5:3b; fit=maybe; regex=maybe</li></ul><ul class="cell-bullets"><li>LLM maybe — literature watch</li><li>TMT-based proteomics</li><li>colorectal cancer (CRC)</li><li>UA inhibition of RPLP1</li></ul><span class="badge badge-muted">LLM maybe</span></div></td><td class='col-data'><div class="cell-stack cell-data"><div class="badge-stack"><span class="badge badge-bad">No files</span></div><span class="muted file-hint">No files in API — check Data availability / paper Supplementary</span></div></td><td class='col-links'><div class="cell-stack cell-links"><div class="link-stack"><div class="link-row"><a href="https://pubmed.ncbi.nlm.nih.gov/40889039/" target="_blank" rel="noopener" class="link-chip">PubMed</a></div><div class="link-row"><a href="https://europepmc.org/article/MED/40889039" target="_blank" rel="noopener" class="link-chip">EPMC</a></div></div></div></td></tr>
@@ -139,6 +143,44 @@
 </div>
 
 <script>
+(function () {
+  const inclusion = document.getElementById('manifest-inclusion');
+  const exclusion = document.getElementById('manifest-exclusion');
+  const status = document.getElementById('manifest-status');
+  function setItems(list, items) {
+    list.replaceChildren(...items.map(text => {
+      const li = document.createElement('li');
+      li.textContent = text;
+      return li;
+    }));
+  }
+  fetch('methods_manifest.json')
+    .then(response => {
+      if (!response.ok) throw new Error('Manifest request failed');
+      return response.json();
+    })
+    .then(manifest => {
+      const include = manifest.inclusion_criteria;
+      const exclude = manifest.exclusion_criteria;
+      if (!include || typeof include !== 'object' || Array.isArray(include) ||
+          !Array.isArray(exclude) ||
+          !Object.values(include).every(value => typeof value === 'string') ||
+          !exclude.every(value => typeof value === 'string') ||
+          !Object.keys(include).length || !exclude.length) {
+        throw new Error('Manifest criteria missing or invalid');
+      }
+      setItems(inclusion, Object.entries(include).map(([key, value]) =>
+        key.replaceAll('_', ' ') + ': ' + value));
+      setItems(exclusion, exclude);
+      status.textContent = 'Historical scan policy loaded from methods_manifest.json; not universal Atlas eligibility rules.';
+    })
+    .catch(() => {
+      setItems(inclusion, ['Criteria could not be loaded; consult methods_manifest.json.']);
+      setItems(exclusion, ['Criteria could not be loaded; consult methods_manifest.json.']);
+      // Keep the original manifest link available on failure.
+      status.setAttribute('role', 'alert');
+    });
+})();
 (function() {
   const q = document.getElementById('q');
   const tbl = document.getElementById('tbl-unified');
@@ -186,11 +228,12 @@
 
 </main>
 <footer class="footer">
-  <p data-i18n="footer_policy">Excel catalog is not published. Site shows new candidates, literature, and analysis only.</p>
+  <p data-i18n="footer_policy">Source workbook not exported; the curated catalog is public. Discovery is a saved scan from 2026-08-10, not a current catalog or a live monitoring service.</p>
   <p>
-    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener" data-i18n="footer_projects">tmt-projects</a> ·
+    <a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener" data-i18n="footer_projects">Project files (private GitHub; access required)</a> ·
     <a href="https://arinaatom-cyber.github.io/TMT/" target="_blank" rel="noopener" data-i18n="footer_live">Live (GitHub Pages)</a>
   </p>
 </footer>
 </body>
 </html>
+
