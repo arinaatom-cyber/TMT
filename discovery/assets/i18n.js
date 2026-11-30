@@ -1,7 +1,7 @@
 /** Shared English labels for Discovery pages. */
 (function () {
   const labels = {
-    brand_title: "Human Cancer-Associated TMT Proteome Atlas",
+    brand_title: "TMT Atlas",
     nav_home: "Home",
     nav_ai: "Search profile",
     nav_map: "Organ map",
@@ -155,7 +155,7 @@
     atlas_keywords: "Discovery search keywords",
     atlas_link: "Project registry (private; access required)",
     atlas_discovery: "Review saved candidates",
-    portal_title: "Human Cancer-Associated TMT Proteome Atlas",
+    portal_title: "TMT Atlas",
     portal_lead: "Saved Discovery scan, 2026-08-10, based on the catalog of 123 records used then. Browse historical screening findings separately from the current organ map and catalog.",
     card_discovery_title: "Saved Discovery report",
     card_discovery_desc: "Historical candidates, papers, cohort-related literature and file listings; manual review required.",
