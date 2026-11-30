@@ -18,7 +18,7 @@ in‑app **project dossier** are marked ★.
 
 ## Cohort composition
 
-The map and Streamlit use cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. The definitions below describe intended units, not independently verified donor counts or units. Catalog-to-Summary differences remain unresolved; protein-count verification does not validate cohorts or donors.
+The map uses cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. The definitions below describe intended units, not independently verified donor counts or units. Catalog-to-Summary differences remain unresolved; protein-count verification does not validate cohorts or donors.
 
 | Column | Description |
 |---|---|

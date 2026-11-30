@@ -40,7 +40,7 @@ Each row: **Column header** | **Definition** | **Source** | **Example** (referen
 
 ## How to read counts
 
-**Displayed source and verification scope:** the map and Streamlit use cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. Donor counts and units remain unverified, and catalog-to-Summary differences have not been automatically reconciled. Protein-count verification does not validate cohort counts, donor identities or donor units. The cohort definitions below describe intended units, not certification of the reported values.
+**Displayed source and verification scope:** the map uses cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. Donor counts and units remain unverified, and catalog-to-Summary differences have not been automatically reconciled. Protein-count verification does not validate cohort counts, donor identities or donor units. The cohort definitions below describe intended units, not certification of the reported values.
 
 **Columns are not profiles:** each Annotation row identifies one Result measurement column. Log Ratio and Unshared Log Ratio can represent two metrics for the same profile, not two specimens. Identify the profile through the sample/channel mapping; use **Quantitative columns** in Samples where available.
 
