@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Saved TMT Discovery scan, 2026-08-10; historical catalog of 123 records. Provisional screening findings require manual review."/>
+  <meta name="description" content="Saved TMT Discovery screening snapshot (2026-08-10). Curated organ-map catalog: 120 projects. Candidate findings are provisional and not live monitoring."/>
   <title>TMT Atlas</title>
   <link rel="stylesheet" href="assets/theme.css"/>
-  <script src="assets/i18n.js?v=20261130-v3-metadata" defer></script>
+  <script src="assets/i18n.js?v=20261207-copy-120" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -28,23 +28,20 @@
 </header>
 <main class="site-main">
 <aside class="note-box" aria-label="Historical scan and access notice">
-  <strong>Saved scan: 2026-08-10 — catalog at that time: 123 records.</strong>
-  Candidates are relative to that historical catalog; current membership has not been rechecked.
-  File listings and automated labels are provisional and require manual review.
-  <a href="../data/projects.csv">Current public curated catalog</a> · <a href="../index.html">Current organ map</a>.
-  Source workbook not exported. Project files on GitHub are private and require access.
+  <p data-i18n="discovery_aside">Saved screening snapshot: 2026-08-10. The organ map lists 120 curated projects. Discovery shows provisional candidate findings from repositories and literature; this is not live monitoring. Candidates require manual review before any catalogue update.</p>
+  <p><a href="../data/projects.csv">Current public curated catalog</a> · <a href="../index.html">Current organ map</a>. Project files on GitHub are private and require access.</p>
 </aside>
 
 <div class="page-hero">
   <h1 data-i18n="disc_title">Discovery — saved scan</h1>
-  <p class="lead" data-i18n="disc_lead">Saved repository and literature screening, 2026-08-10. Candidates are relative to the catalog of 123 records used then; current inclusion has not been rechecked.</p>
-  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Scan snapshot dated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok" data-i18n="disc_catalog_hidden">source workbook not exported</span><span class="meta-pill badge badge-muted">123</span> <span class="meta-pill badge badge-muted" data-i18n="disc_catalog_n"></span></div>
+  <p class="lead" data-i18n="disc_lead">Saved repository and literature screening, 2026-08-10. The organ map shows the current catalogue of 120 projects; findings here are provisional candidates for curator review—not confirmed atlas entries.</p>
+  <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Scan snapshot dated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok" data-i18n="disc_catalog_hidden">source workbook not exported</span><span class="meta-pill badge badge-muted">120</span> <span class="meta-pill badge badge-muted" data-i18n="disc_catalog_n">projects in curated catalog</span></div>
 </div><div class="kpi-grid"><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_new">repository candidates at scan date</span></div><div class="kpi"><span class="kpi-value">3</span><span class="kpi-label" data-i18n="kpi_with_table">candidate file listings; unverified</span></div><div class="kpi"><span class="kpi-value">4</span><span class="kpi-label" data-i18n="kpi_papers_no_id"></span></div><div class="kpi"><span class="kpi-value">13</span><span class="kpi-label" data-i18n="kpi_cohorts"></span></div><div class="kpi"><span class="kpi-value">1</span><span class="kpi-label" data-i18n="kpi_pride"></span></div><div class="kpi"><span class="kpi-value">2</span><span class="kpi-label" data-i18n="kpi_pdc"></span></div></div>
 <div class="page-content page-content-wide">
   <section class="section" id="discovery">
     <div class="section-head"><h2 data-i18n="sec_unified_discovery"></h2><span class="section-count">20</span></div>
     <p class="section-desc" data-i18n="sec_unified_discovery_desc">Saved project candidates, papers without an accession, and cohort-related literature. These are screening findings, not confirmed eligible datasets.</p>
-    <div class="note" data-i18n="note_kpi_new_projects">The 3 repository candidates were identified against the 123-record catalog used on 2026-08-10. The 20 table rows include projects and papers; they are not 20 new datasets. Current catalog membership requires a fresh comparison.</div>
+    <div class="note" data-i18n="note_kpi_new_projects">The 3 repository candidates were flagged in the 2026-08-10 snapshot. The table mixes projects and papers; they are not confirmed new atlas entries. The organ map currently lists 120 curated projects; inclusion requires manual review.</div>
     <div class="note" data-i18n="note_unified_table">All 3 project candidates require manual review of file contents, protein-level measurements and sample mapping. Saved A–D tiers are rule-based priorities, not validation or calibrated probabilities. Reported N is auto-extracted from text: verify its unit and scope; it is not a verified donor count. Literature selection allowed N≥50 OR large-scale/multi-omics, so the 13 papers are not 13 confirmed large human TMT cohorts.</div>
     
 <section class="section methods-panel" id="methods">
