@@ -1666,8 +1666,8 @@ function organLabel(o, labelY){
   return `<g class="lbl-g" data-cb="${o}" opacity="0.95" ${eh}>
     <path class="lbl-lead" d="${lead}"/>
     <circle class="lbl-dot-label" cx="${labelX}" cy="${labelY}" r="${dotR}" fill="${badge}" stroke="rgba(255,255,255,.55)" stroke-width=".6" transform="translate(${isL?6:-6},0)"/>
-    <text class="lbl-name" fill="#e8ecf4" font-size="11" font-weight="700" font-family="Inter,sans-serif" x="${tx}" y="${labelY-3}" text-anchor="${anchor}">${name}</text>
-    <text class="lbl-count" fill="#c5cdd8" font-size="8.5" font-family="Inter,sans-serif" x="${tx}" y="${labelY+9}" text-anchor="${anchor}">${formatMapOrganStats(s)}</text>
+    <text class="lbl-name" font-size="11" font-weight="700" font-family="Inter,sans-serif" x="${tx}" y="${labelY-3}" text-anchor="${anchor}">${name}</text>
+    <text class="lbl-count" font-size="8.5" font-family="Inter,sans-serif" x="${tx}" y="${labelY+9}" text-anchor="${anchor}">${formatMapOrganStats(s)}</text>
   </g>`;
 }
 
