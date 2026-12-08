@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TMT Atlas — Anatomical coverage</title>
+  <script src="site-theme.js?v=20261208-reader"></script>
   <style>
+    :root { --page-bg:#0b0e14; --page-text:#e8ecf4; --page-muted:#94a3b8; --page-link:#9cb8d9; --page-border:#2a3650; --page-card:#171f2e; }
+    [data-theme="light"] { --page-bg:#fff; --page-text:#0f172a; --page-muted:#475569; --page-link:#155b8b; --page-border:#d0d7de; --page-card:#f8fafc; }
     body {
       font: 16px/1.6 system-ui, sans-serif;
-      color: #20252b;
-      background: #fff;
+      color: var(--page-text);
+      background: var(--page-bg);
       max-width: 1150px;
       margin: 32px auto;
       padding: 0 20px;
@@ -16,17 +19,17 @@
     header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     h1 { font-size: 28px; }
     h2 { font-size: 21px; margin-top: 30px; }
-    a { color: #155b8b; }
+    a { color: var(--page-link); }
     table { border-collapse: collapse; width: 100%; font-size: 14px; }
-    th, td { text-align: left; padding: 9px; border-bottom: 1px solid #d8dde1; vertical-align: top; }
-    thead th { background: #f3f5f6; }
-    small { color: #535d67; }
+    th, td { text-align: left; padding: 9px; border-bottom: 1px solid var(--page-border); vertical-align: top; }
+    thead th { background: var(--page-card); }
+    small { color: var(--page-muted); }
     code { overflow-wrap: anywhere; }
     .table-scroll { overflow-x: auto; }
     tbody th, td { overflow-wrap: anywhere; }
     .search { margin-bottom: 12px; }
     .search label { display: block; margin-bottom: 4px; }
-    input { box-sizing: border-box; padding: 10px; width: min(100%, 24rem); }
+    input { box-sizing: border-box; padding: 10px; width: min(100%, 24rem); background:var(--page-card); color:var(--page-text); border:1px solid var(--page-border); border-radius:8px; }
     @media screen and (max-width: 670px) { table { min-width: 40rem; } }
     @media print {
       .search { display: none; }
@@ -36,7 +39,8 @@
 </head>
 <body>
   <header>
-    <a href="index.html">← TMT Atlas</a>
+    <a href="index.html">TMT Atlas · Organ map</a>
+    <nav aria-label="Atlas pages"><a href="dictionary.html">Data dictionary</a> · <a href="METHODS.md">Methods</a></nav>
   </header>
   <main>
 <h1>Anatomical coverage</h1>

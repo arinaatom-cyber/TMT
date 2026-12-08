@@ -7,16 +7,16 @@
 <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
-<title>TMT Atlas: A Human Tissue Proteomics Resource Revealing Highly Reproducible Cancer-Associated Changes</title>
-<meta name="description" content="TMT Atlas: 120 curated human TMT/TMTpro datasets from 93 publications, with sample and channel annotations, harmonized protein identifiers, and cross-cohort analyses.">
+<title>TMT Atlas — Human Proteomics Project Catalog</title>
+<meta name="description" content="Browse 120 curated human TMT/TMTpro proteomics projects by anatomical category, study design and sample material, with source links and project annotations.">
 <meta name="author" content="Arina I. Gordeeva, Timofey M. Ivanov, Ekaterina M. Fafanova, Daniil Luppov, Andrew Garazha, Anton A. Buzdin">
 <link rel="canonical" href="https://arinaatom-cyber.github.io/TMT/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TMT Atlas: A Human Tissue Proteomics Resource Revealing Highly Reproducible Cancer-Associated Changes">
+<meta property="og:title" content="TMT Atlas — Human Proteomics Project Catalog">
 <meta property="og:description" content="Interactive map of human TMT proteomics projects by organ and tissue, including cancer and control or reference datasets.">
 <meta property="og:url" content="https://arinaatom-cyber.github.io/TMT/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="TMT Atlas: A Human Tissue Proteomics Resource Revealing Highly Reproducible Cancer-Associated Changes">
+<meta name="twitter:title" content="TMT Atlas — Human Proteomics Project Catalog">
 <meta name="twitter:description" content="Interactive map of human TMT proteomics projects by organ and tissue, including cancer and control or reference datasets.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,7 +558,7 @@ footer a{color:var(--accent);text-decoration:none}
 @media(pointer:coarse){#explore-tmt-atlas .links a,#explore-tmt-atlas summary{min-height:44px;display:flex;align-items:center}}
 </style>
 <h2 id="explore-title" data-i18n="explore0">Explore TMT Atlas</h2>
-<p class="intro" data-i18n="explore1">Browse studies, discover candidates and access project data.</p>
+<p class="intro" data-i18n="explore1">Browse the curated catalog, access project data or explore the search archive.</p>
 <div class="explore-grid">
 <article>
 <h3 data-i18n="explore2">Organ Map</h3>
@@ -566,15 +566,15 @@ footer a{color:var(--accent);text-decoration:none}
 <div class="links"><a href="#toolbar" data-i18n="explore4">Open Organ Map →</a></div>
 </article>
 <article>
-<h3 data-i18n="explore5">Discovery</h3>
-<p data-i18n="explore6">Find candidate datasets and review screening results, data availability and sources.</p>
+<h3 data-i18n="explore5">Discovery search archive</h3>
+<p data-i18n="explore6">Saved candidate searches from 10 August 2026, separate from the current curated catalog.</p>
 <div class="links">
 <a href="https://arinaatom-cyber.github.io/TMT/discovery/ai_search.html" target="_blank" rel="noopener noreferrer" data-i18n="explore7">Saved search profile →</a>
-<a href="https://arinaatom-cyber.github.io/TMT/discovery/discovery.html" target="_blank" rel="noopener noreferrer" data-i18n="explore8">Discovery results →</a>
-<a href="https://arinaatom-cyber.github.io/TMT/discovery/qc.html" target="_blank" rel="noopener noreferrer" data-i18n="explore9">QC report →</a>
-<a href="https://arinaatom-cyber.github.io/TMT/discovery/atlas.html" target="_blank" rel="noopener noreferrer" data-i18n="explore10">Atlas profile →</a>
+<a href="https://arinaatom-cyber.github.io/TMT/discovery/discovery.html" target="_blank" rel="noopener noreferrer" data-i18n="explore8">Archived search results →</a>
+<a href="https://arinaatom-cyber.github.io/TMT/discovery/qc.html" target="_blank" rel="noopener noreferrer" data-i18n="explore9">Archived screening notes →</a>
+<a href="https://arinaatom-cyber.github.io/TMT/discovery/atlas.html" target="_blank" rel="noopener noreferrer" data-i18n="explore10">Historical catalog profile →</a>
 </div>
-<p class="note" data-i18n="explore11">Candidates require review before inclusion.</p>
+<p class="note" data-i18n="explore11">Search candidates are not accepted catalog entries. The historical profile contains 123 records; the current catalog contains 120 projects.</p>
 </article>
 <article>
 <h3 data-i18n="explore12">Data and downloads</h3>
@@ -593,7 +593,7 @@ footer a{color:var(--accent);text-decoration:none}
 <dt>Samples / Patients</dt><dd data-i18n="explore22">Available sample or donor information.</dd>
 <dt data-i18n="explore23">Excel workbook</dt><dd data-i18n="explore24">Project tables in separate worksheets.</dd>
 </dl>
-<p class="note" data-i18n="explore25">Tables are provided as CSV and Excel files, often in a ZIP archive. Check the project README for the exact contents.</p>
+<p class="note" data-i18n="explore25">All 120 projects have ZIP packages. Zenodo groups project CSV tables into category archives; the supplementary tables are separate Excel workbooks. Each README lists the contents.</p>
 </details>
 <p class="note" data-i18n="explore26">GitHub access is required. Zenodo file access is restricted.</p>
 </article>
@@ -617,21 +617,31 @@ footer a{color:var(--accent);text-decoration:none}
   <div class="modal">
     <button type="button" class="modal-close" onclick="closeAbout()" data-i18n="close">Close</button>
     <h2 data-i18n="aboutTitle">About the Atlas</h2>
-    <p data-i18n="aboutP1">Interactive map of TMT proteomics projects by organ. Catalog: data/projects.csv in the GitHub repository (PRIDE, PDC/CPTAC, MassIVE, iProX).</p>
+    <p data-i18n="aboutP1">A curated catalog of 120 human TMT proteomics projects from PRIDE, PDC/CPTAC, MassIVE and iProX, organized by anatomical category and biological material.</p>
     <p data-i18n="aboutP2">Organ grouping follows the MSD Manual (Merck Manual) classification of major human organ systems.</p>
     <h3 data-i18n="sysRefTitle">Major organ systems (MSD Manual)</h3>
     <div id="sysRefTable" class="sys-ref-wrap"></div>
     <h3 data-i18n="refTitle">Reference organ sizes (atlas central reference)</h3>
     <div id="organRefTable" class="sys-ref-wrap"></div>
+    <h3 data-i18n="selectionTitle">Project selection criteria</h3>
+    <ul>
+      <li data-i18n="selectionMaterial">Human tissues, primary cells or cell lines. Biological fluids and organoids are excluded.</li>
+      <li data-i18n="selectionTmt">TMT/TMTpro multiplexing with more than six channels: TMT 10-plex, TMT 11-plex, TMTpro 16-plex or TMTpro 18-plex.</li>
+      <li data-i18n="selectionTable">A processed protein- or protein-group-level quantitative table is available, with columns linked to experimental conditions.</li>
+      <li data-i18n="selectionRepository">The dataset has a stable accession in a public repository: PRIDE, PDC/CPTAC, MassIVE or iProX.</li>
+      <li data-i18n="selectionAnatomy">Sampling sites and biological materials are documented; unresolved anatomical assignments remain explicit.</li>
+      <li data-i18n="selectionControl">Treated samples have an appropriate control group. A reference channel alone is not a control group.</li>
+      <li data-i18n="selectionExclusions">Label-free, SILAC-only, non-human and PTM-only datasets without global protein measurements are excluded. For mixed global-proteome/PTM projects, only the separate global-proteomics table is included.</li>
+    </ul>
+    <p><a href="METHODS.md" data-i18n="selectionFull">Full methods and counting conventions</a></p>
     <h3 data-i18n="methods">Methods</h3>
     <ul>
       <li data-i18n="m1">One project ID = one unique project (PXD preferred when dual-listed).</li>
       <li data-i18n="m2">Multi-organ rows assign each organ; ≥3 organs also tagged Multiple Organs.</li>
       <li data-i18n="m3">Pan-organ atlases (≥8 organs) show a PAN-ORGAN badge.</li>
       <li data-i18n="m4">Disease labels are grouped (e.g. NSCLC → Lung cancer).</li>
-      <li data-i18n="m5">Inclusion criteria: human samples, TMT multiplexing ≥7 channels (including TMTpro 16/18-plex). Most datasets are whole-cell global proteome; specialized designs are described on each project card.</li>
-      <li data-i18n="m6">Patient count reflects biological donors/patients; cell-line studies have 0 patients. Non-PDC Total Samples values may reflect TMT channels or raw files rather than biological samples.</li>
-      <li data-i18n="m7">Data retrieved from PRIDE (EBI), PDC/CPTAC (NCI), MassIVE (UCSD) and iProX (Beijing). PDC patient and sample counts are drawn from per-project *_summary.csv files.</li>
+      <li data-i18n="m6">Patient and sample counts are reported project values, not independently verified donor totals. Samples may refer to biological specimens, profiles or channels. Consult each project's Annotation and Summary before comparing or combining counts.</li>
+      <li data-i18n="m7">Project summaries and annotations document the reported cohort and experimental design. Sampling site, primary disease site and cell-line origin are kept distinct.</li>
       <li data-i18n="m8">The curated catalog currently lists 120 projects and is maintained manually. Discovery is a saved screening snapshot (2026-08-10), not live monitoring: repository and literature candidates require curator review before any catalog update.</li>
     </ul>
     <p style="margin-top:12px"><a href="https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects" target="_blank" rel="noopener">Project files on GitHub</a></p>
@@ -668,6 +678,6 @@ function toggleTheme(){
 })();
 </script>
 <script src="anatomy.js?v=20261112-anatomy-review"></script>
-<script src="app.js?v=20261208-review2"></script>
+<script src="app.js?v=20261208-reader"></script>
 </body>
 </html>

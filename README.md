@@ -1,4 +1,4 @@
-# TMT Atlas: A Human Tissue Proteomics Resource Revealing Highly Reproducible Cancer-Associated Changes
+# TMT Atlas — Human Proteomics Project Catalog
 
 An interactive, organ-level map of **human TMT (Tandem Mass Tag) multiplex proteomics
 projects**, curated from public repositories and rendered on an anatomically scaled
@@ -13,8 +13,8 @@ caveats*, and *all source links* (database, PubMed, result files, spreadsheet ro
 
 ## What this is
 
-Quantitative proteomics increasingly relies on **isobaric TMT multiplexing** (TMT‑6/10/11
-and TMTpro‑16/18) for deep, comparative profiling of tissues and cohorts. Datasets are
+This catalog covers human **TMT/TMTpro multiplex proteomics** with more than six
+channels; the complete inclusion criteria are in [METHODS.md](METHODS.md). Datasets are
 scattered across PRIDE, CPTAC/PDC, iProX and MassIVE with heterogeneous, free‑text
 metadata, which makes it hard to answer simple questions such as *"which human TMT
 proteomics cohorts exist for the kidney, and how large were they?"*

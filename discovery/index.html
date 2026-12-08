@@ -4,36 +4,37 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="description" content="Saved TMT Discovery screening snapshot (2026-08-10). Curated organ-map catalog: 120 projects. Candidate findings are provisional and not live monitoring."/>
-  <title>TMT Atlas</title>
-  <link rel="stylesheet" href="assets/theme.css?v=20261208-readable"/>
-  <script src="assets/i18n.js?v=20261208-review2" defer></script>
+  <title>TMT Atlas — Discovery search archive</title>
+  <link rel="stylesheet" href="assets/theme.css?v=20261208-reader"/>
+  <script src="../site-theme.js?v=20261208-reader"></script>
+  <script src="assets/i18n.js?v=20261208-reader" defer></script>
 </head>
 <body>
 <header class="site-header">
   <div class="site-header-inner">
     <div class="brand">
       <span class="brand-title" data-i18n="brand_title">TMT Atlas</span>
-      <span class="brand-sub" data-i18n="brand_sub">Organ map · Discovery · QC</span>
+      <span class="brand-sub" data-i18n="brand_sub">Discovery search archive · 10 August 2026</span>
     </div>
     <nav class="site-nav">
-      <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+      <a href="index.html" class="active" data-i18n="nav_home">Search archive</a>
       <a href="ai_search.html" class="" data-i18n="nav_ai">Search profile</a>
       <a href="../index.html" class="" data-i18n="nav_map">Organ map</a>
-      <a href="discovery.html" class="" data-i18n="nav_discovery">Discovery</a>
-      <a href="atlas.html" class="" data-i18n="nav_atlas">Atlas</a>
-      <a href="qc.html" class="" data-i18n="nav_qc">QC</a>
+      <a href="discovery.html" class="" data-i18n="nav_discovery">Archived results</a>
+      <a href="atlas.html" class="" data-i18n="nav_atlas">Historical profile</a>
+      <a href="qc.html" class="" data-i18n="nav_qc">Screening notes</a>
     </nav>
     
   </div>
 </header>
 <main class="site-main">
 <aside class="note-box" aria-label="Historical scan and access notice">
-  <p data-i18n="discovery_aside">Saved screening snapshot: 2026-08-10. The organ map lists 120 curated projects. Discovery shows provisional candidate findings from repositories and literature; this is not live monitoring. Candidates require manual review before any catalog update.</p>
+  <p data-i18n="discovery_aside">Search archive, 10 August 2026. Candidate findings and automated screening labels are preserved as originally recorded, not accepted catalog entries. The historical profile has 123 records; the current organ map has 120 curated projects. This archive is not refreshed automatically.</p>
   <p><a href="../data/projects.csv">Current public curated catalog</a> · <a href="../index.html">Current organ map</a>. Project files on GitHub are private and require access.</p>
 </aside>
 
 <div class="page-hero">
-  <h1 data-i18n="portal_title">TMT Atlas</h1>
+  <h1 data-i18n="portal_title">Discovery search archive</h1>
   <p class="lead" data-i18n="portal_lead">Saved Discovery screening, 2026-08-10. The organ map shows 120 curated projects; this portal lists historical candidate findings for review, not live monitoring.</p>
   <div class="page-meta"><span class="meta-pill badge badge-muted"><span data-i18n="meta_updated">Scan snapshot dated</span> 2026-08-10 18:09:03 UTC</span><span class="meta-pill badge badge-ok">3</span> <span class="meta-pill badge badge-ok" data-i18n="meta_candidates">candidates</span><span class="meta-pill badge badge-muted">120</span> <span class="meta-pill badge badge-muted" data-i18n="meta_atlas_ids">projects in curated catalog</span></div>
 </div>
@@ -77,11 +78,10 @@
     </div>
     
     <div class="card">
-      <h2 data-i18n="card_qc_title">QC report</h2>
-      <p data-i18n="card_qc_desc">Candidates, manual review queue, rejected records, screening notes, and data file column</p>
+      <h2 data-i18n="card_qc_title">Archived screening notes</h2>
+      <p data-i18n="card_qc_desc">Original candidate decisions and file listings. Automated labels have not been revalidated as scientific classifications.</p>
       <div class="btn-row">
         <a class="btn" href="qc.html" data-i18n="card_open">Open</a>
-        <a class="btn" href="latest.json" title="Saved snapshot metadata (JSON)" data-i18n="card_json">Snapshot JSON</a>
       </div>
     </div>
     <div class="card">
@@ -89,6 +89,11 @@
       <p data-i18n="card_update_desc">Frozen screening snapshot from 2026-08-10; results are not refreshed automatically.</p>
     </div>
   </div>
+  <details class="note-box archive-source-files">
+    <summary>Original screening files and provenance</summary>
+    <p>These files preserve the historical search, including machine-generated assessments, original source labels and processing notes. They are not the current curated catalog. Automated suggestions are not evidence of manual review or confirmed project eligibility.</p>
+    <p><a href="latest.json">Original results (JSON)</a> · <a href="meta.json">Search metadata (JSON)</a> · <a href="methods_manifest.json">Screening method (JSON)</a></p>
+  </details>
 </div>
 </main>
 <footer class="footer">
