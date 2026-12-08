@@ -8,16 +8,23 @@ selection criteria"* section shown in every project dossier.
 
 A project is eligible for the catalogue when **all** of the following hold:
 
-1. **Human** material (tissue, biofluid, primary cells, or human cell lines).
+1. **Human** material: tissues, primary cells, or cell lines. Biological fluids
+   and organoids are excluded.
 2. **TMT / TMTpro isobaric multiplexing** was used for quantification
-   (TMT‑6/10/11‑plex or TMTpro‑16/18‑plex).
-3. A **quantified proteome** is available (a reported number of proteins quantified
-   and/or downloadable result files).
+   with **more than six channels**: TMT 10-plex, TMT 11-plex, TMTpro 16-plex,
+   or TMTpro 18-plex.
+3. A **processed quantitative table at the protein or protein-group level** is
+   available, with enough information to link its columns to experimental conditions.
 4. The dataset is **deposited in a public repository** with a stable accession
    (PRIDE `PXD…`, CPTAC/PDC `PDC…`, iProX `IPX…`, or MassIVE `MSV…`).
-5. An **organ / tissue assignment** can be made from the curated metadata.
+5. **Sampling sites and biological materials** are documented in the curated
+   metadata; unresolved anatomical assignments remain explicit.
+6. Treated samples have an **appropriate control group**. A reference channel
+   alone does not qualify as a control group.
 
-Label‑free, SILAC‑only, and non‑human datasets are out of scope. Pan‑organ atlases
+Label-free, SILAC-only, non-human, and PTM-only datasets without global protein
+measurements are out of scope. When a project includes both global protein and
+PTM data, only its separate global-proteomics table is included. Pan-organ atlases
 (e.g. GTEx‑style, ≥ 8 organs) are included and flagged with a `PAN‑ORGAN` badge.
 
 ### Accession handling and sub‑cohorts

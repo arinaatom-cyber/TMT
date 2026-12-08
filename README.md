@@ -41,7 +41,7 @@ The live catalog lists **120 projects**. Donor and sample counts belong to each 
 
 **Zenodo archive (all versions):** https://doi.org/10.5281/zenodo.24014679
 
-The Zenodo record https://doi.org/10.5281/zenodo.24109808 holds a CSV archive with 120 project folders, shared dictionaries and a registry. Zenodo file access remains restricted; metadata are public.
+The Zenodo record https://doi.org/10.5281/zenodo.24109808 holds 69 category archives covering 120 unique projects and 227 project-category memberships. These navigation categories are distinct from the 38 broad anatomical classes (31 named organs and seven broader structures). Each project contains four CSV tables and a README. The deposit also includes the project catalogue, shared dictionaries, a project-file checksum manifest, Tables S1-S3, supporting information, Figures 1-9, supplementary Figures S1-S5, the graphical abstract and supplementary source data. A project can appear in several category archives; these copies are not independent projects or samples. Zenodo file access remains restricted; metadata are public.
 
 Project ZIP archives are in https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects. The Zenodo record is a separate archived copy.
 
