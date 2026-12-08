@@ -147,7 +147,7 @@ const I18N={
     loading:'Загрузка данных…',subtitle:'Интерактивная карта TMT-проектов',
     searchPh:'Орган, PXD, PMID…',allTmt:'Все TMT',allSamples:'Все проекты',
     cancerOnly:'Проекты: tumor',normalOnly:'Проекты: non-tumor',exportAll:'Экспорт CSV с фильтрами',
-    about:'О проекте',close:'Закрыть',bodyCap:'Женщина (слева) · мужчина (справа) · подписи слева и справа',
+    about:'О проекте',close:'Закрыть',bodyCap:'Женская и мужская анатомические схемы. Числа проектов общие, без разделения участников по полу.',
     anatomyNote:'Схематический вид спереди. Органы не в масштабе. Забрюшинные органы показаны в передней проекции.',
     noMapProjects:'Нет проектов при текущем фильтре',
     pickOrgan:'Клик по органу на карте или в подписи',footer:'TMT Atlas · TMT протеомика',
@@ -178,8 +178,9 @@ const I18N={
     footerGithub:'GitHub',footerDictionary:'Словарь',footerMethods:'Методы',footerSheet:'Каталог',
     uvpTitle:'Атлас TMT-протеомики человека',
     patients:'пациентов',samples:'образцов',patientsShort:'пациент.',samplesShort:'обр.',
-    sumPatients:'Σ пациентов',sumSamples:'Σ образцов',
-    patSampHint:"Сообщённые значения проектов, не независимо подтверждённые числа доноров. Единицы учёта могут различаться. Суммы не исключают повторных участников; перед объединением проверьте аннотации.",
+    sumPatients:'Σ пациентов / доноров в проектах',sumSamples:'Σ образцов в проектах',
+    patSampHint:"Суммы целых выбранных проектов, без отбора образцов выбранного органа. Сообщённые значения не являются независимо подтверждёнными числами доноров; единицы учёта могут различаться, повторные участники не исключены. Проверьте Annotation перед объединением.",
+    cohortTotalsNote:'Суммы относятся к выбранным проектам целиком, а не только к этому органу. Для многоорганных проектов нужен отбор образцов по Annotation. Это не число уникальных участников объединённой когорты.',
     validWarn:'Проверьте фильтр или источник данных',validFilter:'Показано с фильтром',searchOrgan:'Поиск органа…',
     allDb:'Все базы',refresh:'Обновить',share:'Ссылка',legend:'Легенда · точки',
     legNormal:'Проекты non-tumor',legCancer:'Проекты tumor',legPan:'Несколько органов',legMixed:'Обе категории проектов',
@@ -190,7 +191,7 @@ const I18N={
     matClC:'Кл. линии · cancer',matClN:'Кл. линии · normal',
     matTisC:'Ткань · cancer',matTisN:'Ткань · normal',
     matOrganTitle:'Материал образца',
-    pelvisTip:'Unisex-схема: ♂ и ♀ органы в одной области таза',
+    pelvisTip:'Анатомическая схема; числа проектов не разделены по полу участников.',
     sortBy:'Сортировка',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Диагноз',
     projSearch:'Поиск в проектах…',updated:'Загружено в браузер',dataFromSheet:'Google Sheet',dataFromBundle:'каталог сайта',
     linkCopied:'Ссылка скопирована',openSheet:'Каталог GitHub',
@@ -225,7 +226,7 @@ const I18N={
     loading:'Loading proteome data…',subtitle:'Interactive TMT Project Map',
     searchPh:'Organ, PXD, PMID…',allTmt:'All TMT',allSamples:'All projects',
     cancerOnly:'Tumor-classified projects',normalOnly:'Non-tumor-classified projects',exportAll:'Export filtered CSV',
-    about:'About',close:'Close',bodyCap:'Female (left) · Male (right) · labels on both sides',
+    about:'About',close:'Close',bodyCap:'Female and male anatomical diagrams. Project counts are shared, not separated by participant sex.',
     anatomyNote:'Schematic anterior view. Organs are not shown to scale. Retroperitoneal organs are projected onto the anterior view.',
     noMapProjects:'No projects with current filters',
     pickOrgan:'Click an organ on the map or its label',footer:'TMT Atlas · TMT proteomics',
@@ -256,8 +257,9 @@ const I18N={
     footerGithub:'GitHub',footerDictionary:'Dictionary',footerMethods:'Methods',footerSheet:'Catalog',
     uvpTitle:'Human TMT proteomics atlas',
     patients:'patients',samples:'samples',patientsShort:'pat.',samplesShort:'smp.',
-    sumPatients:'Σ patients',sumSamples:'Σ samples',
-    patSampHint:"Reported project values, not independently verified donor totals. Counting units can differ. Sums may include repeated participants; check annotations before combining cohorts.",
+    sumPatients:'Σ patients / donors in projects',sumSamples:'Σ samples in projects',
+    patSampHint:"Totals for whole selected projects, without selecting samples from this organ. Reported values are not independently verified donor counts; counting units can differ and repeated participants are not removed. Check Annotation before combining cohorts.",
+    cohortTotalsNote:'Totals cover the selected projects in full, not only this organ. Multi-organ projects require sample selection using Annotation. These are not unique-participant counts for a combined cohort.',
     validWarn:'Check filter or data source',validFilter:'Showing filtered set',searchOrgan:'Search organ…',
     allDb:'All databases',refresh:'Refresh',share:'Copy link',legend:'Legend · dots',
     legNormal:'Non-tumor projects',legCancer:'Tumor projects',legPan:'Multi-site',legMixed:'Both project categories',
@@ -268,7 +270,7 @@ const I18N={
     matClC:'Cell lines · cancer',matClN:'Cell lines · normal',
     matTisC:'Tissue · cancer',matTisN:'Tissue · normal',
     matOrganTitle:'Sample material',
-    pelvisTip:'Unisex map: male & female organs share the pelvic region',
+    pelvisTip:'Anatomical diagram; project counts are not separated by participant sex.',
     sortBy:'Sort',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Disease',
     projSearch:'Search projects…',updated:'Catalog loaded',dataFromSheet:'Google Sheet',dataFromBundle:'site catalog',
     linkCopied:'Link copied',openSheet:'Catalog on GitHub',
@@ -306,11 +308,11 @@ function L(ru,en){return lang==='ru'?ru:en;}
 const ORGAN_LABELS={
   ru:{
     Liver:'Печень',Lung:'Лёгкие',Heart:'Сердце',Brain:'Головной мозг',Kidney:'Почки',
-    Stomach:'Желудок',Pancreas:'Поджелудочная железа',Spleen:'Селезёнка',Colon:'Толстая кишка',
+    Stomach:'Желудок',Pancreas:'Поджелудочная железа',Spleen:'Селезёнка',Colon_Rectum:'Ободочная и прямая кишка',
     Gallbladder:'Жёлчный пузырь',Appendix:'Аппендикс',Thymus:'Тимус',
     Breast:'Молочная железа',Prostate:'Предстательная железа',Ovary:'Яичники',Uterus:'Матка',
     Cervix:'Шейка матки',Testis:'Семенники',Small_Intestine:'Тонкая кишка',
-    Salivary_Gland:'Слюнные железы',Pituitary:'Гипофиз',Thyroid:'Щитовидная железа',
+    Minor_Salivary_Gland:'Малые слюнные железы',Pituitary:'Гипофиз',Thyroid:'Щитовидная железа',
     Bladder:'Мочевой пузырь',Skin:'Кожа',Muscle:'Мышцы',Bone:'Кости',
     Blood:'Кровь',Bone_Marrow:'Костный мозг',Lymph_Node:'Лимфоузлы',
     Esophagus:'Пищевод',Adrenal_Gland:'Надпочечники',Eye:'Глаза',Nerve:'Нервы',
@@ -319,11 +321,11 @@ const ORGAN_LABELS={
   },
   en:{
     Liver:'Liver',Lung:'Lungs',Heart:'Heart',Brain:'Brain',Kidney:'Kidneys',
-    Stomach:'Stomach',Pancreas:'Pancreas',Spleen:'Spleen',Colon:'Large intestine',
+    Stomach:'Stomach',Pancreas:'Pancreas',Spleen:'Spleen',Colon_Rectum:'Colon and rectum',
     Gallbladder:'Gallbladder',Appendix:'Appendix',Thymus:'Thymus',
     Breast:'Breast',Prostate:'Prostate',Ovary:'Ovaries',Uterus:'Uterus',
     Cervix:'Cervix uteri',Testis:'Testes',Small_Intestine:'Small intestine',
-    Salivary_Gland:'Salivary glands',Pituitary:'Pituitary gland',Thyroid:'Thyroid gland',
+    Minor_Salivary_Gland:'Minor salivary glands',Pituitary:'Pituitary gland',Thyroid:'Thyroid gland',
     Bladder:'Bladder',Skin:'Skin',Muscle:'Muscle',Bone:'Bones',
     Blood:'Blood',Bone_Marrow:'Bone marrow',Lymph_Node:'Lymph nodes',
     Esophagus:'Esophagus',Adrenal_Gland:'Adrenal glands',Eye:'Eyes',Nerve:'Nerves',
@@ -481,7 +483,7 @@ function updateUrl(organ){
 }
 function parseUrlOrgan(){
   const value=new URLSearchParams(location.search).get('organ');
-  const alias={gastric:'Stomach'};
+  const alias={gastric:'Stomach',colon:'Colon_Rectum',salivary_gland:'Minor_Salivary_Gland'};
   const o=value&&(alias[value.toLowerCase()]||Object.keys(C).find(k=>k.toLowerCase()===value.toLowerCase()));
   if(o&&C[o]) sel(o);
 }
@@ -514,9 +516,9 @@ const ORGAN_SYSTEMS=[
     {ru:'Нос / глотка / гортань',en:'Nose / pharynx / larynx'},{ru:'Трахея',en:'Trachea'},
     {ru:'Бронхи',en:'Bronchi'},{ru:'Лёгкие',en:'Lungs',map:'Lung'}]},
   {tKey:'sysDigest', items:[
-    {ru:'Слюнные железы',en:'Salivary glands',map:'Salivary_Gland'},{ru:'Пищевод',en:'Esophagus',map:'Esophagus'},
+    {ru:'Малые слюнные железы',en:'Minor salivary glands',map:'Minor_Salivary_Gland'},{ru:'Пищевод',en:'Esophagus',map:'Esophagus'},
     {ru:'Желудок',en:'Stomach',map:'Stomach'},{ru:'Двенадцатиперстная кишка',en:'Duodenum'},
-    {ru:'Тонкая кишка',en:'Small intestine',map:'Small_Intestine'},{ru:'Толстая кишка',en:'Large intestine',map:'Colon'},
+    {ru:'Тонкая кишка',en:'Small intestine',map:'Small_Intestine'},{ru:'Ободочная и прямая кишка',en:'Colon and rectum',map:'Colon_Rectum'},
     {ru:'Аппендикс',en:'Appendix',map:'Appendix'},{ru:'Прямая кишка',en:'Rectum'},
     {ru:'Печень',en:'Liver',map:'Liver'},{ru:'Жёлчный пузырь',en:'Gallbladder',map:'Gallbladder'},
     {ru:'Поджелудочная железа',en:'Pancreas',map:'Pancreas'},{ru:'Селезёнка',en:'Spleen',map:'Spleen'}]},
@@ -813,7 +815,7 @@ function cmpRows(s){
 /* Realistic organ hues (muted for dark UI — pink lungs, red heart, brown liver, etc.) */
 const ANATOMY_COL={
   Brain:'#b898a8',           Pituitary:'#9a88a0',
-  Eye:'#d8d0c0',             Salivary_Gland:'#d4a098',
+  Eye:'#d8d0c0',             Minor_Salivary_Gland:'#d4a098',
   Thyroid:'#b88870',         Esophagus:'#c4a088',
   Lung:'#c08080',            Heart:'#a84848',
   Breast:'#d4a0a0',          Liver:'#8b5c48',
@@ -822,7 +824,7 @@ const ANATOMY_COL={
   Pancreas:'#c4a860',        Adrenal_Gland:'#a89058',
   Thymus:'#c4b878',
   Kidney:'#9a6860',          Small_Intestine:'#d4b888',
-  Colon:'#a07868',           Bladder:'#c8b070',
+  Colon_Rectum:'#a07868',    Bladder:'#c8b070',
   Uterus:'#c08890',          Ovary:'#d4a090',
   Cervix:'#b87888',          Prostate:'#a89080',
   Testis:'#c4a888',          Bone:'#d8d0c4',
@@ -959,7 +961,7 @@ const GRP=[
   {tKey:'sysNervous', ico:'brain', o:['Brain','Pituitary','Eye','Nerve']},
   {tKey:'sysCardio',  ico:'heart', o:['Heart','Blood']},
   {tKey:'sysResp',    ico:'lung', o:['Lung','Thymus','Esophagus']},
-  {tKey:'sysDigest',  ico:'digest', o:['Salivary_Gland','Stomach','Liver','Gallbladder','Pancreas','Spleen','Small_Intestine','Colon','Appendix']},
+  {tKey:'sysDigest',  ico:'digest', o:['Minor_Salivary_Gland','Stomach','Liver','Gallbladder','Pancreas','Spleen','Small_Intestine','Colon_Rectum','Appendix']},
   {tKey:'sysEndocrine',ico:'flask', o:['Thyroid','Adrenal_Gland']},
   {tKey:'sysUrinary', ico:'droplet', o:['Kidney','Bladder']},
   {tKey:'sysFemale',  ico:'female', o:['Ovary','Uterus','Cervix']},
@@ -1283,9 +1285,11 @@ const ANATOMY={
     'M 244 62 A 6 3 0 1 0 256 62 A 6 3 0 1 0 244 62 Z '+
     'M 230 62 A 1.6 1.6 0 1 0 230.01 62 Z '+
     'M 250 62 A 1.6 1.6 0 1 0 250.01 62 Z'},
-  Salivary_Gland:  {pos:{x:240, y: 84}, side:'R', size:0,  z:3, d:
-    'M 222 80 Q 216 76 220 72 Q 228 70 232 76 Q 230 84 224 85 Z '+
-    'M 258 80 Q 264 76 260 72 Q 252 70 248 76 Q 250 84 256 85 Z'},
+  /* Schematic oral-region marker, not the paired major salivary glands. */
+  Minor_Salivary_Gland: {pos:{x:240, y:84}, side:'R', size:0, z:3, d:
+    'M 230 81 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0 '+
+    'M 238 84 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0 '+
+    'M 246 81 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0'},
 
   Thyroid:         {pos:{x:240, y:120}, anchor:{x:208, y:120}, side:'L', size:0,  z:2, d:
     'M 230 112 Q 224 116 226 126 L 229 130 Q 235 132 237 124 L 237 116 Q 235 112 230 112 Z '+
@@ -1311,7 +1315,7 @@ const ANATOMY={
   /* ABDOMEN — anterior view: liver left, stomach/spleen right */
   Liver:           {pos:{x:208, y:244}, anchor:{x:188, y:242}, side:'L', size:0, z:2, d:
     'M 186 224 Q 214 216 246 219 Q 268 223 274 236 Q 273 252 258 261 Q 224 269 198 264 Q 186 259 183 244 Q 182 230 186 224 Z'},
-  Gallbladder:     {pos:{x:210, y:276}, anchor:{x:182, y:276}, side:'L', size:0, mapHidden:true, z:3, d:
+  Gallbladder:     {pos:{x:210, y:276}, anchor:{x:182, y:276}, side:'L', size:0, showWhenPopulated:true, z:3, d:
     'M 206 262 Q 216 260 218 270 Q 219 282 212 290 Q 204 292 202 282 Q 201 270 206 262 Z'},
   Stomach:         {pos:{x:258, y:242}, anchor:{x:298, y:238}, side:'R', size:0, z:4, d:
     'M 248 224 Q 252 218 258 220 Q 268 224 272 236 Q 274 248 268 258 Q 258 264 248 260 Q 240 252 242 240 Q 244 230 248 224 Z'},
@@ -1327,7 +1331,7 @@ const ANATOMY={
     'M 264 234 Q 272 232 278 236 Q 272 240 266 238 Z'},
 
   /* INTESTINES — organic colon frame; irregular small-bowel loops */
-  Colon:           {pos:{x:240, y:302}, anchor:{x:302, y:298}, side:'R', size:0, z:2, colon:true, d:
+  Colon_Rectum:    {pos:{x:240, y:302}, anchor:{x:302, y:298}, side:'R', size:0, z:2, colon:true, d:
     'M 236 346 Q 252 344 264 334 Q 278 318 284 296 Q 288 276 282 260 Q 272 252 254 254 Q 236 256 220 262 Q 204 270 196 286 Q 190 304 196 322 Q 206 338 224 344 Q 230 346 236 346 Z '+
     'M 222 288 Q 240 284 258 288 Q 272 296 274 310 Q 270 324 254 330 Q 236 332 220 324 Q 210 312 212 298 Q 216 290 222 288 Z'},
   Small_Intestine: {pos:{x:240, y:306}, anchor:{x:240, y:306}, side:'L', size:0, z:3, smallBowel:true, d:
@@ -1338,7 +1342,7 @@ const ANATOMY={
     'M 230 316 Q 242 312 254 318 Q 250 330 236 332 Q 226 326 230 316 Z '+
     'M 248 318 Q 260 314 266 324 Q 258 334 246 330 Q 242 324 248 318 Z '+
     'M 236 300 Q 246 296 250 304 Q 244 312 234 310 Q 232 304 236 300 Z'},
-  Appendix:        {pos:{x:198, y:348}, anchor:{x:178, y:348}, side:'L', size:0, mapHidden:true, z:5, d:
+  Appendix:        {pos:{x:198, y:348}, anchor:{x:178, y:348}, side:'L', size:0, showWhenPopulated:true, z:5, d:
     'M 200 332 Q 192 336 190 346 Q 192 356 198 359 Q 203 353 201 344 Q 200 336 200 332 Z'},
 
   /* PELVIS */
@@ -1456,7 +1460,8 @@ function projectCard(r){
   const tag=projectStatusHtml(r);
   const pan=r.isPan?`<span class="status pan">${t('panBadge')}</span>`:'';
   const organs=r.organs.map(x=>organDisplayName(x)).join(', ');
-  const tmt=r.tmt?`<span class="meta-pill">${esc(r.tmt)}</span>`:'';
+  const title=(r.Title||'').trim();
+  const description=(r['Short Description']||r['Experimental Design']||r.anatomy?.measured_material||'').trim();
   const proteinBadges=window.ProteinAtlas?.proteinBadgesHtml?.(r)||'';
   const proteins=proteinBadges?`<span title="${esc(t('sheetCountHint'))}">${proteinBadges}</span>`:'';
   const platform=r.platform?`<span class="meta-pill">${esc(r.platform.slice(0,28))}</span>`:'';
@@ -1471,7 +1476,7 @@ function projectCard(r){
   ].join('');
   const linkProj=projHref
     ? `<a class="plink plink-db" href="${esc(projHref)}" target="_blank" rel="noopener" title="${L('Открыть в','Open in')} ${esc(r.db||'database')}">
-         <span class="li">DB</span><span class="lt">${esc(r.db||'Database')}</span></a>`
+         <span class="li">DB</span><span class="lt">${L('Проект','Project')} · ${esc(r.db||'Database')}</span></a>`
     : `<span class="plink disabled" title="No URL"><span class="li">DB</span><span class="lt">—</span></span>`;
   const linkArt=pmHref
     ? `<a class="plink plink-art" href="${esc(pmHref)}" target="_blank" rel="noopener" title="${L('Открыть статью в PubMed','Open article on PubMed')}">
@@ -1479,7 +1484,7 @@ function projectCard(r){
     : `<span class="plink disabled" title="No PMID"><span class="li">PMID</span><span class="lt">—</span></span>`;
   const linkGh=`<a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener" title="${L('Файлы проекта на GitHub','Project files on GitHub')}"
         onmouseup="if(event.button===1){window.open('${esc(ghAlt)}','_blank')}">
-         <span class="li">GH</span><span class="lt">${L('Результаты','Results')}</span></a>`;
+         <span class="li">GH</span><span class="lt">${L('Данные','Data')}</span></a>`;
   return `<div class="proj-card">
     <div class="proj-head">
       <div class="proj-id-block">
@@ -1488,10 +1493,12 @@ function projectCard(r){
       </div>
       <div class="proj-organs">${esc(organs)}</div>
     </div>
+    ${title?`<h3 class="proj-title">${esc(title)}</h3>`:''}
+    ${description?`<p class="proj-description">${esc(description)}</p>`:''}
     <div class="proj-disease" title="${esc(r.dis)}">${esc(projectDiseaseLabel(r))}<span style="color:var(--t3);font-size:10px"> · ${esc((isCellModel(r)&&r.healthy?r.anatomy.measured_material:(r.dis||'')).slice(0,80))}</span></div>
     <div class="proj-meta">
       <span class="meta-pill subtle">${esc(r.st||'—')}</span>
-      ${cohort}${tmt}${platform}${proteins}
+      ${cohort}${platform}${proteins}
     </div>
     <details class="project-anatomy"><summary>${L('Материал и анатомический контекст','Material and anatomical context')}</summary>${anatomicalContextHtml(r)}</details>
     <div class="proj-links">
@@ -1517,7 +1524,6 @@ function projDossier(r){
   const fld=(label,val)=>val?`<div class="dos-row"><span class="dos-k">${label}</span><span class="dos-v">${esc(val)}</span></div>`:'';
   /* Selection rationale (mirrors the formal inclusion criteria in METHODS.md) */
   const crit=[L2('Человек','Human')];
-  if(r.tmt) crit.push('TMT: '+r.tmt);
   if(r.proteinCount) crit.push(`${r.proteinCount.toLocaleString()} ${t('proteins')}`);
   crit.push(`${L2('категории материала','material categories')}: ${organs}`);
   if(r.st) crit.push(r.st);
@@ -1537,9 +1543,7 @@ function projDossier(r){
   /* Methods / acquisition & quantification */
   const methods=[
     fld(L2('MS-платформа','MS platform'),v('Platform MS (Unified)')),
-    fld(L2('TMT-метка','TMT label'),v('TMT Label (Unified)')),
     fld(L2('Формат количественной оценки','Quantification format'),v('Quantification_Format')),
-    fld(L2('Каналы TMT','TMT channels used'),v('TMT Channels Used')),
     fld(L2('Нормализация','Normalization'),v('Normalization Strategy')),
     fld('FDR (%)',v('FDR (Unified %)')),
     fld(L2('База FASTA','FASTA database'),[v('FASTA (Unified)'),v('FASTA Year')].filter(Boolean).join(' · ')),
@@ -1650,7 +1654,7 @@ function formatMapOrganStats(s){
 
 function mapOrganVisible(o){
   const a=ANATOMY[o];
-  return a&&!SYSTEMIC.has(o)&&!a.systemic&&!a.skeleton&&!a.mapHidden;
+  return a&&!SYSTEMIC.has(o)&&!a.systemic&&!a.skeleton&&!a.mapHidden&&(!a.showWhenPopulated||organCount(o)>0);
 }
 
 function organInlineGhostLabel(o){
@@ -1993,9 +1997,10 @@ function sel(o){
     <div class="ms"><div class="v" style="color:${PASTEL_NORMAL}">${nHealthy}</div><div class="l">${L("Проекты: non-tumor","Non-tumor projects")}</div></div>
     <div class="ms"><div class="v">${ss.length}</div><div class="l">${t('sampleTypes')}</div></div>
     <div class="ms" title="${esc(t('patSampHint'))}"><div class="v">${nPat?sumPat.toLocaleString():'—'}</div><div class="l">${t('sumPatients')}</div></div>
-    <div class="ms" title="${esc(L('Поля Male/Female каталога; единицу учёта см. в аннотации проекта','Catalog Male/Female fields; see project annotation for counting units'))}"><div class="v">${nSex?`${sumMale.toLocaleString()} / ${sumFemale.toLocaleString()}`:'—'}</div><div class="l">M / F</div></div>
+    <div class="ms" title="${esc(t('patSampHint'))}"><div class="v">${nSex?`${sumMale.toLocaleString()} / ${sumFemale.toLocaleString()}`:'—'}</div><div class="l">${L('М / Ж в проектах','M / F in projects')}</div></div>
     <div class="ms" title="${esc(t('patSampHint'))}"><div class="v">${nSamp?sumSamp.toLocaleString():'—'}</div><div class="l">${t('sumSamples')}</div></div>
   </div>
+  <p class="cohort-totals-note">${t('cohortTotalsNote')}</p>
   <p class="prot-hint">${L('Фильтры tumor/non-tumor относятся к проекту целиком; состав образцов уточняется в Annotation. В CSV сохранены исходные метки Status: Cancer = tumor, Normal = non-tumor.','Tumor/non-tumor filters classify whole projects; consult Annotation for sample composition. CSV retains the original Status labels: Cancer = tumor, Normal = non-tumor.')}</p>
   ${compareBlock(o)}
   ${window.ProteinAtlas?ProteinAtlas.organProteinsSummaryHtml(o,uniqRows):''}

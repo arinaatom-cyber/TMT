@@ -348,6 +348,9 @@ body.map-layout .app{min-height:0;padding-right:0}
 #dc .proj-links{flex-wrap:wrap;min-width:0}
 #dc .proj-links .plink{flex:1 1 100px;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 #dc .proj-links .lt{min-width:0}
+.proj-title{font-size:14px;line-height:1.5;color:var(--t1);margin:10px 0 6px;font-weight:600}
+.proj-description{font-size:14px;line-height:1.5;color:var(--t2);margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cohort-totals-note{font-size:14px;line-height:1.5;color:var(--t2);margin:8px 0 12px}
 
 .extras-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
 .extras-block summary{padding:10px 14px;cursor:pointer;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--t2);list-style:none}
@@ -519,7 +522,7 @@ footer a{color:var(--accent);text-decoration:none}
     <section id="categoryBrowser" class="category-browser" aria-label="Anatomical and biological-material categories"></section>
     <p class="mobile-map-hint">Swipe horizontally to explore the map, or choose a category above.</p>
     <div class="body-wrap" id="bw" tabindex="0" role="region" aria-label="Organ map; scroll horizontally on small screens"></div>
-    <p class="body-caption" id="bodyCaption" data-i18n="bodyCap">Female (left) · Male (right) · labels on both sides</p>
+    <p class="body-caption" id="bodyCaption" data-i18n="bodyCap">Female and male anatomical diagrams. Project counts are shared, not separated by participant sex.</p>
     <p class="body-anatomy-note" id="bodyAnatomyNote" data-i18n="anatomyNote">Schematic anterior view. Organs are not shown to scale. Retroperitoneal organs are projected onto the anterior view.</p>
     <div class="material-chart-wrap" id="materialChartWrap">
       <h4 class="sec-h" data-i18n="matChartTitle">Sample material by organ</h4>
@@ -678,6 +681,6 @@ function toggleTheme(){
 })();
 </script>
 <script src="anatomy.js?v=20261112-anatomy-review"></script>
-<script src="app.js?v=20261208-reader"></script>
+<script src="app.js?v=20261208-organ-links"></script>
 </body>
 </html>
