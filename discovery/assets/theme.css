@@ -449,9 +449,8 @@ code {
 }
 
 .table-unified .cell-analysis .cell-bullets {
-  max-height: 11em;
-  overflow-y: auto;
-  overflow-x: hidden;
+  max-height: none;
+  overflow: visible;
   padding-right: 4px;
 }
 
@@ -572,6 +571,17 @@ a.id-no-acc:hover {
 .table-unified .col-data { width: 10%; }
 .table-unified .col-links { width: 8%; }
 .table-unified .col-title { width: 12%; }
+
+/* Explicit columns also apply when the first header row contains colspans. */
+.table-unified table.data-table { min-width: 2380px; }
+.table-unified table.data-table th,
+.table-unified table.data-table td { width: auto; }
+.table-unified td .badge {
+  white-space: normal;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
 
 .table-unified .col-id { min-width: 0; }
 .table-unified .col-year { min-width: 0; }

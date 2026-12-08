@@ -456,6 +456,14 @@ footer a{color:var(--accent);text-decoration:none}
 .category-browser p{font-size:12px;line-height:1.45;margin:7px 0 0}.project-anatomy{margin:8px 0;font-size:12px}.project-anatomy summary{cursor:pointer;font-weight:600}
 .anatomy-context{margin:8px 0;font-size:12px;line-height:1.5}.anatomy-context>div{margin-bottom:6px}.anatomy-context dt{font-weight:600}.anatomy-context dd{margin:0;overflow-wrap:anywhere}
 </style>
+<style>
+.mobile-map-hint{display:none}
+@media(max-width:700px){
+  .mobile-map-hint{display:block;font-size:13px;line-height:1.5;margin:8px 0}
+  .app.map-click-only .body-wrap{overflow-x:auto;overscroll-behavior-x:contain}
+  .app.map-click-only .body-wrap svg{width:1100px;min-width:1100px;max-width:none;height:auto;max-height:none}
+}
+</style>
 </head>
 <body>
 
@@ -509,7 +517,8 @@ footer a{color:var(--accent);text-decoration:none}
 <div class="app">
   <div class="body-col">
     <section id="categoryBrowser" class="category-browser" aria-label="Anatomical and biological-material categories"></section>
-    <div class="body-wrap" id="bw"></div>
+    <p class="mobile-map-hint">Swipe horizontally to explore the map, or choose a category above.</p>
+    <div class="body-wrap" id="bw" tabindex="0" role="region" aria-label="Organ map; scroll horizontally on small screens"></div>
     <p class="body-caption" id="bodyCaption" data-i18n="bodyCap">Female (left) · Male (right) · labels on both sides</p>
     <p class="body-anatomy-note" id="bodyAnatomyNote" data-i18n="anatomyNote">Schematic anterior view. Organs are not shown to scale. Retroperitoneal organs are projected onto the anterior view.</p>
     <div class="material-chart-wrap" id="materialChartWrap">
