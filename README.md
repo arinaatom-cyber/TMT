@@ -1,11 +1,11 @@
-# TMT Atlas — Human Proteomics Project Catalog
+# TMT Atlas: Human Proteomics Project Catalog
 
 An interactive, organ-level map of **human TMT (Tandem Mass Tag) multiplex proteomics
 projects**, curated from public repositories and rendered on an anatomically scaled
 body. Each project is fully traceable: click any project to open a **dossier** that
 shows *why it was included*, the *selection criteria*, the *study design*, the *cohort
 that was collected*, the *main finding of the source article*, the *methods*, *data
-caveats*, and *all source links* (database, PubMed, result files, spreadsheet row).
+caveats*, and *all source links* (database, PubMed, project files, project catalogue).
 
 **Live site:** https://arinaatom-cyber.github.io/TMT/
 
@@ -37,7 +37,7 @@ This atlas consolidates such projects into a single, queryable, reproducible res
 
 ## Data at a glance
 
-The live catalog lists **120 projects**. Donor and sample counts belong to each project; overlapping cohorts must not be added together as if they were unique people.
+The live catalog lists **120 projects**. Counts cover all samples in the selected projects, not only those from the selected organ. Participants and samples may overlap across projects.
 
 **Zenodo archive (all versions):** https://doi.org/10.5281/zenodo.24014679
 
@@ -45,11 +45,17 @@ The Zenodo record https://doi.org/10.5281/zenodo.24109808 holds 69 category arch
 
 Project ZIP archives are in https://github.com/arinaatom-cyber/tmt-projects/tree/main/Projects. The Zenodo record is a separate archived copy.
 
+Each project has a ZIP archive and a README describing its files.
+
+## [Search archive](discovery/)
+
+Search results from 10 August 2026.
+
 ---
 
 ## How a reader uses it (5 → 10 seconds)
 
-1. **Land on the map** — the headline states what the atlas is and the totals.
+1. **Land on the map.** The headline states what the atlas is and the totals.
 2. **Pick an organ** (click on the body or the system list on the left).
 3. The right panel shows the organ’s **projects, cancer/normal split, disease groups,
    sample types, and Σ patients / Σ samples**.
@@ -58,9 +64,9 @@ Project ZIP archives are in https://github.com/arinaatom-cyber/tmt-projects/tree
    - **Study design**
    - **What was collected (cohort)**
    - **Main finding of the article**
-   - **Methods** (MS platform, TMT label, FDR, FASTA, modifications, normalization)
+   - **Methods**
    - **Data caveats**
-   - **Sources** — database page, PubMed article, result files, spreadsheet row.
+   - **Sources:** database page, PubMed article, project files, project catalogue.
 
 ---
 
@@ -77,7 +83,7 @@ Project ZIP archives are in https://github.com/arinaatom-cyber/tmt-projects/tree
 │   ├── project-stats.json     # Recomputed per-project statistics
 │   └── project-cache/         # Cached repository metadata per accession
 ├── scripts/                   # Python/PowerShell build & QC utilities
-├── discovery/                 # Static discovery sub-site (new-project monitoring)
+├── discovery/                 # Search results from 10 August 2026
 ├── METHODS.md                 # Inclusion criteria, sources, classification, QC
 ├── DATA_DICTIONARY.md         # Every column in projects.csv, defined
 └── LICENSE

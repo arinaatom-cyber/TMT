@@ -177,9 +177,9 @@ const I18N={
     navMap:'Карта',navAbout:'О проекте',navGithub:'GitHub',navDictionary:'Словарь',navMethods:'Методы',
     footerGithub:'GitHub',footerDictionary:'Словарь',footerMethods:'Методы',footerSheet:'Каталог',
     uvpTitle:'Атлас TMT-протеомики человека',
-    patients:'пациентов',samples:'образцов',patientsShort:'пациент.',samplesShort:'обр.',
+    patients:'пациентов',samples:'образцов',patientsShort:'пациентов / доноров',samplesShort:'образцов',
     sumPatients:'Σ пациентов / доноров в проектах',sumSamples:'Σ образцов в проектах',
-    patSampHint:"Суммы целых выбранных проектов, без отбора образцов выбранного органа. Сообщённые значения не являются независимо подтверждёнными числами доноров; единицы учёта могут различаться, повторные участники не исключены. Проверьте Annotation перед объединением.",
+    patSampHint:"Учтены все образцы выбранных проектов, а не только образцы выбранного органа. Участники и образцы могут повторяться в разных проектах.",
     cohortTotalsNote:'Суммы относятся к выбранным проектам целиком, а не только к этому органу. Для многоорганных проектов нужен отбор образцов по Annotation. Это не число уникальных участников объединённой когорты.',
     validWarn:'Проверьте фильтр или источник данных',validFilter:'Показано с фильтром',searchOrgan:'Поиск органа…',
     allDb:'Все базы',refresh:'Обновить',share:'Ссылка',legend:'Легенда · точки',
@@ -194,7 +194,7 @@ const I18N={
     pelvisTip:'Анатомическая схема; числа проектов не разделены по полу участников.',
     sortBy:'Сортировка',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Диагноз',
     projSearch:'Поиск в проектах…',updated:'Загружено в браузер',dataFromSheet:'Google Sheet',dataFromBundle:'каталог сайта',
-    linkCopied:'Ссылка скопирована',openSheet:'Каталог GitHub',
+    linkCopied:'Ссылка скопирована',openSheet:'Каталог проектов',
     protSummary:'Белки в органе',protIndexHint:'Справочные списки белков собраны отдельно и имеют собственную дату сборки. Это не новый пересчёт текущих 120 пакетов; числа в карточках берутся из основного каталога.',
     sheetCountHint:'Proteins Quantified — из каталога data/projects.csv; для большинства проектов — UniProt из Atlas summary.',
     resultFile:'Result Files',geneIds:'гены',compareBy:'UniProt или ген',
@@ -256,9 +256,9 @@ const I18N={
     navMap:'Map',navAbout:'About',navGithub:'GitHub',navDictionary:'Dictionary',navMethods:'Methods',
     footerGithub:'GitHub',footerDictionary:'Dictionary',footerMethods:'Methods',footerSheet:'Catalog',
     uvpTitle:'Human TMT proteomics atlas',
-    patients:'patients',samples:'samples',patientsShort:'pat.',samplesShort:'smp.',
+    patients:'patients',samples:'samples',patientsShort:'Patients / donors',samplesShort:'Samples',
     sumPatients:'Σ patients / donors in projects',sumSamples:'Σ samples in projects',
-    patSampHint:"Totals for whole selected projects, without selecting samples from this organ. Reported values are not independently verified donor counts; counting units can differ and repeated participants are not removed. Check Annotation before combining cohorts.",
+    patSampHint:"Counts cover all samples in the selected projects, not only those from the selected organ. Participants and samples may overlap across projects.",
     cohortTotalsNote:'Totals cover the selected projects in full, not only this organ. Multi-organ projects require sample selection using Annotation. These are not unique-participant counts for a combined cohort.',
     validWarn:'Check filter or data source',validFilter:'Showing filtered set',searchOrgan:'Search organ…',
     allDb:'All databases',refresh:'Refresh',share:'Copy link',legend:'Legend · dots',
@@ -273,7 +273,7 @@ const I18N={
     pelvisTip:'Anatomical diagram; project counts are not separated by participant sex.',
     sortBy:'Sort',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Disease',
     projSearch:'Search projects…',updated:'Catalog loaded',dataFromSheet:'Google Sheet',dataFromBundle:'site catalog',
-    linkCopied:'Link copied',openSheet:'Catalog on GitHub',
+    linkCopied:'Link copied',openSheet:'Project catalogue',
     protSummary:'Proteins in organ',protIndexHint:'Organ protein lists come from a separately built reference index (data/organ-proteome.json) with its own build date. Counts on project cards come from the main catalog, not from that index alone.',
     sheetCountHint:'Proteins quantified: from data/projects.csv; for most projects this is unique UniProt from the Atlas summary.',
     resultFile:'Result Files',geneIds:'genes',compareBy:'UniProt or gene',
@@ -385,8 +385,8 @@ Object.assign(I18N.ru, {
   noOrganMatches:'Для этой категории нет проектов с выбранными фильтрами. Сбросьте или измените фильтры.',
   wholeOrganIndex:'Исторический индекс не отфильтрован по образцам выбранного органа и не подтверждает измеренный органоспецифичный протеом. Фильтры проектов не сужают этот индекс категории.'
 });
-Object.assign(I18N.en, {"explore0":"Explore TMT Atlas","explore1":"Browse the curated catalog, access project data or explore the search archive.","explore2":"Organ Map","explore3":"Explore studies by organ. View cohorts, study design, methods and limitations.","explore4":"Open Organ Map →","explore5":"Discovery search archive","explore6":"Saved candidate searches from 10 August 2026, separate from the current curated catalog.","explore7":"Saved search profile →","explore8":"Archived search results →","explore9":"Archived screening notes →","explore10":"Historical catalog profile →","explore11":"Search candidates are not accepted catalog entries. The historical profile contains 123 records; the current catalog contains 120 projects.","explore12":"Data and downloads","explore13":"Project descriptions, protein data, sample annotations and archived releases.","explore14":"GitHub Projects →","explore15":"Zenodo archive →","explore16":"Data Dictionary →","explore17":"Show details","explore18":"Study description, file contents and limitations.","explore19":"Study metadata and dataset counts.","explore20":"Links between measurement columns, samples and experimental conditions.","explore21":"Protein identifiers and quantitative values.","explore22":"Available sample or donor information.","explore23":"Excel workbook","explore24":"Project tables in separate worksheets.","explore25":"All 120 projects have ZIP packages. Zenodo groups project CSV tables into category archives; the supplementary tables are separate Excel workbooks. Each README lists the contents.","explore26":"GitHub access is required. Zenodo file access is restricted."});
-Object.assign(I18N.ru, {"explore0":"Исследуйте TMT Atlas","explore1":"Каталог исследований, данные проектов и архив поиска.","explore2":"Карта органов","explore3":"Просматривайте исследования по органам: когорты, дизайн, методы и ограничения.","explore4":"Открыть карту органов →","explore5":"Архив поиска Discovery","explore6":"Сохранённый поиск кандидатов от 10 августа 2026 года, отдельно от текущего каталога.","explore7":"Профиль поиска →","explore8":"Архив результатов поиска →","explore9":"Архив заметок об отборе →","explore10":"Исторический профиль каталога →","explore11":"Кандидаты поиска не являются принятыми проектами каталога. В историческом профиле 123 записи; в текущем каталоге 120 проектов.","explore12":"Данные и загрузки","explore13":"Описания проектов, белковые данные, аннотации образцов и архивные версии.","explore14":"Проекты на GitHub →","explore15":"Архив Zenodo →","explore16":"Словарь данных →","explore17":"Подробнее","explore18":"Описание исследования, содержимое файлов и ограничения.","explore19":"Метаданные исследования и счётчики набора данных.","explore20":"Связи между столбцами измерений, образцами и условиями эксперимента.","explore21":"Идентификаторы белков и количественные значения.","explore22":"Доступные сведения об образцах или донорах.","explore23":"Книга Excel","explore24":"Таблицы проекта на отдельных листах.","explore25":"Для всех 120 проектов есть ZIP-пакеты. В Zenodo таблицы CSV сгруппированы по категориям; дополнительные таблицы представлены отдельными книгами Excel. Состав указан в README.","explore26":"Для GitHub необходим доступ. Доступ к файлам Zenodo ограничен."});
+Object.assign(I18N.en, {"explore0":"Explore TMT Atlas","explore1":"Browse the curated catalog, access project data or explore the search archive.","explore2":"Organ Map","explore3":"Explore studies by organ. View cohorts, study design, methods and limitations.","explore4":"Open Organ Map →","explore5":"Search archive","explore6":"Search results from 10 August 2026.","explore7":"Saved search profile →","explore8":"Archived search results →","explore9":"Archived screening notes →","explore10":"Historical catalog profile →","explore12":"Project files","explore13":"Each project has a ZIP archive and a README describing its files.","explore14":"Project files →","explore15":"Zenodo archive →","explore16":"Data Dictionary →","explore17":"Show details","explore18":"Study description, file contents and limitations.","explore19":"Study metadata and dataset counts.","explore20":"Links between measurement columns, samples and experimental conditions.","explore21":"Protein identifiers and quantitative values.","explore22":"Available sample or donor information.","explore23":"Excel workbook","explore24":"Project tables in separate worksheets.","explore26":"GitHub access is required. Zenodo file access is restricted."});
+Object.assign(I18N.ru, {"explore0":"Исследуйте TMT Atlas","explore1":"Каталог исследований, данные проектов и архив поиска.","explore2":"Карта органов","explore3":"Просматривайте исследования по органам: когорты, дизайн, методы и ограничения.","explore4":"Открыть карту органов →","explore5":"Архив поиска","explore6":"Результаты поиска от 10 августа 2026 года.","explore7":"Профиль поиска →","explore8":"Архив результатов поиска →","explore9":"Архив заметок об отборе →","explore10":"Исторический профиль каталога →","explore12":"Файлы проектов","explore13":"Для каждого проекта есть ZIP-архив и README с описанием файлов.","explore14":"Файлы проектов →","explore15":"Архив Zenodo →","explore16":"Словарь данных →","explore17":"Подробнее","explore18":"Описание исследования, содержимое файлов и ограничения.","explore19":"Метаданные исследования и счётчики набора данных.","explore20":"Связи между столбцами измерений, образцами и условиями эксперимента.","explore21":"Идентификаторы белков и количественные значения.","explore22":"Доступные сведения об образцах или донорах.","explore23":"Книга Excel","explore24":"Таблицы проекта на отдельных листах.","explore26":"Для GitHub необходим доступ. Доступ к файлам Zenodo ограничен."});
 function i18nApply(){
   document.querySelectorAll('[data-i18n]').forEach(el=>{
     const k=el.getAttribute('data-i18n');if(I18N[lang][k]) el.textContent=I18N[lang][k];
@@ -1484,7 +1484,7 @@ function projectCard(r){
     : `<span class="plink disabled" title="No PMID"><span class="li">PMID</span><span class="lt">—</span></span>`;
   const linkGh=`<a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener" title="${L('Файлы проекта на GitHub','Project files on GitHub')}"
         onmouseup="if(event.button===1){window.open('${esc(ghAlt)}','_blank')}">
-         <span class="li">GH</span><span class="lt">${L('Данные','Data')}</span></a>`;
+         <span class="li">GH</span><span class="lt">${L('Файлы проекта','Project files')}</span></a>`;
   return `<div class="proj-card">
     <div class="proj-head">
       <div class="proj-id-block">
@@ -1530,8 +1530,8 @@ function projDossier(r){
   const critChips=crit.map(c=>`<span class="dos-chip">${esc(c)}</span>`).join('');
   /* Cohort composition */
   const cohort=[
-    fld(L2('Образцы по каталогу','Reported samples'),v('Total Samples')),
-    fld(L2('Пациенты / доноры по каталогу','Reported patients / donors'),v('Patients / donors')),
+    fld(L2('Образцы','Samples'),v('Total Samples')),
+    fld(L2('Пациенты / доноры','Patients / donors'),v('Patients / donors')),
     fld(L2('Мужчины','Male'), (r.male!=null?String(r.male):v('Male')) || ''),
     fld(L2('Женщины','Female'), (r.female!=null?String(r.female):v('Female')) || ''),
     fld(L2('Пол не указан','Sex unknown'), (r.sexUnknown!=null?String(r.sexUnknown):v('Sex unknown')) || ''),
@@ -1574,15 +1574,15 @@ function projDossier(r){
     ${sec(L('Что собрано · когорта','What was collected · cohort'),cohort?`<p class="dos-note">${L('Сообщённые значения проекта, не независимо подтверждённые числа доноров. Единицы учёта образцов и пола могут различаться; перед сравнением проверьте Annotation и Summary.','Reported project values, not independently verified donor totals. Sample and sex-count units can differ; consult Annotation and Summary before comparing cohorts.')}</p><div class="dos-grid">${cohort}</div>`:'')}
     ${sec(L('Ключевой вывод статьи','Main finding of the article'),findings?`<p class="dos-find">${esc(findings)}</p>`:'')}
     ${sec(L('Аннотация','Summary'),summary?`<p class="dos-text">${esc(summary)}</p>`:'')}
-    ${sec(L('Методы · получение и количественная оценка','Methods · acquisition & quantification'),methods?`<div class="dos-grid">${methods}</div>`:'')}
+    ${sec(L('Методы','Methods'),methods?`<div class="dos-grid">${methods}</div>`:'')}
     ${caveats?sec(L('Ограничения данных','Data caveats'),`<p class="dos-caveat">⚠ ${esc(caveats)}</p>`):''}
     ${sec(L('Источники · откуда данные','Sources · provenance'),
       `<div class="dos-links">
         ${projHref?`<a class="plink plink-db" href="${esc(projHref)}" target="_blank" rel="noopener"><span class="li">DB</span><span class="lt">${esc(r.db||'Database')}</span></a>`:''}
         ${pmHref?`<a class="plink plink-art" href="${esc(pmHref)}" target="_blank" rel="noopener"><span class="li">PMID</span><span class="lt">${esc(r.pmid)}</span></a>`:''}
-        <a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener"><span class="li">GH</span><span class="lt">${L('Файлы результатов · нужен доступ','Result files · access required')}</span></a>
+      <a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener"><span class="li">GH</span><span class="lt">${L('Файлы проекта','Project files')}</span></a>
         <a class="plink" href="${esc(ghHref.replace('/tree/','/blob/')+'/README.md')}" target="_blank" rel="noopener">${L('Описание проекта · README','Project README')}</a>
-        <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/projects.csv" target="_blank" rel="noopener"><span class="li">CSV</span><span class="lt">${L('Каталог CSV','Catalog CSV')}</span></a>
+      <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/projects.csv" target="_blank" rel="noopener"><span class="li">CSV</span><span class="lt">${L('Каталог проектов','Project catalogue')}</span></a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/proteomics_stats.json" target="_blank" rel="noopener">proteomics_stats.json</a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/pdc-summary-overrides.json" target="_blank" rel="noopener">pdc-summary-overrides.json</a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/project-anatomy.json" target="_blank" rel="noopener">${L('Анатомическая разметка','Anatomical metadata')}</a>
