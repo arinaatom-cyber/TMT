@@ -4942,7 +4942,7 @@
     "PDC000434": {
       "project_id": "PDC000434",
       "exact_id": "PDC000434",
-      "measured_material": "Primary lung adenocarcinoma tumor tissue",
+      "measured_material": "Primary lung adenocarcinoma tissue collected by whole-tumor laser microdissection, including tumor cells and stroma.",
       "material_type": "Tissue",
       "primary_site": [
         "Bronchus and lung"
@@ -5789,7 +5789,7 @@
     "PDC000585": {
       "project_id": "PDC000585",
       "exact_id": "PDC000585",
-      "measured_material": "Bulk high-grade serous carcinoma tumor tissue; laser microdissection-enriched high-grade serous carcinoma tumor epithelium; laser microdissection-enriched stromal compartment in a subset",
+      "measured_material": "Bulk/non-enriched high-grade serous carcinoma tumor tissue collected by laser microdissection (LMD).",
       "material_type": "Tissue",
       "primary_site": [
         "Retroperitoneum and peritoneum",
@@ -6689,15 +6689,17 @@
       ],
       "cell_line_origin": [],
       "navigation_terms": [
-        "Blood"
+        "Blood",
+        "Bone marrow"
       ],
       "categories": [
-        "Blood"
+        "Blood",
+        "Bone_Marrow"
       ],
       "navigation_basis": "selected archived specimen metadata",
       "s1_organ_display": "Blood [sampling-site navigation; original labels retained in project metadata]",
       "uncertainty": [
-        "Archived selected Annotation specifies G-CSF-mobilized blood/leukapheresis product. Bone marrow in legacy project Organ is not used as a selected collection-site tag."
+        "Table S1 describes AML cells originating from peripheral blood or bone marrow and healthy comparator cells from G-CSF-mobilized leukapheresis products. Archived Annotation/Samples do not resolve this distinction by participant; individual collection-site assignments remain unverified."
       ],
       "evidence": [
         {
