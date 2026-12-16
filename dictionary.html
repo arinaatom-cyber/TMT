@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Atlas data dictionary — Human TMT Proteome Atlas</title>
+<title>Atlas data dictionary: Human TMT Proteome Atlas</title>
 <meta name="description" content="Definitions and counting conventions for the TMT Atlas catalog, project tables and protein identifiers.">
 <link rel="canonical" href="https://arinaatom-cyber.github.io/TMT/dictionary.html">
 <script src="site-theme.js?v=20261208-reader"></script>
@@ -41,9 +41,9 @@ tr:nth-child(even) td{background:rgba(255,255,255,.02)}
   <p>Definitions for the project catalog and the Summary, Annotation, Result and Samples tables. Original field names and definitions are shown in English.</p>
   <details>
     <summary>How to interpret counts and identifiers</summary>
-    <p>Measurement columns, biological profiles and donors are different units. Counts are reported project values, not independently verified donor totals, and may differ between the catalog and a project Summary. Check the source annotations before comparing or combining counts. A control label does not necessarily mean a healthy donor.</p>
-    <p>Protein counts use unique base UniProt IDs, combining isoform suffixes and selecting the first meaningful identifier in the first group. Rows without measurements can be included, so an identifier count is not a count of proteins quantified in every sample.</p>
-    <p>An accepted identifier is not proof of human-only origin or a verified match to the original source identifier. See the reader guide for definitions, identifier rules and counting conventions. Checking protein identifiers does not validate cohort counts.</p>
+    <p>Cohort counts follow Table S1 and may differ from project Summary files. Measurement columns, biological profiles and donors are distinct units; donor totals have not been independently verified. Control samples do not necessarily come from healthy donors.</p>
+    <p>Protein counts represent unique base UniProt accessions, with isoforms combined and the first meaningful identifier retained from the first group. Rows without numerical measurements may contribute identifiers; these counts do not indicate quantification in every sample.</p>
+    <p>Identifier matching alone does not establish species or correspondence to the original source identifier. The reader guide describes identifier selection and counting conventions.</p>
   </details>
   <nav class="nav" aria-label="Downloads">
     <a href="./">← Organ map</a>

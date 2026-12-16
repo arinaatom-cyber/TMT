@@ -1,4 +1,4 @@
-# Data dictionary — `data/projects.csv` (short index)
+# Data dictionary: `data/projects.csv` (short index)
 
 > **Full dictionary:** [`data/Atlas_data_dictionary.csv`](data/Atlas_data_dictionary.csv) (English, 1:1 with file headers) · [Browse on site](dictionary.html) · [`Atlas_reader_guide.md`](data/Atlas_reader_guide.md)
 
@@ -18,7 +18,7 @@ in‑app **project dossier** are marked ★.
 
 ## Cohort composition
 
-The map uses cohort fields as reported in `projects.csv`, not values refreshed from current project Summary files. Legacy cohort overrides are disabled; only the audited protein metric may override its catalog value. The definitions below describe intended units, not independently verified donor counts or units. Catalog-to-Summary differences remain unresolved; protein-count verification does not validate cohorts or donors.
+Cohort counts follow Table S1 and may differ from project Summary files. The definitions below distinguish measurement columns, biological profiles and donors. Donor totals have not been independently verified. Protein identifier counts are assessed separately from cohort counts.
 
 | Column | Description |
 |---|---|
@@ -87,18 +87,18 @@ The map uses cohort fields as reported in `projects.csv`, not values refreshed f
 
 - **Measurement column:** one Result column for a specified metric, linked by `Column name` to Annotation. A single profile may have multiple columns, such as Log Ratio and Unshared Log Ratio.
 - **Profile and person:** identify profiles from the project sample/channel mapping, not from the number of metric columns. Use `Record role` and `Included in atlas sample count` where supplied; a technical profile can remain in Result without entering the biological count. One donor may contribute several profiles.
-- **Protein row and ID:** rows remain separate; the production headline count deduplicates accepted first-token IDs after collapsing isoform suffixes to **base** accessions. A **full** accession retains its suffix. Rows without measurements still contribute accepted IDs; the count is not restricted to numerically quantified rows.
-- **ID validation limit:** acceptance uses dictionary lookup first, then a fallback accession-pattern check. This is not fully validated human-only filtering and does not prove species, source-ID provenance, or biological uniqueness. A missing ID is not evidence that the protein is absent.
+- **Protein row and ID:** rows remain separate; protein counts use unique accepted first-token IDs after collapsing isoform suffixes to **base** accessions. A **full** accession retains its suffix. Rows without measurements still contribute accepted IDs; the count is not restricted to numerically quantified rows.
+- **ID validation limit:** identifiers are matched to a reference dictionary or accepted by accession format. Format matching alone does not establish human origin, correspondence to the original identifier or biological uniqueness. A missing identifier does not establish protein absence.
 - **Non-tumor and healthy:** adjacent non-tumor tissue, an uninduced engineered model, or a vehicle control does not by itself establish healthy-donor origin. Atlas count categories do not replace the actual material and intervention description.
 
 ---
 
 ### Normalisation rules applied by the app
 
-- **TMT label** — `TMT-10-plex`, `TMT 10 plex` → `TMT 10-plex` (single bucket).
-- **Sample type** — collapses variants (`Cell line/Cell lines` → `Cell Lines`, etc.).
-- **Disease** — grouped to canonical labels (e.g. `NSCLC` → `Lung cancer`).
-- **Accession** — `IPX… (PXD…)` → `PXD…`.
+- **TMT label**: `TMT-10-plex`, `TMT 10 plex` → `TMT 10-plex` (single bucket).
+- **Sample type**: collapses variants (`Cell line/Cell lines` → `Cell Lines`, etc.).
+- **Disease**: grouped to canonical labels (e.g. `NSCLC` → `Lung cancer`).
+- **Accession**: `IPX… (PXD…)` → `PXD…`.
 
 See `METHODS.md` for the full classification and QC logic.
 

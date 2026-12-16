@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TMT Atlas — Anatomical coverage</title>
+  <title>TMT Atlas: Anatomical coverage</title>
   <script src="site-theme.js?v=20261208-reader"></script>
   <style>
     :root { --page-bg:#0b0e14; --page-text:#e8ecf4; --page-muted:#94a3b8; --page-link:#9cb8d9; --page-border:#2a3650; --page-card:#171f2e; }
@@ -173,7 +173,7 @@
 <tr><th scope="row">PDC000489</th><td>Tissue</td><td>Lung</td><td>Primary lung adenocarcinoma tumor tissue; matched normal adjacent lung tissue; internal reference/control samples</td></tr>
 <tr><th scope="row">PDC000514</th><td>Tissue</td><td>Brain</td><td>Primary glioblastoma tumor tissue; recurrent glioblastoma tumor tissue; paired longitudinal tumor tissue</td></tr>
 <tr><th scope="row">PDC000519</th><td>Tissue</td><td>Tongue</td><td>Primary oral squamous cell carcinoma tumor tissue; paired/adjacent solid normal oral cavity tissue; pooled tissue internal reference; pooled cell-line internal reference; the retained export also includes an Other-disease case with a maxillary/accessory-sinus site</td></tr>
-<tr><th scope="row">PDC000563</th><td>Tissue</td><td>Lung</td><td>Primary lung adenocarcinoma tumor tissue — 98; matched solid normal lung tissue from lung adenocarcinoma cases — 98; primary lung squamous cell carcinoma tumor tissue — 13; matched solid normal lung tissue from lung squamous cell carcinoma cases — 13; other primary lung tumor tissue — 13; matched solid normal lung tissue from other lung tumor cases — 13</td></tr>
+<tr><th scope="row">PDC000563</th><td>Tissue</td><td>Lung</td><td>Primary lung adenocarcinoma tumor tissue: 98; matched solid normal lung tissue from lung adenocarcinoma cases: 98; primary lung squamous cell carcinoma tumor tissue: 13; matched solid normal lung tissue from lung squamous cell carcinoma cases: 13; other primary lung tumor tissue: 13; matched solid normal lung tissue from other lung tumor cases: 13</td></tr>
 <tr><th scope="row">PDC000582</th><td>Tissue</td><td>Breast (mammary gland)</td><td>Pretreatment needle-core biopsies from primary HER2-positive breast invasive carcinoma tumors; fresh-frozen OCT-embedded tumor tissue; no cell lines; no mouse samples</td></tr>
 <tr><th scope="row">PDC000585</th><td>Tissue</td><td>Ovary; Uterine tube (fallopian tube); Uterus, including uterine cervix</td><td>Bulk high-grade serous carcinoma tumor tissue; laser microdissection-enriched high-grade serous carcinoma tumor epithelium; laser microdissection-enriched stromal compartment in a subset</td></tr>
 <tr><th scope="row">PDC000588</th><td>Tissue</td><td>Large intestine, including vermiform appendix; Pancreas; Small intestine; Stomach</td><td>Paired primary gastroenteropancreatic neuroendocrine neoplasm tumor tissue and matched/adjacent solid normal tissue: pancreas 16 pairs; colorectal 12; stomach 8; small intestine 1</td></tr>
@@ -253,8 +253,8 @@
 <tr><th scope="row">PXD066224</th><td>Tissue</td><td>Breast (mammary gland)</td><td>Pre-treatment primary invasive breast tumors; laser microdissected tumor epithelium from OCT tissue</td></tr>
 </tbody></table></div>
 <p id="no-matches" role="status" hidden>No matching projects</p>
-<h2>Verification and scope</h2>
-<p>All 240 archived Annotation/Samples files were reread and selected-sample joins reproduced for 120 exact Project IDs. This is not a new reading of all 93 source publications. Primary evidence for PXD027335 confirms primary astrocytes alongside cell lines; the selected matrix includes 21 cell-line profiles and three technical measurements of one primary-astrocyte biological sample. No quantitative values were changed.</p>
+<h2>Interpretation of anatomical coverage</h2>
+<p>Anatomical assignments refer to the biological material represented in the quantitative tables. PXD027335 includes 21 cell-line profiles and three technical measurements of one primary-astrocyte biological sample. Technical measurements are not independent biological samples.</p>
 <p>Caecum in PXD030034 is retained in the source labels and included in the large-intestine rollup; it is not renamed colon. PXD012845 remains unresolved at selected-column level; thymus is not inferred from unmatched metadata.</p>
 <ul>
 <li><a href="https://training.seer.cancer.gov/anatomy/muscular/structure.html">SEER: Structure of skeletal muscle</a></li>
@@ -264,8 +264,8 @@
 <li><a href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pharynx">NCI Dictionary: Pharynx</a></li>
 <li><a href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lacrimal-gland">NCI Dictionary: Lacrimal gland</a></li>
 </ul>
-<p>Selected-source refinements: PDC000221 and PDC000519 use case-linked anatomical evidence; these labels do not assign every channel unambiguously to each organ. PDC000180 includes brain and spinal-cord sites; a skull location does not establish bone tissue. Lacrimal-gland evidence in IPX0004253000 does not establish whole-eye sampling.</p>
-<small>Review: 16 November 2026. Canonical mapping SHA-256: <code>fe28985d47a6cc8515efd375ca523aa263e58fc61e8a86c672622d0ae1941da3</code></small>
+<p>For PDC000221 and PDC000519, anatomical labels derive from case-level metadata and do not resolve the organ of every measurement. PDC000180 includes brain and spinal-cord sites; a skull location does not establish bone tissue. Lacrimal-gland evidence in IPX0004253000 does not establish whole-eye sampling.</p>
+<small><a href="data/project-anatomy.json">Anatomical metadata</a> · <a href="METHODS.md">Methods</a></small>
   </main>
   <script>
     const search = document.getElementById('search');

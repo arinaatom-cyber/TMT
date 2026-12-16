@@ -1,4 +1,4 @@
-# Methods — selection, classification, and quality control
+# Methods: selection, classification, and quality control
 
 This document describes how projects enter the atlas, how they are mapped to organs, and
 how the data are checked. It is the reference for the *"Why it is in the atlas /
@@ -45,56 +45,45 @@ because of sub-cohorts. Per‑organ counts are reported as **unique catalogue pr
 | iProX | `IPX` | Often dual‑listed with PXD |
 | MassIVE | `MSV` | Additional ProteomeXchange deposits |
 
-The catalogue is loaded from the deployed local `data/projects.csv`. The current
-loader does not fall back to a different catalogue or a Google Sheet. Displayed
-fields may also incorporate matching entries from `data/proteomics_stats.json`
-and `data/pdc-summary-overrides.json`; these supplemental sources are linked in
-the project dossier. The proteomics-statistics loader tries the local file, then
-the raw GitHub copy. Anatomical navigation uses the exact-project metadata in
-`data/project-anatomy.json` as described below. These files document the sources
-used by the viewer; their counting units still require the project annotations.
+The [project catalogue](data/projects.csv) provides the study metadata and cohort
+counts reported in Table S1. [Protein statistics](data/proteomics_stats.json)
+and [PDC summary metadata](data/pdc-summary-overrides.json) provide supplementary
+project information. [Anatomical metadata](data/project-anatomy.json) define the
+navigation categories. Project annotations specify the units of measurement.
 
-**Full reader dictionary (all pack columns and cell labels):** [`data/Atlas_data_dictionary.csv`](data/Atlas_data_dictionary.csv) — browsable at [dictionary.html](https://arinaatom-cyber.github.io/TMT/dictionary.html). Short catalogue notes remain in `DATA_DICTIONARY.md`.
+**Full reader dictionary (all pack columns and cell labels):** [`data/Atlas_data_dictionary.csv`](data/Atlas_data_dictionary.csv): browsable at [dictionary.html](https://arinaatom-cyber.github.io/TMT/dictionary.html). Short catalogue notes remain in `DATA_DICTIONARY.md`.
 
-## 3. Anatomical navigation (current implementation)
+## 3. Anatomical classification
 
-The site obtains category membership from `data/project-anatomy.json`, using
-`AnatomyMapping.project` in `anatomy.js` and the **exact project record ID** from
-the catalogue. Sub-cohort suffixes are part of that lookup. The current navigation
-does not infer membership from tumour keywords, substrings or anatomical proximity.
+Anatomical categories are assigned to exact catalogue project identifiers,
+including sub-cohort suffixes. Assignments are not inferred from tumour keywords
+or anatomical proximity.
 
-Each project record provides explicit `categories` plus separate descriptions of
-`measured_material`, `collection_site`, `primary_site`, `cell_line_origin` and
-`uncertainty`. These fields must be interpreted separately: a primary tumour site
-is not necessarily the measured collection site, and a cell-origin label does not
-mean that tissue from that organ was measured. Unknown or conflicting assignments
-remain explicit in the metadata; the viewer does not replace them with a guessed organ.
+Measured material, collection site, primary disease site and cell-line origin
+are recorded separately. The primary tumour site may differ from the collection
+site. Cell-line origin does not establish that organ tissue was measured.
+Unknown or conflicting assignments remain explicit.
 
-The embedded `terms` vocabulary supplies English/Russian display labels, entity
-types and qualifications. Navigation includes anatomical sites, tissues and cell-model
-groups; its category count is **not a count of independent anatomical organs**.
-The source field `Organ` in `projects.csv` remains available as catalogue metadata,
-but is not the current membership classifier.
+Navigation includes anatomical sites, tissues and cell-model groups. Its category
+count is **not a count of independent anatomical organs**. The original catalogue
+field `Organ` is retained separately from the navigation assignments.
 
 ### Validation and interpretation limits
 
-At load time, `AnatomyMapping.validate` checks valid category keys, non-empty and
-non-duplicated project category arrays, references to defined terms, and equality
-of the exact project-ID sets in the anatomical file and catalogue. These are
-structural consistency checks, not an independent revalidation of every original
-publication. Per-record evidence and uncertainty are retained in the anatomical file.
+Consistency checks confirm that categories are defined, assignments are not
+duplicated, and project identifiers agree between the catalogue and anatomical
+metadata. These checks do not replace assessment of the original studies.
+Project-level evidence and uncertainty accompany the assignments.
 
 A project may appear under several navigation tags. Its full matrix is not split
 into organ-specific samples by those tags; use the project's Annotation to select
 the relevant measurement columns. Do not count repeated appearances as independent
 studies or assume that every protein in a multi-site project was measured in every site.
 
-The category protein index is accepted only when its `anatomy_sha256` matches the
-SHA-256 digest of the loaded anatomical file and its `scope` is
-`complete_project_matrices` (`proteins.js`, `anatomyIndexCompatible`). It therefore
-describes coverage of complete project matrices associated with a category, not a
-sample-filtered organ proteome. The checksum establishes version compatibility;
-it does not establish biological specificity.
+Category protein coverage uses complete project matrices and is displayed only
+for an index matched to the anatomical metadata version. It does not represent
+a sample-filtered organ proteome. Version agreement does not establish
+organ specificity.
 
 ## 4. Cancer vs normal
 
@@ -107,8 +96,8 @@ tumour type is empty/normal/healthy.
 
 Two distinct quantities are surfaced and must not be conflated:
 
-- **Patients / donors** — biological individuals (0 for pure cell‑line studies).
-- **Total samples** — analysed specimens. ⚠️ For some deposits this field reflects
+- **Patients / donors**: biological individuals (0 for pure cell‑line studies).
+- **Total samples**: analysed specimens. ⚠️ For some deposits this field reflects
   **TMT channels / files** rather than biological samples, so Σ‑sample totals are
   **approximate**. The dossier shows the raw values per project.
 
@@ -116,13 +105,13 @@ Two distinct quantities are surfaced and must not be conflated:
 
 The catalogue is checked for:
 
-- **Count invariant** — per‑organ count equals the number of unique project IDs mapped
+- **Count invariant**: per‑organ count equals the number of unique project IDs mapped
   to that organ (verified in‑app at load).
-- **Duplicate accessions** — no duplicate canonical IDs.
-- **Field sanity** — flags `Total Samples = 0` with non‑zero patients, and
+- **Duplicate accessions**: no duplicate canonical IDs.
+- **Field sanity**: flags `Total Samples = 0` with non‑zero patients, and
   `patients > samples` cases for manual review.
-- **Source ↔ site parity** — the bundled `projects.csv` is aligned with curated Atlas packs (`*_summary.csv`).
-- **Result‑file parity** — `scripts/` re‑derive protein counts from result files and
+- **Source ↔ site parity**: the bundled `projects.csv` is aligned with curated Atlas packs (`*_summary.csv`).
+- **Result‑file parity**: `scripts/` re‑derive protein counts from result files and
   compare against the reported `Proteins Quantified`.
 
 Helper scripts: `scripts/recount-project-stats.py`, `scripts/audit-result-files.py`,

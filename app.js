@@ -155,21 +155,21 @@ const I18N={
     aboutP2:'Группировка органов согласована со справочником MSD Manual (Merck Manual): основные системы органов человека.',
     sysRefTitle:'Основные системы органов (MSD Manual)',
     refTitle:'Референс-размеры органов (эталон атласа)',
-    refSubject:'Модели: Ж — нерожавшая небеременная, 30 л, 165 см, 65 кг · М — 30 л, 175 см, 80 кг',
+    refSubject:'Модели: Ж: нерожавшая небеременная, 30 л, 165 см, 65 кг · М: 30 л, 175 см, 80 кг',
     refClinical:'value_type = central_atlas_reference · clinical_use = false. Одно центральное значение на орган для единообразия карты, не клиническая норма (без поправки на рост, вес, возраст, метод измерения).',
     refColOrgan:'Орган',refColFemale:'Женщина',refColMale:'Мужчина',
     refSources:'Пропорции: CAP (массы), Radiopaedia / Radiology Key (размеры), Visible Human (3D). См. таблицу выше.',
     allOrgansTitle:'Все органы по системам',
     allOrgansHint:'Полный перечень органов (классификация MSD Manual). На карте показаны органы, которые можно изобразить на силуэте; остальные перечислены и подписаны здесь и в таблице референс-размеров («О проекте»).',
     litTitle:'Литература и источники',
-    litHint:'Размеры и массы органов — радиологические и патологоанатомические референсы; координаты — атласы 3D-анатомии. Не для клинической диагностики.',
+    litHint:'Размеры и массы органов: радиологические и патологоанатомические референсы; координаты: атласы 3D-анатомии. Не для клинической диагностики.',
     mapOnly:'на карте',offMap:'вне карты (подпись)',
-    methods:'Методы',m1:'Один Project ID = один проект (при двойной записи — PXD).',
+    methods:'Методы',m1:'Один Project ID = один проект (при двойной записи: PXD).',
     m2:'Мульти-органные строки учитываются по каждому органу; ≥3 органа → Multiple Organs.',
-    m3:'Пан-органные атласы (≥8 органов) — бейдж PAN-ORGAN.',m4:'Диагнозы группируются (NSCLC → Lung cancer).',
-    m6:"Пациенты и образцы — сообщённые значения проекта, а не независимо подтверждённые числа доноров. Образцы могут означать биоматериал, профили или каналы. Перед сравнением и суммированием проверьте Annotation и Summary проекта.",
+    m3:'Пан-органные атласы (≥8 органов): бейдж PAN-ORGAN.',m4:'Диагнозы группируются (NSCLC → Lung cancer).',
+    m6:"Пациенты и образцы: сообщённые значения проекта, а не независимо подтверждённые числа доноров. Образцы могут означать биоматериал, профили или каналы. Перед сравнением и суммированием проверьте Annotation и Summary проекта.",
     m7:"Summary и Annotation описывают сообщённый состав когорты и дизайн эксперимента. Место забора, первичная локализация заболевания и происхождение клеточной линии учитываются раздельно.",
-    m8:'В каталоге сейчас 120 проектов; ведение вручную. Discovery — сохранённый снимок скрининга (2026-08-10), не live-мониторинг: кандидаты из репозиториев и литературы проверяются куратором перед возможным включением при обновлении атласа.',
+    m8:'В каталоге сейчас 120 проектов; ведение вручную. Discovery: сохранённый снимок скрининга (2026-08-10), не live-мониторинг: кандидаты из репозиториев и литературы проверяются куратором перед возможным включением при обновлении атласа.',
     cite:'Цитирование',exportOrgan:'Экспорт показанных проектов',extras:'Дополнительно',
     compare:'Сравнение двух органов',compareHint:'Выберите два органа и нажмите «Сравнить»',runCompare:'Сравнить',
     panBadge:'PAN-ORGAN',projects:'проектов',proteins:'белков',rows:'строк',organs:'органов',databases:'баз',
@@ -184,10 +184,10 @@ const I18N={
     validWarn:'Проверьте фильтр или источник данных',validFilter:'Показано с фильтром',searchOrgan:'Поиск органа…',
     allDb:'Все базы',refresh:'Обновить',share:'Ссылка',legend:'Легенда · точки',
     legNormal:'Проекты non-tumor',legCancer:'Проекты tumor',legPan:'Несколько органов',legMixed:'Обе категории проектов',
-    legHint:'C = проекты tumor, N = проекты non-tumor; Pan = проекты с несколькими локализациями, также учтённые в C или N. Это категории проектов, не состав образцов. Итого = уникальные проекты. Размер ∝ √N. Все органы на карте; яркие — с проектами, бледные — без данных.',
+    legHint:'C = проекты tumor, N = проекты non-tumor; Pan = проекты с несколькими локализациями, также учтённые в C или N. Это категории проектов, не состав образцов. Итого = уникальные проекты. Размер ∝ √N. Все органы на карте; яркие: с проектами, бледные: без данных.',
     legSize:'размер ∝ √N',
     matChartTitle:'Материал образца по анатомическим категориям и типам материала',
-    matChartHint:'Уникальные Project ID по категории. Категории могут пересекаться и не являются независимыми когортами. «Ткань normal» — здоровые образцы, в т.ч. GTEx (PXD016999, 32 ткани).',
+    matChartHint:'Уникальные Project ID по категории. Категории могут пересекаться и не являются независимыми когортами. «Ткань normal»: здоровые образцы, в т.ч. GTEx (PXD016999, 32 ткани).',
     matClC:'Кл. линии · cancer',matClN:'Кл. линии · normal',
     matTisC:'Ткань · cancer',matTisN:'Ткань · normal',
     matOrganTitle:'Материал образца',
@@ -196,28 +196,28 @@ const I18N={
     projSearch:'Поиск в проектах…',updated:'Загружено в браузер',dataFromSheet:'Google Sheet',dataFromBundle:'каталог сайта',
     linkCopied:'Ссылка скопирована',openSheet:'Каталог проектов',
     protSummary:'Белки в органе',protIndexHint:'Справочные списки белков собраны отдельно и имеют собственную дату сборки. Это не новый пересчёт текущих 120 пакетов; числа в карточках берутся из основного каталога.',
-    sheetCountHint:'Proteins Quantified — из каталога data/projects.csv; для большинства проектов — UniProt из Atlas summary.',
+    sheetCountHint:'Proteins Quantified: из каталога data/projects.csv; для большинства проектов: UniProt из Atlas summary.',
     resultFile:'Result Files',geneIds:'гены',compareBy:'UniProt или ген',
     fromIndex:'записей индекса',inIndex:'записей индекса',showOrganProt:'Показать белки органа',
-    geneOnly:'только ген',built:'сборка',rebuildHint:'Нет в индексе — запустите scripts/build-organ-proteome.py',
+    geneOnly:'только ген',built:'сборка',rebuildHint:'Нет в индексе: запустите scripts/build-organ-proteome.py',
     noIndexOrgan:'Для органа нет данных в индексе',indexLoading:'Загрузка индекса…',
     withCount:'с количеством',sheetTotal:'Σ из таблицы',loadOrganProt:'Загрузить белки проектов',
     loadingProt:'Загрузка белков…',fromSheet:'из каталога',fromFile:'из файла',showProt:'Показать белки',
-    noProtFile:'Файл не найден — откройте папку в tmt-projects/Projects/PXD…',loaded:'загружено',
+    noProtFile:'Файл не найден: откройте папку в tmt-projects/Projects/PXD…',loaded:'загружено',
     compareProt:'Сравнить белки',shared:'Общие',
     vennTitle:'Сравнение белков (диаграмма Венна)',vennOnlyA:'только A',vennOnlyB:'только B',vennBoth:'оба органа',
     multiProjectHint:'Списки белков проектов объединяются; повторяющиеся идентификаторы учитываются один раз. Один и тот же UniProt или ген считается один раз на орган, даже если он есть в PXD001 и PXD002.',
     multiProjectDetail:'Белок встречается в 2+ проектах этого органа',
     multiProjectShort:'В 2+ проектах',
-    compareUseExtras:'Сравнение с другим органом — раздел «Дополнительно» → диаграмма Венна.',
+    compareUseExtras:'Сравнение с другим органом: раздел «Дополнительно» → диаграмма Венна.',
     verifyOk:'белки ✓',verifyOkHint:'Список в индексе совпадает с Result File этого PXD/PDC',
-    verifyNoIndex:'нет в индексе',verifyNoIndexHint:'Нет protein table или другой Result File — см. GitHub',
+    verifyNoIndex:'нет в индексе',verifyNoIndexHint:'Нет protein table или другой Result File: см. GitHub',
     verifyNoFile:'нет файла',verifyNoFolder:'нет папки',verifyMismatch:'расхождение',
-    protLoadedHint:'Белки этого проекта учтены в индексе (свой Result File).',protMissingHint:'В индексе нет — откройте',
-    excelSheets:'листы Excel',multiSheetHint:'В xlsx несколько листов — парсер берёт все листы с колонками Gene/UniProt (не summary).',
+    protLoadedHint:'Белки этого проекта учтены в индексе (свой Result File).',protMissingHint:'В индексе нет: откройте',
+    excelSheets:'листы Excel',multiSheetHint:'В xlsx несколько листов: парсер берёт все листы с колонками Gene/UniProt (не summary).',
     protCompareHint:'Сравнение белков полных наборов данных каждой категории (UniProt или ген), без отбора образцов конкретного органа.',
     protTableTitle:'Белки по проектам',protTableHint:'Таблица: Catalog (projects.csv), File (Result File), Index (индекс), UniProt (после маппинга), гены без UniProt.',
-    organUnique:'уник. в органе',sumIndexProjects:'Σ индекс по проектам',countDiff:'расхождение',countDiffHint:'Число в таблице и в файле отличается более чем на 5% — проверьте Result File или пересоберите индекс (REBUILD.md).',
+    organUnique:'уник. в органе',sumIndexProjects:'Σ индекс по проектам',countDiff:'расхождение',countDiffHint:'Число в таблице и в файле отличается более чем на 5%: проверьте Result File или пересоберите индекс (REBUILD.md).',
     sysNervous:'Нервная',sysCardio:'Сердечно-сосудистая',sysResp:'Дыхательная',sysDigest:'Пищеварительная',
     sysEndocrine:'Эндокринная',sysUrinary:'Мочевыводящая',sysFemale:'Женская репродуктивная',
     sysMale:'Мужская репродуктивная',sysImmune:'Кровь и иммунная',sysMSK:'Опора и покровы',sysOther:'Прочее'
@@ -234,8 +234,8 @@ const I18N={
     aboutP2:'Organ grouping follows the MSD Manual (Merck Manual) classification of major human organ systems.',
     sysRefTitle:'Major organ systems (MSD Manual)',
     refTitle:'Reference organ sizes (atlas central reference)',
-    refSubject:'Models: F — nulliparous non-pregnant, 30 y, 165 cm, 65 kg · M — 30 y, 175 cm, 80 kg',
-    refClinical:'value_type = central_atlas_reference · clinical_use = false. One central value per organ for map consistency, not a clinical norm (no adjustment for height, weight, age, or measurement method).',
+    refSubject:'Reference subjects: female, nulliparous and non-pregnant, 30 y, 165 cm, 65 kg; male, 30 y, 175 cm, 80 kg',
+    refClinical:'Reference values illustrate typical adult organ dimensions. They are not clinical reference intervals and are not adjusted for body size, age or measurement method.',
     refColOrgan:'Organ',refColFemale:'Female',refColMale:'Male',
     refSources:'Proportions: CAP (masses), Radiopaedia / Radiology Key (sizes), Visible Human (3D). See table above.',
     allOrgansTitle:'All organs by system',
@@ -246,9 +246,9 @@ const I18N={
     methods:'Methods',m1:'One Project ID = one project (PXD when dual-listed).',
     m2:'Multi-organ rows count per organ; ≥3 organs → Multiple Organs.',
     m3:'Pan-organ atlases (≥8 organs) show PAN-ORGAN badge.',m4:'Disease labels are grouped (e.g. NSCLC → Lung cancer).',
-    m6:"Patient and sample counts are reported project values, not independently verified donor totals. Samples may refer to biological specimens, profiles or channels. Consult each project's Annotation and Summary before comparing or combining counts.",
+    m6:"Cohort counts follow Table S1. Samples, measurement profiles and donors are distinct units; project annotations define their relationship. Donor totals have not been independently verified.",
     m7:"Project summaries and annotations document the reported cohort and experimental design. Sampling site, primary disease site and cell-line origin are kept distinct.",
-    m8:'The curated catalog currently lists 120 projects and is maintained manually. Discovery is a saved screening snapshot (2026-08-10), not live monitoring: repository and literature candidates require curator review before any catalog update.',
+    m8:'Search results from 10 August 2026 are available in the Search archive.',
     cite:'Citation',exportOrgan:'Export shown projects',extras:'More',
     compare:'Compare two organs',compareHint:'Pick two organs and click Compare',runCompare:'Compare',
     panBadge:'PAN-ORGAN',projects:'projects',proteins:'proteins',rows:'rows',organs:'organs',databases:'databases',
@@ -274,7 +274,7 @@ const I18N={
     sortBy:'Sort',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Disease',
     projSearch:'Search projects…',updated:'Catalog loaded',dataFromSheet:'Google Sheet',dataFromBundle:'site catalog',
     linkCopied:'Link copied',openSheet:'Project catalogue',
-    protSummary:'Proteins in organ',protIndexHint:'Organ protein lists come from a separately built reference index (data/organ-proteome.json) with its own build date. Counts on project cards come from the main catalog, not from that index alone.',
+    protSummary:'Proteins in organ',protIndexHint:'Category protein lists combine identifiers from associated project matrices. Counts on project cards describe individual projects.',
     sheetCountHint:'Proteins quantified: from data/projects.csv; for most projects this is unique UniProt from the Atlas summary.',
     resultFile:'Result Files',geneIds:'genes',compareBy:'UniProt or gene',
     fromIndex:'index records',inIndex:'index records',showOrganProt:'Show organ proteins',
@@ -293,9 +293,9 @@ const I18N={
     verifyNoIndex:'not in index',verifyNoIndexHint:'No protein table or mismatched result file; see GitHub project package',
     verifyNoFile:'no file',verifyNoFolder:'no folder',verifyMismatch:'mismatch',
     protLoadedHint:'This project\'s proteins are included in the organ index (project result file).',protMissingHint:'Not in index; open',
-    excelSheets:'Excel sheets',multiSheetHint:'Multi-sheet xlsx: all sheets with Gene/UniProt columns are merged (not summary).',
+    excelSheets:'Excel sheets',multiSheetHint:'Protein identifiers are combined across quantitative worksheets; summary worksheets are excluded.',
     protCompareHint:'Compare protein sets from complete datasets in each category (UniProt or gene). This is not a comparison of sample-filtered organ proteomes.',
-    protTableTitle:'Proteins per project',protTableHint:'Catalog (projects.csv), File (parsed), Index, UniProt (mapped), genes without UniProt.',
+    protTableTitle:'Proteins per project',protTableHint:'Protein identifiers reported in the catalogue, result tables and category index; mapped UniProt entries and genes without UniProt assignments.',
     organUnique:'unique in organ',sumIndexProjects:'Index total across projects',countDiff:'mismatch',countDiffHint:'Catalog count differs from the parsed file by more than 5%; check the project result file.',
     sysNervous:'Nervous',sysCardio:'Cardiovascular',sysResp:'Respiratory',sysDigest:'Digestive',
     sysEndocrine:'Endocrine',sysUrinary:'Urinary',sysFemale:'Female reproductive',
@@ -368,7 +368,7 @@ Object.assign(I18N.en, {
   proteins:'UniProt base IDs',
   sheetCountHint:'Catalog count of unique UniProt base IDs (isoform suffixes collapsed), not matrix rows or individual measurements. ID presence does not guarantee a quantified value in every sample; consult Result and Annotation.',
   noOrganMatches:'No projects for this category match the selected filters. Clear or change the filters.',
-  wholeOrganIndex:'The legacy index is not filtered to samples from the selected organ and does not establish an organ-specific measured proteome. Project filters do not narrow this category index.'
+  wholeOrganIndex:'Protein coverage represents complete project matrices, not samples isolated from the selected organ. Project filters do not alter this category-level protein set.'
 });
 Object.assign(I18N.ru, {
   selectionTitle:'Критерии отбора проектов',
@@ -1565,26 +1565,26 @@ function projDossier(r){
       <div class="dos-title">${esc(v('Title')||r.cl||r.pid)}</div>
       <div class="dos-sub">${esc(organs)} · ${esc(projectDiseaseLabel(r))}</div>
     </div>
-    ${sec(L('Почему включён в атлас · критерии отбора','Why it is in the atlas · selection criteria'),
+    ${sec(L('Почему включён в атлас · критерии отбора','Selection criteria'),
       `<div class="dos-chips">${critChips}</div>
-       <p class="dos-note">${L('Включается, если это человеческий датасет TMT-мультиплексной протеомики с количественной оценкой протеома и привязкой к органу/ткани. Полные критерии — см.','Included when it is a human TMT multiplex proteomics dataset with a quantified proteome and an organ/tissue assignment. Full criteria:')}
-       <a href="https://github.com/arinaatom-cyber/TMT/blob/main/METHODS.md" target="_blank" rel="noopener">METHODS.md</a>.</p>`)}
+       <p class="dos-note">${L('Включается, если это человеческий датасет TMT-мультиплексной протеомики с количественной оценкой протеома и привязкой к органу/ткани. Полные критерии:','Human TMT proteomics with protein-level measurements and documented biological material. Full inclusion criteria:')}
+       <a href="https://github.com/arinaatom-cyber/TMT/blob/main/METHODS.md" target="_blank" rel="noopener">${L('Методы','Methods')}</a>.</p>`)}
     ${sec(L('Материал и анатомический контекст','Material and anatomical context'),anatomicalContextHtml(r))}
     ${sec(L('Дизайн исследования','Study design'),design?`<p class="dos-text">${esc(design)}</p>`:'')}
-    ${sec(L('Что собрано · когорта','What was collected · cohort'),cohort?`<p class="dos-note">${L('Сообщённые значения проекта, не независимо подтверждённые числа доноров. Единицы учёта образцов и пола могут различаться; перед сравнением проверьте Annotation и Summary.','Reported project values, not independently verified donor totals. Sample and sex-count units can differ; consult Annotation and Summary before comparing cohorts.')}</p><div class="dos-grid">${cohort}</div>`:'')}
+    ${sec(L('Что собрано · когорта','Cohort'),cohort?`<p class="dos-note">${L('Сообщённые значения проекта, не независимо подтверждённые числа доноров. Единицы учёта образцов и пола могут различаться; перед сравнением проверьте Annotation и Summary.','Cohort counts follow Table S1. Sample and sex-count units are defined in the project annotations; donor totals have not been independently verified.')}</p><div class="dos-grid">${cohort}</div>`:'')}
     ${sec(L('Ключевой вывод статьи','Main finding of the article'),findings?`<p class="dos-find">${esc(findings)}</p>`:'')}
     ${sec(L('Аннотация','Summary'),summary?`<p class="dos-text">${esc(summary)}</p>`:'')}
     ${sec(L('Методы','Methods'),methods?`<div class="dos-grid">${methods}</div>`:'')}
     ${caveats?sec(L('Ограничения данных','Data caveats'),`<p class="dos-caveat">⚠ ${esc(caveats)}</p>`):''}
-    ${sec(L('Источники · откуда данные','Sources · provenance'),
+    ${sec(L('Источники · откуда данные','Sources'),
       `<div class="dos-links">
         ${projHref?`<a class="plink plink-db" href="${esc(projHref)}" target="_blank" rel="noopener"><span class="li">DB</span><span class="lt">${esc(r.db||'Database')}</span></a>`:''}
         ${pmHref?`<a class="plink plink-art" href="${esc(pmHref)}" target="_blank" rel="noopener"><span class="li">PMID</span><span class="lt">${esc(r.pmid)}</span></a>`:''}
       <a class="plink plink-gh" href="${esc(ghHref)}" target="_blank" rel="noopener"><span class="li">GH</span><span class="lt">${L('Файлы проекта','Project files')}</span></a>
         <a class="plink" href="${esc(ghHref.replace('/tree/','/blob/')+'/README.md')}" target="_blank" rel="noopener">${L('Описание проекта · README','Project README')}</a>
       <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/projects.csv" target="_blank" rel="noopener"><span class="li">CSV</span><span class="lt">${L('Каталог проектов','Project catalogue')}</span></a>
-        <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/proteomics_stats.json" target="_blank" rel="noopener">proteomics_stats.json</a>
-        <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/pdc-summary-overrides.json" target="_blank" rel="noopener">pdc-summary-overrides.json</a>
+        <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/proteomics_stats.json" target="_blank" rel="noopener">${L('Статистика белков','Protein statistics')}</a>
+        <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/pdc-summary-overrides.json" target="_blank" rel="noopener">${L('Сводные данные PDC','PDC summary metadata')}</a>
         <a class="plink" href="https://github.com/arinaatom-cyber/TMT/blob/main/data/project-anatomy.json" target="_blank" rel="noopener">${L('Анатомическая разметка','Anatomical metadata')}</a>
         <a class="plink plink-dict" href="dictionary.html" target="_blank" rel="noopener"><span class="li">?</span><span class="lt">${L('Словарь полей','Data dictionary')}</span></a>
       </div>`)}`;
