@@ -1,0 +1,968 @@
+{
+  "schema": 1,
+  "source_repository": "arinaatom-cyber/tmt-projects",
+  "source_commit": "a32c893e7f0529ba85a397041ff81ef642e0bac2",
+  "policy": "Distinct Protein IDs and Gene cell pairs from Result CSV, without external mapping or group expansion.",
+  "projects": {
+    "IPX0002532001": {
+      "file": "IPX0002532001.json",
+      "sha256": "efd6911419d440c81b9e064353f7c6b836b9475c198cc0960804a01b6ca51894",
+      "entries": 9266,
+      "with_uniprot": 9266,
+      "gene_only": 0,
+      "source_rows": 9266
+    },
+    "IPX0004253000": {
+      "file": "IPX0004253000.json",
+      "sha256": "d85f46dd55706a9ae6b49093327129b246a80b9ec541c2106429ddd5508cb4ae",
+      "entries": 3061,
+      "with_uniprot": 3061,
+      "gene_only": 0,
+      "source_rows": 3747
+    },
+    "MSV000085836": {
+      "file": "MSV000085836.json",
+      "sha256": "db4acc460de043af27e386a9157851167613a061d2f290f86d26e378fb8577ba",
+      "entries": 12951,
+      "with_uniprot": 12951,
+      "gene_only": 0,
+      "source_rows": 12962
+    },
+    "MSV000090700": {
+      "file": "MSV000090700.json",
+      "sha256": "148ae72d3a0fb54d9f58ea34ee14f60d68aba7c10dabd9c4d6889f3ae2e83213",
+      "entries": 8868,
+      "with_uniprot": 8868,
+      "gene_only": 0,
+      "source_rows": 8868
+    },
+    "PDC000110": {
+      "file": "PDC000110.json",
+      "sha256": "201292b056e1c63808b4b2dcd806f54672ac009bc191c6cac4436732807f291b",
+      "entries": 8515,
+      "with_uniprot": 8505,
+      "gene_only": 10,
+      "source_rows": 8515
+    },
+    "PDC000116": {
+      "file": "PDC000116.json",
+      "sha256": "a974ba9913a70e8215f8e2e59836eb1a44b47e805eb44d394d6d69c877e041a0",
+      "entries": 7418,
+      "with_uniprot": 7403,
+      "gene_only": 15,
+      "source_rows": 7418
+    },
+    "PDC000118": {
+      "file": "PDC000118.json",
+      "sha256": "7a184a406ffe449eca9c228179bfa18b7b90bd6ef5133227c896c4b52626a4e7",
+      "entries": 8818,
+      "with_uniprot": 8805,
+      "gene_only": 13,
+      "source_rows": 8818
+    },
+    "PDC000120": {
+      "file": "PDC000120.json",
+      "sha256": "6cf59f1ceed8e4a21860c34ff8e51b1f12fa49c2a3cfd064c771df0335da21ad",
+      "entries": 10491,
+      "with_uniprot": 10476,
+      "gene_only": 15,
+      "source_rows": 10491
+    },
+    "PDC000125": {
+      "file": "PDC000125.json",
+      "sha256": "2ef7c51c206bdd873cc7e6baaf34ffd223c672869d2dd070876bbef8026e44d3",
+      "entries": 10768,
+      "with_uniprot": 10751,
+      "gene_only": 17,
+      "source_rows": 10768
+    },
+    "PDC000127": {
+      "file": "PDC000127.json",
+      "sha256": "9e2415e55795dc15e61f7a4396326d4c555ae2497d098c209f124274202c50a3",
+      "entries": 9964,
+      "with_uniprot": 9948,
+      "gene_only": 16,
+      "source_rows": 9964
+    },
+    "PDC000153": {
+      "file": "PDC000153.json",
+      "sha256": "58bd348d5a130c0755c2a9cf4ce300ab7468531e8e212d7b2ee11da5d5622275",
+      "entries": 11029,
+      "with_uniprot": 11011,
+      "gene_only": 18,
+      "source_rows": 11029
+    },
+    "PDC000180": {
+      "file": "PDC000180.json",
+      "sha256": "23ff963c56c41b5aedde835e52f8fbce94ad021538e6a1f59869c4b6b4ce77c1",
+      "entries": 7154,
+      "with_uniprot": 7145,
+      "gene_only": 9,
+      "source_rows": 7154
+    },
+    "PDC000198": {
+      "file": "PDC000198.json",
+      "sha256": "6c026f1b16db5c54b75e40207be6cf87cf995491cde4ad5ea05ec6c2b882d57d",
+      "entries": 10249,
+      "with_uniprot": 10231,
+      "gene_only": 18,
+      "source_rows": 10249
+    },
+    "PDC000204": {
+      "file": "PDC000204.json",
+      "sha256": "7d1de839be5252698be064e8245a739a779a1226fadfcad8b19dcabffc206c6c",
+      "entries": 10977,
+      "with_uniprot": 10957,
+      "gene_only": 20,
+      "source_rows": 10977
+    },
+    "PDC000219": {
+      "file": "PDC000219.json",
+      "sha256": "36e1b7113a374228dae42c467a941f684c5fe7699405928ae5c2f09550394cb3",
+      "entries": 11208,
+      "with_uniprot": 11191,
+      "gene_only": 17,
+      "source_rows": 11208
+    },
+    "PDC000221": {
+      "file": "PDC000221.json",
+      "sha256": "863a94a4b1b086e8170fc666babe8916c235c7fa84ecf6f81cff0782079a6b79",
+      "entries": 10250,
+      "with_uniprot": 10234,
+      "gene_only": 16,
+      "source_rows": 10250
+    },
+    "PDC000234": {
+      "file": "PDC000234.json",
+      "sha256": "f6550aa1f4d2612a01d98dd5e9638c298184dd74fb39632d77dc4cf413705387",
+      "entries": 11485,
+      "with_uniprot": 11464,
+      "gene_only": 21,
+      "source_rows": 11485
+    },
+    "PDC000248": {
+      "file": "PDC000248.json",
+      "sha256": "914de0ce8860ad40c7735a526dcf604b4f77a6738325573efa6d33717ad5f930",
+      "entries": 10518,
+      "with_uniprot": 10500,
+      "gene_only": 18,
+      "source_rows": 10518
+    },
+    "PDC000270": {
+      "file": "PDC000270.json",
+      "sha256": "426308a6d48f46305c80633acdb45dc0351e228153d3c3123d9d249ad79fc735",
+      "entries": 10116,
+      "with_uniprot": 10099,
+      "gene_only": 17,
+      "source_rows": 10116
+    },
+    "PDC000295": {
+      "file": "PDC000295.json",
+      "sha256": "96260ee7d1a17273dd69c3d4353aec0d5166971f7491bec59b159a774248a8af",
+      "entries": 5714,
+      "with_uniprot": 5705,
+      "gene_only": 9,
+      "source_rows": 5714
+    },
+    "PDC000315": {
+      "file": "PDC000315.json",
+      "sha256": "bd1a822d938f1ac5aeda547b19d1f22667a6c8a0fea3a91b6c2af2209bd8580e",
+      "entries": 6561,
+      "with_uniprot": 6553,
+      "gene_only": 8,
+      "source_rows": 6561
+    },
+    "PDC000316": {
+      "file": "PDC000316.json",
+      "sha256": "fa51c020fb6bcf4f5b5ba394eedf69d7803c459d0ed6d405a86b450fa3fc6e3e",
+      "entries": 6931,
+      "with_uniprot": 6923,
+      "gene_only": 8,
+      "source_rows": 6931
+    },
+    "PDC000317": {
+      "file": "PDC000317.json",
+      "sha256": "8051b1ec836878019163b9dca0461dc427296f15d37a9f005641a044691c67a8",
+      "entries": 6198,
+      "with_uniprot": 6191,
+      "gene_only": 7,
+      "source_rows": 6198
+    },
+    "PDC000325": {
+      "file": "PDC000325.json",
+      "sha256": "708538a030199855c2648109240c65179633c25f5350f7ed4dcba40a3f7f8f00",
+      "entries": 8842,
+      "with_uniprot": 8828,
+      "gene_only": 14,
+      "source_rows": 8842
+    },
+    "PDC000342": {
+      "file": "PDC000342.json",
+      "sha256": "004db2710db5290c766e950d406b901447bda0e4203c976453985ede1b51a9cf",
+      "entries": 11406,
+      "with_uniprot": 11372,
+      "gene_only": 34,
+      "source_rows": 11406
+    },
+    "PDC000356": {
+      "file": "PDC000356.json",
+      "sha256": "12d4bce82648912d597dcbec53de76245d38e5e16dc81af80a773f9058204308",
+      "entries": 8282,
+      "with_uniprot": 8258,
+      "gene_only": 24,
+      "source_rows": 8282
+    },
+    "PDC000358": {
+      "file": "PDC000358.json",
+      "sha256": "65eec5234e3a5e2f8129c078000d4be3eec63206e9c3b000e7aa369ea1e642c3",
+      "entries": 6738,
+      "with_uniprot": 6730,
+      "gene_only": 8,
+      "source_rows": 6738
+    },
+    "PDC000360": {
+      "file": "PDC000360.json",
+      "sha256": "7a73fa77cba1acf3313374b0c5d3d482bf2c2f4c0d64105861092e10921cbeda",
+      "entries": 9235,
+      "with_uniprot": 9222,
+      "gene_only": 13,
+      "source_rows": 9235
+    },
+    "PDC000362": {
+      "file": "PDC000362.json",
+      "sha256": "d8d964f497e27678947ca1cb3bea7a98a535a4dd5df8295f32472459e0f5442e",
+      "entries": 8081,
+      "with_uniprot": 8068,
+      "gene_only": 13,
+      "source_rows": 8081
+    },
+    "PDC000393": {
+      "file": "PDC000393.json",
+      "sha256": "09afdb5a14cef2d6b9a10f26304b78d22df869282b1917a60f8c77d91f995d46",
+      "entries": 7411,
+      "with_uniprot": 7398,
+      "gene_only": 13,
+      "source_rows": 7411
+    },
+    "PDC000398": {
+      "file": "PDC000398.json",
+      "sha256": "a5269fe63bc9f64734ee81293dcd84172b87c6be51ec3ef58280c52aff89dc4a",
+      "entries": 7015,
+      "with_uniprot": 7007,
+      "gene_only": 8,
+      "source_rows": 7015
+    },
+    "PDC000400": {
+      "file": "PDC000400.json",
+      "sha256": "c280ba828c9b70b356e163a561751d42d93d1eafeb5e648d0f12578cd2f21b91",
+      "entries": 6483,
+      "with_uniprot": 6474,
+      "gene_only": 9,
+      "source_rows": 6483
+    },
+    "PDC000402": {
+      "file": "PDC000402.json",
+      "sha256": "f03196ddea8e0b1afdef2bd244dfb6bf65e41305c0c1dad0a3e5ee18fda2aeff",
+      "entries": 6338,
+      "with_uniprot": 6329,
+      "gene_only": 9,
+      "source_rows": 6338
+    },
+    "PDC000408": {
+      "file": "PDC000408.json",
+      "sha256": "aeeccf323ac2bc78665371d29d3ee73b6981ea34532cfdd71ed6e4930bac4e41",
+      "entries": 8844,
+      "with_uniprot": 8832,
+      "gene_only": 12,
+      "source_rows": 8844
+    },
+    "PDC000434": {
+      "file": "PDC000434.json",
+      "sha256": "e2a006ac00e8731d54f28580c0875c3d5edd67ee6e0b37e78180e06fcad7df1c",
+      "entries": 9009,
+      "with_uniprot": 8997,
+      "gene_only": 12,
+      "source_rows": 9009
+    },
+    "PDC000439": {
+      "file": "PDC000439.json",
+      "sha256": "b25db09a0e0618c1cfaef61228c285e51a48b3a1d1d3810ae9e978617f1c2df1",
+      "entries": 10934,
+      "with_uniprot": 10919,
+      "gene_only": 15,
+      "source_rows": 10934
+    },
+    "PDC000446": {
+      "file": "PDC000446.json",
+      "sha256": "b7b78dfdc41b31f3ea7d265e6810434e6158edd19741d072d6ff73436a9be7d9",
+      "entries": 11159,
+      "with_uniprot": 11141,
+      "gene_only": 18,
+      "source_rows": 11159
+    },
+    "PDC000464": {
+      "file": "PDC000464.json",
+      "sha256": "992a57049c225a5232f83302769dadbcf425faa2662ff75fd4e50c8a8ac8ef9b",
+      "entries": 8317,
+      "with_uniprot": 8305,
+      "gene_only": 12,
+      "source_rows": 8317
+    },
+    "PDC000477": {
+      "file": "PDC000477.json",
+      "sha256": "ca4d82aafaba64574efbca082d1475aadb0aa60a3c6ac3f673cee1d7c633ac79",
+      "entries": 9149,
+      "with_uniprot": 9124,
+      "gene_only": 25,
+      "source_rows": 9149
+    },
+    "PDC000489": {
+      "file": "PDC000489.json",
+      "sha256": "ce9892813cd8c55741edb51ea324e966ec06e56a8d855174ef8a4b9f6247fd19",
+      "entries": 11418,
+      "with_uniprot": 11384,
+      "gene_only": 34,
+      "source_rows": 11418
+    },
+    "PDC000514": {
+      "file": "PDC000514.json",
+      "sha256": "b7539a0513c0602a13bafc947f6b4879691e1bf332a647b39a393ab48bc20328",
+      "entries": 11320,
+      "with_uniprot": 11292,
+      "gene_only": 28,
+      "source_rows": 11320
+    },
+    "PDC000519": {
+      "file": "PDC000519.json",
+      "sha256": "7b096ba7d8e1176fc053ad0d27776c7f023ed9dab91171221a0e28714e79cec4",
+      "entries": 11877,
+      "with_uniprot": 11844,
+      "gene_only": 33,
+      "source_rows": 11877
+    },
+    "PDC000563": {
+      "file": "PDC000563.json",
+      "sha256": "74a3176fde175a997e735ffd10361c6bdc8d74846e39b6040dd764c9c21e1c6c",
+      "entries": 11724,
+      "with_uniprot": 11694,
+      "gene_only": 30,
+      "source_rows": 11724
+    },
+    "PDC000582": {
+      "file": "PDC000582.json",
+      "sha256": "69287700813f8a72ca6188be2dee9676808b8ebd333ebd6bb3ab54786da30bd2",
+      "entries": 9186,
+      "with_uniprot": 9161,
+      "gene_only": 25,
+      "source_rows": 9186
+    },
+    "PDC000585": {
+      "file": "PDC000585.json",
+      "sha256": "77ee79bb4d03243fd821f6127bc6538f4e8fe962902ad353fe7298d6feb7e144",
+      "entries": 9533,
+      "with_uniprot": 9507,
+      "gene_only": 26,
+      "source_rows": 9533
+    },
+    "PDC000588": {
+      "file": "PDC000588.json",
+      "sha256": "d3903b6eeefde13f218f2476f4f556a2b4e947b3073bd1761fdec7f2c8e4ccd4",
+      "entries": 10057,
+      "with_uniprot": 10028,
+      "gene_only": 29,
+      "source_rows": 10057
+    },
+    "PDC000590": {
+      "file": "PDC000590.json",
+      "sha256": "0e29bfcfb29272e371a9eb1aebfd55d834dfdfc8b41ec043b8ff581d26d05fbb",
+      "entries": 10826,
+      "with_uniprot": 10792,
+      "gene_only": 34,
+      "source_rows": 10826
+    },
+    "PXD002004": {
+      "file": "PXD002004.json",
+      "sha256": "8199b0cf335ea45ed6064fdaca79d32dc88325b97d3b7be5dc687d43a70ba837",
+      "entries": 5956,
+      "with_uniprot": 5956,
+      "gene_only": 0,
+      "source_rows": 5956
+    },
+    "PXD005361": {
+      "file": "PXD005361.json",
+      "sha256": "fbffbd0c707c27c7ff9f6ae32fbc4d382b6a2e6822cd1918b6a98c2da1d71e10",
+      "entries": 8590,
+      "with_uniprot": 8590,
+      "gene_only": 0,
+      "source_rows": 8590
+    },
+    "PXD005410": {
+      "file": "PXD005410.json",
+      "sha256": "c9ec8ad61cc8d2e41020dc5ede735a5b46c659218dab18f5f98f92a4f7351df4",
+      "entries": 7736,
+      "with_uniprot": 7736,
+      "gene_only": 0,
+      "source_rows": 7736
+    },
+    "PXD008378": {
+      "file": "PXD008378.json",
+      "sha256": "910a3f8d6ca6f8df908c46d56f85a8450dc91e4a4f267dcd3bab8f2c1e8deb6d",
+      "entries": 2067,
+      "with_uniprot": 2067,
+      "gene_only": 0,
+      "source_rows": 2067
+    },
+    "PXD010557": {
+      "file": "PXD010557.json",
+      "sha256": "d061aaaa1ff2a4fb562d9ed9e1b9063237699b114608729ffab77586ebdd357f",
+      "entries": 8897,
+      "with_uniprot": 8897,
+      "gene_only": 0,
+      "source_rows": 8897
+    },
+    "PXD010744": {
+      "file": "PXD010744.json",
+      "sha256": "740d6a9033803e8a57b85a4f672b5b6d1dad6cf8fea50173677dd7e44816cbb8",
+      "entries": 5543,
+      "with_uniprot": 5543,
+      "gene_only": 0,
+      "source_rows": 5543
+    },
+    "PXD010779": {
+      "file": "PXD010779.json",
+      "sha256": "49f8f475fc5b4f588a1119d51efa9d3dd4143ec73985c6502ff6b2c761a7bd16",
+      "entries": 2480,
+      "with_uniprot": 2480,
+      "gene_only": 0,
+      "source_rows": 3179
+    },
+    "PXD011456": {
+      "file": "PXD011456.json",
+      "sha256": "577e84dc884920d917b2038b26627a2d679701e25b0b9fdf420b20057fea26ae",
+      "entries": 2508,
+      "with_uniprot": 2508,
+      "gene_only": 0,
+      "source_rows": 2508
+    },
+    "PXD012173": {
+      "file": "PXD012173.json",
+      "sha256": "fa085948ef887ebda8a036ac3da412bfd58624a0f836f2199a3917deab0af59c",
+      "entries": 916,
+      "with_uniprot": 916,
+      "gene_only": 0,
+      "source_rows": 916
+    },
+    "PXD012845": {
+      "file": "PXD012845.json",
+      "sha256": "65eed07938f3537290dc9f1ff095ccf63f4a5e714e1166913100c40e61c83b39",
+      "entries": 2331,
+      "with_uniprot": 2331,
+      "gene_only": 0,
+      "source_rows": 2331
+    },
+    "PXD013024": {
+      "file": "PXD013024.json",
+      "sha256": "6661d275f8526869c635425dd65590e6f5cc7d55dffa3347ed534dca9165e091",
+      "entries": 8752,
+      "with_uniprot": 8752,
+      "gene_only": 0,
+      "source_rows": 8757
+    },
+    "PXD013284": {
+      "file": "PXD013284.json",
+      "sha256": "51709963622e4c18611f9b138d7bd6995317a68f6d318f74589bbe2b37f42358",
+      "entries": 8693,
+      "with_uniprot": 8693,
+      "gene_only": 0,
+      "source_rows": 8869
+    },
+    "PXD013408": {
+      "file": "PXD013408.json",
+      "sha256": "bc00bea4f3296764c822de701626381ee1a6f53f92d3a247e4b6fc2d975fd041",
+      "entries": 7774,
+      "with_uniprot": 7774,
+      "gene_only": 0,
+      "source_rows": 7774
+    },
+    "PXD015359": {
+      "file": "PXD015359.json",
+      "sha256": "a82bbf4e574d821e52e3f2ec9ac16683dc1b1ac115d0cae0b406d0e3fcaaa3ab",
+      "entries": 1714,
+      "with_uniprot": 1714,
+      "gene_only": 0,
+      "source_rows": 1714
+    },
+    "PXD016563": {
+      "file": "PXD016563.json",
+      "sha256": "55ffa98506b37697c1517eeb77b7f55402799dc04a4f5f68cad2f3f997450bd9",
+      "entries": 5651,
+      "with_uniprot": 5651,
+      "gene_only": 0,
+      "source_rows": 5651
+    },
+    "PXD016999": {
+      "file": "PXD016999.json",
+      "sha256": "ae430bfa17e5363a795d2575b0bdf4a1612e4ee55e66f45c9c8f4c73827502e2",
+      "entries": 12408,
+      "with_uniprot": 12345,
+      "gene_only": 63,
+      "source_rows": 12627
+    },
+    "PXD017025": {
+      "file": "PXD017025.json",
+      "sha256": "2b25e8bc15dfca3c1403fd197f66f61cffbe9fb160e995b604d00cd721befd4f",
+      "entries": 10185,
+      "with_uniprot": 10185,
+      "gene_only": 0,
+      "source_rows": 10185
+    },
+    "PXD017291": {
+      "file": "PXD017291.json",
+      "sha256": "0bde8ec77d4ab8cad34bb083f00a622f032ba7598cdc633c5df89071b2f7886a",
+      "entries": 4980,
+      "with_uniprot": 4980,
+      "gene_only": 0,
+      "source_rows": 4982
+    },
+    "PXD017852": {
+      "file": "PXD017852.json",
+      "sha256": "5124b7771062077d4951df5de96f0784fefaebfc8056e5a0c685da3c9b7cd75d",
+      "entries": 6979,
+      "with_uniprot": 6979,
+      "gene_only": 0,
+      "source_rows": 6979
+    },
+    "PXD019544": {
+      "file": "PXD019544.json",
+      "sha256": "c8da61e8ca442b9b1c184b743fcb806d99e8e6e0698c8f2533bbe49a564b625b",
+      "entries": 5643,
+      "with_uniprot": 5643,
+      "gene_only": 0,
+      "source_rows": 5643
+    },
+    "PXD021265_CL": {
+      "file": "PXD021265_CL.json",
+      "sha256": "514e2d2d6a0d272c76cdafaf0e088afe38344b377b3d65baea4d09291f79897e",
+      "entries": 8187,
+      "with_uniprot": 8187,
+      "gene_only": 0,
+      "source_rows": 8187
+    },
+    "PXD021265_PC": {
+      "file": "PXD021265_PC.json",
+      "sha256": "a89daa428874ae05b456429c67541d1dc254f9b3816e4d9b32fa4a78a8caae51",
+      "entries": 5812,
+      "with_uniprot": 5812,
+      "gene_only": 0,
+      "source_rows": 5819
+    },
+    "PXD022252": {
+      "file": "PXD022252.json",
+      "sha256": "161fed977169b269716bb6b064171bb9bc9cc4d744992fc4b18095849a33aabb",
+      "entries": 7608,
+      "with_uniprot": 7608,
+      "gene_only": 0,
+      "source_rows": 7608
+    },
+    "PXD022733": {
+      "file": "PXD022733.json",
+      "sha256": "fa830e3549b544698376d6559ad595b23400181667cfa5da51b3eaa9eab03ef6",
+      "entries": 2503,
+      "with_uniprot": 2503,
+      "gene_only": 0,
+      "source_rows": 2503
+    },
+    "PXD022834": {
+      "file": "PXD022834.json",
+      "sha256": "6da2c471cc468dcc5f2c6b9471b7c767ebd6d7ac1f39bbe03b8ea4d4b7dec306",
+      "entries": 1115,
+      "with_uniprot": 1115,
+      "gene_only": 0,
+      "source_rows": 1115
+    },
+    "PXD023293": {
+      "file": "PXD023293.json",
+      "sha256": "688829e7affef3fee5d92700cc7e3c9cf4cbd8190aeb290e5c490ef6ce46ecc4",
+      "entries": 6841,
+      "with_uniprot": 6841,
+      "gene_only": 0,
+      "source_rows": 6841
+    },
+    "PXD024322": {
+      "file": "PXD024322.json",
+      "sha256": "dc64548906ed3d333255d546ace8b250818b8c0c6271a8d992eedc2e17fcb098",
+      "entries": 9088,
+      "with_uniprot": 9088,
+      "gene_only": 0,
+      "source_rows": 9088
+    },
+    "PXD025052": {
+      "file": "PXD025052.json",
+      "sha256": "b430ef523f4e9b2444b029d25ea285bcf212f0ecbdf777c165f898ffe1519df6",
+      "entries": 4732,
+      "with_uniprot": 4678,
+      "gene_only": 54,
+      "source_rows": 4799
+    },
+    "PXD026279": {
+      "file": "PXD026279.json",
+      "sha256": "943f735998b65c2b5a25ab6a353cf3bba478cb9e1c08e0fb30e25773a8ae634b",
+      "entries": 7568,
+      "with_uniprot": 7537,
+      "gene_only": 31,
+      "source_rows": 7906
+    },
+    "PXD027335": {
+      "file": "PXD027335.json",
+      "sha256": "84f83b1bac285f3c36bb133e5d1f1694ec51b200ec56c00a0b254a26f44276f2",
+      "entries": 11137,
+      "with_uniprot": 11134,
+      "gene_only": 3,
+      "source_rows": 11140
+    },
+    "PXD027339": {
+      "file": "PXD027339.json",
+      "sha256": "2bdd131ad871a61d67087e0d4dec9a6dc338749d49411c3109c92da34e438f0c",
+      "entries": 10209,
+      "with_uniprot": 10204,
+      "gene_only": 5,
+      "source_rows": 10209
+    },
+    "PXD027341": {
+      "file": "PXD027341.json",
+      "sha256": "954676bb6af073f5283095920075e24c70a7a893c3d4cd46695fa1a17c64075d",
+      "entries": 7810,
+      "with_uniprot": 7809,
+      "gene_only": 1,
+      "source_rows": 7810
+    },
+    "PXD028285": {
+      "file": "PXD028285.json",
+      "sha256": "67522622a40be6bcf2cecaee20a9d592c530c5bbabfb38325abf85d33014d15e",
+      "entries": 9462,
+      "with_uniprot": 9462,
+      "gene_only": 0,
+      "source_rows": 9748
+    },
+    "PXD029320": {
+      "file": "PXD029320.json",
+      "sha256": "b07862bd524196ea4b38afe84a5f575a5c3a1b132b20ea5f7dad600830640dc6",
+      "entries": 1295,
+      "with_uniprot": 1295,
+      "gene_only": 0,
+      "source_rows": 1295
+    },
+    "PXD030034": {
+      "file": "PXD030034.json",
+      "sha256": "30cd18a55f6f7ce9d5bb28a64365780bb66d954dcc0782207b76bdb268649a06",
+      "entries": 8220,
+      "with_uniprot": 8220,
+      "gene_only": 0,
+      "source_rows": 8220
+    },
+    "PXD030092": {
+      "file": "PXD030092.json",
+      "sha256": "ca012ccb0b5462d4d88f7c75110e84628c5f11acaf4a57b27c456408b10231ac",
+      "entries": 8549,
+      "with_uniprot": 8549,
+      "gene_only": 0,
+      "source_rows": 8549
+    },
+    "PXD030671": {
+      "file": "PXD030671.json",
+      "sha256": "53ed417f389e6bfc4b8aa5a5bfa241e44aa8ecb54dfb7f22e5c757ba17e5b4b6",
+      "entries": 3932,
+      "with_uniprot": 3932,
+      "gene_only": 0,
+      "source_rows": 3932
+    },
+    "PXD030818": {
+      "file": "PXD030818.json",
+      "sha256": "9c40eb17932049cabaaec06dcbc39f7c998476d0cf650a4a277aa719e0ef884b",
+      "entries": 570,
+      "with_uniprot": 570,
+      "gene_only": 0,
+      "source_rows": 570
+    },
+    "PXD031107_adult": {
+      "file": "PXD031107_adult.json",
+      "sha256": "3412e0a2bfd901835ca007e7967c98859425e7c2b575279be2dc6272cc44ffc9",
+      "entries": 8803,
+      "with_uniprot": 8800,
+      "gene_only": 3,
+      "source_rows": 8805
+    },
+    "PXD031107_pediatric": {
+      "file": "PXD031107_pediatric.json",
+      "sha256": "ea8809abfdc8d94aad94b98e8c02f17b34ca2692424144122210bf548f17d301",
+      "entries": 8562,
+      "with_uniprot": 8562,
+      "gene_only": 0,
+      "source_rows": 8563
+    },
+    "PXD032355": {
+      "file": "PXD032355.json",
+      "sha256": "754e5bae5c6c67766fa51152110accaf606c011ea697d245051c002a6831c153",
+      "entries": 6801,
+      "with_uniprot": 6801,
+      "gene_only": 0,
+      "source_rows": 6801
+    },
+    "PXD034370": {
+      "file": "PXD034370.json",
+      "sha256": "c342263e2f2ed2042ec8b0ffe387e561869182846e3e804a64148a4b57a69ef7",
+      "entries": 1265,
+      "with_uniprot": 1265,
+      "gene_only": 0,
+      "source_rows": 1265
+    },
+    "PXD036226": {
+      "file": "PXD036226.json",
+      "sha256": "5dd20a39c577b053fbcc555a9a8d0a04675254c7c594f355492688eb31754995",
+      "entries": 3290,
+      "with_uniprot": 3290,
+      "gene_only": 0,
+      "source_rows": 3290
+    },
+    "PXD036238": {
+      "file": "PXD036238.json",
+      "sha256": "d592b42d0c6f256e58a43b84f31c33d8a021208a0ed767a667832c5f5a8fe269",
+      "entries": 7235,
+      "with_uniprot": 7235,
+      "gene_only": 0,
+      "source_rows": 7235
+    },
+    "PXD039319": {
+      "file": "PXD039319.json",
+      "sha256": "b8140965cbf6cdeeb1085fe803d6c57eced97cc904ee1885e2a29b3e3bfc5ca9",
+      "entries": 2202,
+      "with_uniprot": 2202,
+      "gene_only": 0,
+      "source_rows": 2202
+    },
+    "PXD050642": {
+      "file": "PXD050642.json",
+      "sha256": "902aa377c24793e65597bf05b6ed9106b5b798a18671d2a4d016cdd1a3404687",
+      "entries": 7042,
+      "with_uniprot": 7042,
+      "gene_only": 0,
+      "source_rows": 7042
+    },
+    "PXD051882": {
+      "file": "PXD051882.json",
+      "sha256": "fa9a697080ac94a4857934c719d0b8def4ec529e04ce5fecca7c057635bc2886",
+      "entries": 2595,
+      "with_uniprot": 2595,
+      "gene_only": 0,
+      "source_rows": 2595
+    },
+    "PXD051907": {
+      "file": "PXD051907.json",
+      "sha256": "0c5f75413d75e6bcdebee536864eb015b6d4f09054467a35f0ef2c6ee96ecd1c",
+      "entries": 1094,
+      "with_uniprot": 1094,
+      "gene_only": 0,
+      "source_rows": 1094
+    },
+    "PXD052353": {
+      "file": "PXD052353.json",
+      "sha256": "3c2e5664454c5bd7788e0d63ff3233b596ac4302a6a301e0b61844defb70a79a",
+      "entries": 6524,
+      "with_uniprot": 6524,
+      "gene_only": 0,
+      "source_rows": 6524
+    },
+    "PXD054500": {
+      "file": "PXD054500.json",
+      "sha256": "3fc75e2f84663e827f0f084a139b7f3269070b3ebd4a8ed89cf118b1c7d1b982",
+      "entries": 9301,
+      "with_uniprot": 9301,
+      "gene_only": 0,
+      "source_rows": 9460
+    },
+    "PXD055089": {
+      "file": "PXD055089.json",
+      "sha256": "b12f936bd7131cf23f36abe995e0bd7290dcc47c112f61032658d7e72a930534",
+      "entries": 1060,
+      "with_uniprot": 1060,
+      "gene_only": 0,
+      "source_rows": 1082
+    },
+    "PXD057700": {
+      "file": "PXD057700.json",
+      "sha256": "8de55fc74f19e610901321329ee1fda8a39c9da24f2b52149a61714ae81431e3",
+      "entries": 7572,
+      "with_uniprot": 7572,
+      "gene_only": 0,
+      "source_rows": 7572
+    },
+    "PXD057703": {
+      "file": "PXD057703.json",
+      "sha256": "fee8fd1208e690eac0b96328dc8b14d9ee33d17072a0ca552a31d8650db36258",
+      "entries": 8401,
+      "with_uniprot": 8401,
+      "gene_only": 0,
+      "source_rows": 8401
+    },
+    "PXD058995": {
+      "file": "PXD058995.json",
+      "sha256": "7ed8fbeb8cdf62866faea28747c97a28f9848a232cee032299720ffcd26948dd",
+      "entries": 5696,
+      "with_uniprot": 5696,
+      "gene_only": 0,
+      "source_rows": 5696
+    },
+    "PXD059755": {
+      "file": "PXD059755.json",
+      "sha256": "99f887948b57888e2a03da7af3ff4910be162b90ce62f7dac577febbe6913cfb",
+      "entries": 260,
+      "with_uniprot": 260,
+      "gene_only": 0,
+      "source_rows": 260
+    },
+    "PXD060290": {
+      "file": "PXD060290.json",
+      "sha256": "efa753b5a6ed65ace554cb13dff033bf1ebf81ca48e3df431dd0b8f2bbc8fdc2",
+      "entries": 11596,
+      "with_uniprot": 11561,
+      "gene_only": 35,
+      "source_rows": 11596
+    },
+    "PXD066224": {
+      "file": "PXD066224.json",
+      "sha256": "2d9529a120e04dc8ef27860ee3487ba1c001a58ecd1e7a06d6701ffe609c6d4e",
+      "entries": 9616,
+      "with_uniprot": 9616,
+      "gene_only": 0,
+      "source_rows": 9616
+    },
+    "PXD006291_A431": {
+      "file": "PXD006291_A431.json",
+      "sha256": "a8064cee96c756edf73265405af673ce9e559aba04e14aaf6e75aaca75bf1ec2",
+      "entries": 14347,
+      "with_uniprot": 14314,
+      "gene_only": 33,
+      "source_rows": 14659
+    },
+    "PXD006291_tissue": {
+      "file": "PXD006291_tissue.json",
+      "sha256": "cadefc674ad8eaf820c60f8ddfd38302c38029b699fd4f3e1ade6c5c6b10cf8b",
+      "entries": 14470,
+      "with_uniprot": 14446,
+      "gene_only": 24,
+      "source_rows": 14692
+    },
+    "PXD006895_total_lysate": {
+      "file": "PXD006895_total_lysate.json",
+      "sha256": "117c72908d069d23be28b1e4bc11b2c879b1d2fd3a968c44104346559fa16905",
+      "entries": 10859,
+      "with_uniprot": 10852,
+      "gene_only": 7,
+      "source_rows": 10859
+    },
+    "PXD006895_treatment": {
+      "file": "PXD006895_treatment.json",
+      "sha256": "d1ce0c6c7e3641d9103807b128f02665d24bdf16b93aa344cc8bf64f67d7a61e",
+      "entries": 11132,
+      "with_uniprot": 11122,
+      "gene_only": 10,
+      "source_rows": 11132
+    },
+    "PXD017853": {
+      "file": "PXD017853.json",
+      "sha256": "ae9f7298f5cd1a5d7250dfce97b23e46dd8ce08ba0606efadbda054b307dc070",
+      "entries": 3305,
+      "with_uniprot": 3305,
+      "gene_only": 0,
+      "source_rows": 3305
+    },
+    "PXD020586_BLAST": {
+      "file": "PXD020586_BLAST.json",
+      "sha256": "c1980196cf871dfc0e44566e77d4c23e469ea74b23cabf6b1679a0bb9cc22d2b",
+      "entries": 2934,
+      "with_uniprot": 2934,
+      "gene_only": 0,
+      "source_rows": 2934
+    },
+    "PXD020586_BULK": {
+      "file": "PXD020586_BULK.json",
+      "sha256": "db0d11b677440d655ea619ae3b4e37359b31fedf6d7453135841beeaffe2ec8e",
+      "entries": 2813,
+      "with_uniprot": 2813,
+      "gene_only": 0,
+      "source_rows": 2813
+    },
+    "PXD020586_LSC": {
+      "file": "PXD020586_LSC.json",
+      "sha256": "d5691af9c8b1c53d2c1e654ba3095a0e124665804ea070d4ba96744cf98315ab",
+      "entries": 2699,
+      "with_uniprot": 2699,
+      "gene_only": 0,
+      "source_rows": 2699
+    },
+    "PXD020586_PROG": {
+      "file": "PXD020586_PROG.json",
+      "sha256": "70a13183ef189bb68c11c60b31cebdaeb7ebb958b1e9dcc1cf1826ffdef7e778",
+      "entries": 2526,
+      "with_uniprot": 2526,
+      "gene_only": 0,
+      "source_rows": 2526
+    },
+    "PXD029216": {
+      "file": "PXD029216.json",
+      "sha256": "336ade4414ea4733d69902d40e107e81e2a90469939f9c412ed45a7858c4dda2",
+      "entries": 7412,
+      "with_uniprot": 7412,
+      "gene_only": 0,
+      "source_rows": 7412
+    },
+    "PXD038437": {
+      "file": "PXD038437.json",
+      "sha256": "b902256c738d2cd55ce083a83396455d7c542b043b4821c3bef42f57060d6b3c",
+      "entries": 10125,
+      "with_uniprot": 10125,
+      "gene_only": 0,
+      "source_rows": 10125
+    },
+    "PXD045417_BT": {
+      "file": "PXD045417_BT.json",
+      "sha256": "8923cb99155d35ccf33a4a6eee6cc9a178d0d798a4ff92cadaa1994804c23eff",
+      "entries": 7543,
+      "with_uniprot": 7543,
+      "gene_only": 0,
+      "source_rows": 7543
+    },
+    "PXD045417_ES": {
+      "file": "PXD045417_ES.json",
+      "sha256": "8f5230ba597bbc49715b0d98a167f72c0823e5ef24de6407f5005aee30a28e1e",
+      "entries": 3591,
+      "with_uniprot": 3591,
+      "gene_only": 0,
+      "source_rows": 3591
+    },
+    "PXD045417_ET": {
+      "file": "PXD045417_ET.json",
+      "sha256": "da91c48bdd2b7aaa424fc18040a195a531ff1f14a9c834ab0a66e3f723b58494",
+      "entries": 7854,
+      "with_uniprot": 7854,
+      "gene_only": 0,
+      "source_rows": 7854
+    },
+    "PXD058689_epithelium": {
+      "file": "PXD058689_epithelium.json",
+      "sha256": "ef562d6ecbab00483b7b06c774f06b64987ce5af24185e52738f98eff222919c",
+      "entries": 6817,
+      "with_uniprot": 6817,
+      "gene_only": 0,
+      "source_rows": 6817
+    },
+    "PXD058689_stroma": {
+      "file": "PXD058689_stroma.json",
+      "sha256": "a6a851149d98baf90a974fe1ffc6055a04c5baffb0ff89c0b62958d16ffa590d",
+      "entries": 4684,
+      "with_uniprot": 4684,
+      "gene_only": 0,
+      "source_rows": 4684
+    }
+  }
+}

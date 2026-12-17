@@ -1,6 +1,9 @@
-/* Prebuilt organ proteome (data/organ-proteome.json) — fast UniProt lookup, no Excel in browser */
+/* Project identifier pairs from GitHub Result CSV; category coverage uses a separate index. */
 (function(global){
   const PROTEOME_URL='data/organ-proteome.json';
+  const PROJECT_PROTEINS_URL='data/project-proteins/';
+  const PROJECT_PROTEINS_VERSION='20261217';
+  const projectRequests=new Map();
   const MAX_COMPARE_PROJECTS=10;
   const MAX_LIST=100;
 
@@ -43,7 +46,7 @@
   }
 
   function escHtml(s){
-    return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+    return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
 
   function proteinRowHtml(p){
@@ -85,23 +88,23 @@
   }
 
   async function loadProjectProteins(r){
-    await initProteome();
-    const cacheKey=r.pid;
-    if(!PROTEOME){
-      return Promise.resolve({status:'loading',proteins:[],file:'',sheetCount:parseProteinCount(r.proteins)});
+    const pid=r.pid;
+    if(!/^[A-Za-z0-9_-]+$/.test(pid)) throw new Error('Invalid project ID');
+    if(!projectRequests.has(pid)){
+      const request=(async()=>{
+        const controller=new AbortController();
+        const timer=setTimeout(()=>controller.abort(),30000);
+        try{
+          const response=await fetch(PROJECT_PROTEINS_URL+encodeURIComponent(pid)+'.json?v='+PROJECT_PROTEINS_VERSION,{signal:controller.signal,cache:'no-store'});
+          if(!response.ok) throw new Error('Project identifiers unavailable');
+          const data=await response.json();
+          if(data.schema!==1||data.project_id!==pid||!Array.isArray(data.proteins)||!data.proteins.every(p=>typeof p.u==='string'&&typeof p.g==='string'&&(p.u||p.g))) throw new Error('Invalid project identifiers');
+          return {status:data.proteins.length?'ok':'missing',proteins:data.proteins.map(toEntry),source:data.source};
+        }finally{clearTimeout(timer);}
+      })().catch(error=>{projectRequests.delete(pid);throw error;});
+      projectRequests.set(pid,request);
     }
-    const meta=projectMeta(r.pid);
-    const proteins=proteinsForProject(r.pid);
-    const hit={
-      status:proteins.length?'ok':'missing',
-      proteins,
-      file:meta?.src||'',
-      sheetCount:parseProteinCount(r.proteins),
-      fasta:meta?.fasta||r.fastaDb||'',
-      sheetResult:meta?.result||r.resultFile||'',
-      fileCount:meta?.file_n||proteins.length
-    };
-    return Promise.resolve(hit);
+    return projectRequests.get(pid);
   }
 
   function loadSummaryHtml(r,hit){
@@ -171,47 +174,67 @@
   function proteinBadgesHtml(r){
     const t=global.t||((k)=>k);
     const sheet=r.proteinCount??parseProteinCount(r.proteins);
-    const meta=projectMeta(r.pid);
     const parts=[];
     if(sheet) parts.push(`<span class="meta-pill">${sheet.toLocaleString()} ${t('proteins')}</span>`);
-    if(meta?.file_n) parts.push(`<span class="meta-pill">${meta.file_n.toLocaleString()} ${t('inIndex')}</span>`);
     return parts.join('');
   }
 
   function projectProteinBlock(r){
-    const sheet=parseProteinCount(r.proteins);
-    const meta=projectMeta(r.pid);
-    const t=global.t||((k)=>k);
     return `<div class="prot-card-foot">
-      <div class="prot-meta">
-        ${sheet?`<span class="meta-pill">${sheet.toLocaleString()} ${t('proteins')} (${t('fromSheet')})</span>`:''}
-        ${meta?.file_n?`<span class="meta-pill">${meta.file_n.toLocaleString()} ${t('inIndex')}</span>`:''}
-        ${r.resultFile?`<span class="meta-pill" title="${escHtml(r.resultFile)}">${t('resultFile')}</span>`:''}
-      </div>
-      <button type="button" class="tbtn prot-btn" onclick="toggleProjectProteins('${escHtml(r.pid)}')">${t('showProt')}</button>
+      <button type="button" class="tbtn prot-btn" aria-expanded="false" aria-controls="prot-${escHtml(r.pid)}" onclick="toggleProjectProteins('${escHtml(r.pid)}')">UniProt IDs and gene names</button>
       <div id="prot-${escHtml(r.pid)}" class="prot-panel" hidden></div>
     </div>`;
+  }
+
+  function projectIdentifierRow(p){
+    const missing='<span class="identifier-missing">Not reported</span>';
+    const singleId=/^(?:[OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9](?:[A-Z][A-Z0-9]{2}[0-9]){1,2})(?:-[0-9]+)?$/.test(p.uniprot);
+    const accession=p.uniprot?(singleId?`<a href="${uniprotLink(p.uniprot)}" target="_blank" rel="noopener">${escHtml(p.uniprot)}</a>`:escHtml(p.uniprot)):missing;
+    return `<tr><td>${accession}</td><td>${p.gene?escHtml(p.gene):missing}</td></tr>`;
+  }
+
+  function renderProjectIdentifiers(el,hit){
+    el.innerHTML=`<p class="prot-hint">Identifier pairs from the project Result table. Missing identifiers are shown as Not reported.</p>
+      <label class="identifier-search">Search UniProt ID or gene name<input type="search" data-protein-search autocomplete="off" placeholder="UniProt ID or gene name"></label>
+      <div class="identifier-table-wrap"><table class="identifier-table"><thead><tr><th scope="col">UniProt ID</th><th scope="col">Gene name</th></tr></thead><tbody></tbody></table></div>
+      <div class="identifier-pages"><button type="button" class="tbtn" data-protein-prev>Previous</button><span role="status" aria-live="polite" data-protein-count></span><button type="button" class="tbtn" data-protein-next>Next</button></div>`;
+    const input=el.querySelector('[data-protein-search]');
+    const body=el.querySelector('tbody');
+    const count=el.querySelector('[data-protein-count]');
+    const prev=el.querySelector('[data-protein-prev]');
+    const next=el.querySelector('[data-protein-next]');
+    let page=0;
+    function render(){
+      const query=input.value.trim().toUpperCase();
+      const rows=hit.proteins.filter(p=>!query||p.uniprot.toUpperCase().includes(query)||p.gene.toUpperCase().includes(query));
+      const pages=Math.max(1,Math.ceil(rows.length/MAX_LIST));
+      page=Math.min(page,pages-1);
+      const start=page*MAX_LIST,end=Math.min(start+MAX_LIST,rows.length);
+      body.innerHTML=rows.length?rows.slice(start,end).map(projectIdentifierRow).join(''):'<tr><td colspan="2">No matching identifiers</td></tr>';
+      count.textContent=rows.length?`${start+1}-${end} of ${rows.length.toLocaleString()} entries`:'0 entries';
+      prev.disabled=page===0;next.disabled=page>=pages-1;
+    }
+    input.addEventListener('input',()=>{page=0;render();});
+    prev.addEventListener('click',()=>{page--;render();});
+    next.addEventListener('click',()=>{page++;render();});
+    render();
   }
 
   async function toggleProjectProteins(pid){
     const el=document.getElementById('prot-'+pid);
     if(!el) return;
-    if(!el.hidden&&el.innerHTML){el.hidden=true;return;}
+    const button=el.parentElement.querySelector('.prot-btn');
+    if(!el.hidden&&el.innerHTML){el.hidden=true;button?.setAttribute('aria-expanded','false');return;}
     el.hidden=false;
+    button?.setAttribute('aria-expanded','true');
+    if(el.dataset.loaded==='true') return;
     const r=global.getAtlasProject?global.getAtlasProject(pid):(global.D||[]).find(x=>x.pid===pid);
-    if(!r){el.innerHTML='<p class="prot-hint">—</p>';return;}
-    el.innerHTML=`<p class="prot-hint">${(global.t||(()=>''))('loadingProt')}</p>`;
+    if(!r){el.textContent='Project not found.';return;}
+    el.innerHTML='<p class="prot-hint" role="status">Loading identifiers...</p>';
     let hit;
-    try {hit=await loadProjectProteins(r);} catch(e) {el.textContent=global.L?global.L('Не удалось загрузить белковый индекс. Повторите попытку.','Could not load the protein index. Please retry.'):'Protein index unavailable.';return;}
-    if(hit.proteins.length){
-      el.innerHTML=`${loadSummaryHtml(r,hit)}
-        <div class="prot-list">${hit.proteins.slice(0,MAX_LIST).map(proteinRowHtml).join('')}</div>
-        <p class="prot-hint"><a href="${escHtml(global.ghResultsUrl(pid))}" target="_blank" rel="noopener">GitHub</a></p>`;
-    }else{
-      el.innerHTML=`${loadSummaryHtml(r,hit)}
-        <p class="prot-hint">${(global.t||(()=>''))('rebuildHint')}</p>
-        <a class="tbtn" href="${escHtml(global.ghResultsUrl(pid))}" target="_blank" rel="noopener">GitHub</a>`;
-    }
+    try {hit=await loadProjectProteins(r);} catch(e) {el.textContent='Could not load identifiers. Close and reopen this panel to retry.';return;}
+    renderProjectIdentifiers(el,hit);
+    el.dataset.loaded='true';
   }
 
   function organProteinKeys(organ){
