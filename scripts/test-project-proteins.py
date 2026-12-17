@@ -19,13 +19,13 @@ class PairTests(unittest.TestCase):
         table = io.StringIO(newline="")
         writer = csv.writer(table)
         writer.writerows([
-            ["Gene", "Gene UniProt", "Protein IDs", "Measurement"],
+            ["Gene", "Gene UniProt", "Protein IDs", "Gene HGNC"],
             ["A1BG", "DIFFERENT", "P04217", "99"],
-            ["A1BG", "DIFFERENT", "P04217", "42"],
+            ["OTHER", "DIFFERENT", "P04217", "HGNC"],
             ["A1CF", "A1CF", "Q9NQ94-2", ""],
-            ["GROUP1;GROUP2", "", "P04217;Q9NQ94", "12"],
-            ["UNMAPPED", "", "", "8"],
-            ["", "", "P01023", "5"],
+            ["RAW", "GROUP1;GROUP2", "P04217;Q9NQ94", "12"],
+            ["UNMAPPED", "NO_ID", "", "8"],
+            ["RAW", "", "P01023", "HGNC"],
             ["Not Reported", "", "NA", "1"],
         ])
         with tempfile.TemporaryDirectory() as tmp:
@@ -35,11 +35,20 @@ class PairTests(unittest.TestCase):
             pairs, source, errors = builder.read_pairs(archive, "TEST")
         self.assertFalse(errors)
         self.assertEqual(source["source_rows"], 7)
-        self.assertEqual(source["empty_identifier_rows"], 1)
+        self.assertEqual(source["rows_without_uniprot"], 2)
         self.assertEqual({(p["u"], p["g"]) for p in pairs}, {
-            ("P04217", "A1BG"), ("Q9NQ94-2", "A1CF"),
-            ("P04217;Q9NQ94", "GROUP1;GROUP2"), ("", "UNMAPPED"), ("P01023", "")
+            ("P04217", "DIFFERENT"), ("Q9NQ94-2", "A1CF"),
+            ("P04217;Q9NQ94", "GROUP1;GROUP2"), ("P01023", "")
         })
+
+    def test_gene_column_required(self):
+        for header in ("Protein IDs,Gene,Gene HGNC", "Protein IDs,Gene UniProt,Gene UniProt"):
+            with tempfile.TemporaryDirectory() as tmp:
+                archive = Path(tmp) / "TEST.zip"
+                with zipfile.ZipFile(archive, "w") as zipped:
+                    zipped.writestr("TEST_result.csv", header + "\n")
+                with self.assertRaisesRegex(ValueError, "Gene UniProt"):
+                    builder.read_pairs(archive, "TEST")
 
 
 if __name__ == "__main__":

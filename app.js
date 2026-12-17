@@ -195,29 +195,8 @@ const I18N={
     sortBy:'Сортировка',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Диагноз',
     projSearch:'Поиск в проектах…',updated:'Загружено в браузер',dataFromSheet:'Google Sheet',dataFromBundle:'каталог сайта',
     linkCopied:'Ссылка скопирована',openSheet:'Каталог проектов',
-    protSummary:'Белки в органе',protIndexHint:'Справочные списки белков собраны отдельно и имеют собственную дату сборки. Это не новый пересчёт текущих 120 пакетов; числа в карточках берутся из основного каталога.',
-    sheetCountHint:'Proteins Quantified: из каталога data/projects.csv; для большинства проектов: UniProt из Atlas summary.',
-    resultFile:'Result Files',geneIds:'гены',compareBy:'UniProt или ген',
-    fromIndex:'записей индекса',inIndex:'записей индекса',showOrganProt:'Показать белки органа',
-    geneOnly:'только ген',built:'сборка',rebuildHint:'Нет в индексе: запустите scripts/build-organ-proteome.py',
-    noIndexOrgan:'Для органа нет данных в индексе',indexLoading:'Загрузка индекса…',
-    withCount:'с количеством',sheetTotal:'Σ из таблицы',loadOrganProt:'Загрузить белки проектов',
-    loadingProt:'Загрузка белков…',fromSheet:'из каталога',fromFile:'из файла',showProt:'Показать белки',
-    noProtFile:'Файл не найден: откройте папку в tmt-projects/Projects/PXD…',loaded:'загружено',
-    compareProt:'Сравнить белки',shared:'Общие',
-    vennTitle:'Сравнение белков (диаграмма Венна)',vennOnlyA:'только A',vennOnlyB:'только B',vennBoth:'оба органа',
-    multiProjectHint:'Списки белков проектов объединяются; повторяющиеся идентификаторы учитываются один раз. Один и тот же UniProt или ген считается один раз на орган, даже если он есть в PXD001 и PXD002.',
-    multiProjectDetail:'Белок встречается в 2+ проектах этого органа',
-    multiProjectShort:'В 2+ проектах',
-    compareUseExtras:'Сравнение с другим органом: раздел «Дополнительно» → диаграмма Венна.',
-    verifyOk:'белки ✓',verifyOkHint:'Список в индексе совпадает с Result File этого PXD/PDC',
-    verifyNoIndex:'нет в индексе',verifyNoIndexHint:'Нет protein table или другой Result File: см. GitHub',
-    verifyNoFile:'нет файла',verifyNoFolder:'нет папки',verifyMismatch:'расхождение',
-    protLoadedHint:'Белки этого проекта учтены в индексе (свой Result File).',protMissingHint:'В индексе нет: откройте',
-    excelSheets:'листы Excel',multiSheetHint:'В xlsx несколько листов: парсер берёт все листы с колонками Gene/UniProt (не summary).',
-    protCompareHint:'Сравнение белков полных наборов данных каждой категории (UniProt или ген), без отбора образцов конкретного органа.',
-    protTableTitle:'Белки по проектам',protTableHint:'Таблица: Catalog (projects.csv), File (Result File), Index (индекс), UniProt (после маппинга), гены без UniProt.',
-    organUnique:'уник. в органе',sumIndexProjects:'Σ индекс по проектам',countDiff:'расхождение',countDiffHint:'Число в таблице и в файле отличается более чем на 5%: проверьте Result File или пересоберите индекс (REBUILD.md).',
+    loadingProt:'Загрузка данных о белках...',shared:'Общие',
+    protCompareHint:'Для сравнения используются базовые ID UniProt по всем проектам каждой категории.',
     sysNervous:'Нервная',sysCardio:'Сердечно-сосудистая',sysResp:'Дыхательная',sysDigest:'Пищеварительная',
     sysEndocrine:'Эндокринная',sysUrinary:'Мочевыводящая',sysFemale:'Женская репродуктивная',
     sysMale:'Мужская репродуктивная',sysImmune:'Кровь и иммунная',sysMSK:'Опора и покровы',sysOther:'Прочее'
@@ -250,7 +229,7 @@ const I18N={
     m7:"Project summaries and annotations document the reported cohort and experimental design. Sampling site, primary disease site and cell-line origin are kept distinct.",
     m8:'Search results from 10 August 2026 are available in the Search archive.',
     cite:'Citation',exportOrgan:'Export shown projects',extras:'More',
-    compare:'Compare two organs',compareHint:'Pick two organs and click Compare',runCompare:'Compare',
+    compare:'Compare two organs',compareHint:'Pick two organs and click Compare.',runCompare:'Compare',
     panBadge:'PAN-ORGAN',projects:'projects',proteins:'proteins',rows:'rows',organs:'organs',databases:'databases',
     tmtFormats:'TMT formats',sampleTypes:'sample types',validOk:'Data loaded',
     navMap:'Map',navAbout:'About',navGithub:'GitHub',navDictionary:'Dictionary',navMethods:'Methods',
@@ -274,29 +253,8 @@ const I18N={
     sortBy:'Sort',sortPid:'Project ID',sortPmid:'PMID',sortTmt:'TMT',sortDis:'Disease',
     projSearch:'Search projects…',updated:'Catalog loaded',dataFromSheet:'Google Sheet',dataFromBundle:'site catalog',
     linkCopied:'Link copied',openSheet:'Project catalogue',
-    protSummary:'Proteins in organ',protIndexHint:'Category protein lists combine identifiers from associated project matrices. Counts on project cards describe individual projects.',
-    sheetCountHint:'Proteins quantified: from data/projects.csv; for most projects this is unique UniProt from the Atlas summary.',
-    resultFile:'Result Files',geneIds:'genes',compareBy:'UniProt or gene',
-    fromIndex:'index records',inIndex:'index records',showOrganProt:'Show organ proteins',
-    geneOnly:'gene only',built:'built',rebuildHint:'Not in the protein index for this organ',
-    noIndexOrgan:'No index data for this organ',indexLoading:'Loading index…',
-    withCount:'with count',sheetTotal:'Σ from sheet',loadOrganProt:'Load project proteins',
-    loadingProt:'Loading proteins…',fromSheet:'from catalog',fromFile:'from file',showProt:'Show proteins',
-    noProtFile:'File not found; open the project folder on GitHub',loaded:'loaded',
-    compareProt:'Compare proteins',shared:'Shared',
-    vennTitle:'Protein comparison (Venn diagram)',vennOnlyA:'A only',vennOnlyB:'B only',vennBoth:'both organs',
-    multiProjectHint:'Multiple projects per organ: proteins are merged (union). The same UniProt or gene counts once per organ even if seen in PXD001 and PXD002.',
-    multiProjectDetail:'Protein appears in 2+ projects of this organ',
-    multiProjectShort:'In 2+ projects',
-    compareUseExtras:'Compare with another organ: section “More” → Venn diagram.',
-    verifyOk:'proteins OK',verifyOkHint:'Index matches this project Result File',
-    verifyNoIndex:'not in index',verifyNoIndexHint:'No protein table or mismatched result file; see GitHub project package',
-    verifyNoFile:'no file',verifyNoFolder:'no folder',verifyMismatch:'mismatch',
-    protLoadedHint:'This project\'s proteins are included in the organ index (project result file).',protMissingHint:'Not in index; open',
-    excelSheets:'Excel sheets',multiSheetHint:'Protein identifiers are combined across quantitative worksheets; summary worksheets are excluded.',
-    protCompareHint:'Compare protein sets from complete datasets in each category (UniProt or gene). This is not a comparison of sample-filtered organ proteomes.',
-    protTableTitle:'Proteins per project',protTableHint:'Protein identifiers reported in the catalogue, result tables and category index; mapped UniProt entries and genes without UniProt assignments.',
-    organUnique:'unique in organ',sumIndexProjects:'Index total across projects',countDiff:'mismatch',countDiffHint:'Catalog count differs from the parsed file by more than 5%; check the project result file.',
+    loadingProt:'Loading protein coverage...',shared:'Shared',
+    protCompareHint:'Coverage is compared by UniProt base ID across all projects in each category.',
     sysNervous:'Nervous',sysCardio:'Cardiovascular',sysResp:'Respiratory',sysDigest:'Digestive',
     sysEndocrine:'Endocrine',sysUrinary:'Urinary',sysFemale:'Female reproductive',
     sysMale:'Male reproductive',sysImmune:'Blood & immune',sysMSK:'Support & integument',sysOther:'Other'
@@ -342,8 +300,8 @@ const DIS_LABELS={
   },
   en:{}
 };
-Object.assign(I18N.en,{organs:'categories',searchOrgan:'Search categories',noOrganMatches:'No projects in this category match the selected filters.',m2:'Projects can belong to several anatomical or biological-material categories.',m3:'Broadly sampled projects carry a multi-site badge.',panBadge:'MULTI-SITE',wholeOrganIndex:'This protein index is not filtered by project selection.'});
-Object.assign(I18N.ru,{organs:'категорий',searchOrgan:'Поиск категорий',noOrganMatches:'Нет проектов этой категории с выбранными фильтрами.',m2:'Проект может относиться к нескольким анатомическим категориям или типам материала.',m3:'Проекты с широким анатомическим охватом отмечены отдельным значком.',panBadge:'МНОГО ЛОКАЛИЗАЦИЙ',wholeOrganIndex:'Этот индекс белков не ограничен выбранными проектами.'});
+Object.assign(I18N.en,{organs:'categories',searchOrgan:'Search categories',noOrganMatches:'No projects in this category match the selected filters.',m2:'Projects can belong to several anatomical or biological-material categories.',m3:'Broadly sampled projects carry a multi-site badge.',panBadge:'MULTI-SITE'});
+Object.assign(I18N.ru,{organs:'категорий',searchOrgan:'Поиск категорий',noOrganMatches:'Нет проектов этой категории с выбранными фильтрами.',m2:'Проект может относиться к нескольким анатомическим категориям или типам материала.',m3:'Проекты с широким анатомическим охватом отмечены отдельным значком.',panBadge:'МНОГО ЛОКАЛИЗАЦИЙ'});
 function diseaseDisplayName(d){return (DIS_LABELS[lang]||{})[d]||d;}
 function organDisplayName(o){
   if(PROJECT_ANATOMY?.terms?.[o]) return AnatomyMapping.label(PROJECT_ANATOMY,o,lang);
@@ -383,7 +341,7 @@ Object.assign(I18N.ru, {
   proteins:'базовых ID UniProt',
   sheetCountHint:'Число уникальных базовых ID UniProt в каталоге (суффиксы изоформ объединены), не число строк матрицы или отдельных измерений. Наличие ID не гарантирует количественного значения в каждом образце; см. Result и Annotation.',
   noOrganMatches:'Для этой категории нет проектов с выбранными фильтрами. Сбросьте или измените фильтры.',
-  wholeOrganIndex:'Исторический индекс не отфильтрован по образцам выбранного органа и не подтверждает измеренный органоспецифичный протеом. Фильтры проектов не сужают этот индекс категории.'
+  wholeOrganIndex:'Охват рассчитан по полным таблицам всех проектов категории, без отбора образцов конкретного органа. Фильтры проектов на него не влияют.'
 });
 Object.assign(I18N.en, {"explore0":"Explore TMT Atlas","explore1":"Browse the curated catalog, access project data or explore the search archive.","explore2":"Organ Map","explore3":"Explore studies by organ. View cohorts, study design, methods and limitations.","explore4":"Open Organ Map →","explore5":"Search archive","explore6":"Search results from 10 August 2026.","explore7":"Saved search profile →","explore8":"Archived search results →","explore9":"Archived screening notes →","explore10":"Historical catalog profile →","explore12":"Project files","explore13":"Each project has a ZIP archive and a README describing its files.","explore14":"Project files →","explore15":"Zenodo archive →","explore16":"Data Dictionary →","explore17":"Show details","explore18":"Study description, file contents and limitations.","explore19":"Study metadata and dataset counts.","explore20":"Links between measurement columns, samples and experimental conditions.","explore21":"Protein identifiers and quantitative values.","explore22":"Available sample or donor information.","explore23":"Excel workbook","explore24":"Project tables in separate worksheets.","explore26":"GitHub access is required. Zenodo file access is restricted."});
 Object.assign(I18N.ru, {"explore0":"Исследуйте TMT Atlas","explore1":"Каталог исследований, данные проектов и архив поиска.","explore2":"Карта органов","explore3":"Просматривайте исследования по органам: когорты, дизайн, методы и ограничения.","explore4":"Открыть карту органов →","explore5":"Архив поиска","explore6":"Результаты поиска от 10 августа 2026 года.","explore7":"Профиль поиска →","explore8":"Архив результатов поиска →","explore9":"Архив заметок об отборе →","explore10":"Исторический профиль каталога →","explore12":"Файлы проектов","explore13":"Для каждого проекта есть ZIP-архив и README с описанием файлов.","explore14":"Файлы проектов →","explore15":"Архив Zenodo →","explore16":"Словарь данных →","explore17":"Подробнее","explore18":"Описание исследования, содержимое файлов и ограничения.","explore19":"Метаданные исследования и счётчики набора данных.","explore20":"Связи между столбцами измерений, образцами и условиями эксперимента.","explore21":"Идентификаторы белков и количественные значения.","explore22":"Доступные сведения об образцах или донорах.","explore23":"Книга Excel","explore24":"Таблицы проекта на отдельных листах.","explore26":"Для GitHub необходим доступ. Доступ к файлам Zenodo ограничен."});
@@ -1247,8 +1205,7 @@ async function loadSheetData(){
 }
 
 window.addEventListener('DOMContentLoaded',()=>{
-  const boot=window.ProteinAtlas?ProteinAtlas.initIdMap():Promise.resolve();
-  boot.then(()=>loadProteomicsStats()).then(loadSheetData);
+  loadProteomicsStats().then(loadSheetData);
 });
 
 /* Anatomical organs.

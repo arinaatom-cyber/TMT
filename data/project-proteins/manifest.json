@@ -1,12 +1,12 @@
 {
-  "schema": 1,
+  "schema": 2,
   "source_repository": "arinaatom-cyber/tmt-projects",
   "source_commit": "a32c893e7f0529ba85a397041ff81ef642e0bac2",
-  "policy": "Distinct Protein IDs and Gene cell pairs from Result CSV, without external mapping or group expansion.",
+  "policy": "Distinct Protein IDs and Gene UniProt pairs from Result rows with a UniProt ID. No external mapping or group expansion.",
   "projects": {
     "IPX0002532001": {
       "file": "IPX0002532001.json",
-      "sha256": "efd6911419d440c81b9e064353f7c6b836b9475c198cc0960804a01b6ca51894",
+      "sha256": "5f6afe51cad7a88ab372ec9ecf90ade699569b734f7401413b25ef9289ec3015",
       "entries": 9266,
       "with_uniprot": 9266,
       "gene_only": 0,
@@ -14,7 +14,7 @@
     },
     "IPX0004253000": {
       "file": "IPX0004253000.json",
-      "sha256": "d85f46dd55706a9ae6b49093327129b246a80b9ec541c2106429ddd5508cb4ae",
+      "sha256": "1820af8ecd12abe8b4117e1135cb00cf9a9bbb2ca13161f2b40e2d53049f8ca2",
       "entries": 3061,
       "with_uniprot": 3061,
       "gene_only": 0,
@@ -22,7 +22,7 @@
     },
     "MSV000085836": {
       "file": "MSV000085836.json",
-      "sha256": "db4acc460de043af27e386a9157851167613a061d2f290f86d26e378fb8577ba",
+      "sha256": "362ebd63e759d42823e57d9deda3b5282e0969ff5abd4ab7656f2416fd7155a0",
       "entries": 12951,
       "with_uniprot": 12951,
       "gene_only": 0,
@@ -30,7 +30,7 @@
     },
     "MSV000090700": {
       "file": "MSV000090700.json",
-      "sha256": "148ae72d3a0fb54d9f58ea34ee14f60d68aba7c10dabd9c4d6889f3ae2e83213",
+      "sha256": "3a378e1703f4cbfb3d58c931c2204b6b795dfc11c697320739dd86efb987bf94",
       "entries": 8868,
       "with_uniprot": 8868,
       "gene_only": 0,
@@ -38,351 +38,351 @@
     },
     "PDC000110": {
       "file": "PDC000110.json",
-      "sha256": "201292b056e1c63808b4b2dcd806f54672ac009bc191c6cac4436732807f291b",
-      "entries": 8515,
+      "sha256": "6571cd2fe0bb60bc27648603d04ab38894fce140f29c9a5c56ee9bcf94ba38df",
+      "entries": 8505,
       "with_uniprot": 8505,
-      "gene_only": 10,
+      "gene_only": 0,
       "source_rows": 8515
     },
     "PDC000116": {
       "file": "PDC000116.json",
-      "sha256": "a974ba9913a70e8215f8e2e59836eb1a44b47e805eb44d394d6d69c877e041a0",
-      "entries": 7418,
+      "sha256": "fc92722bb629c5d96726d71626421128fed713c64474d697d47048ef10409061",
+      "entries": 7403,
       "with_uniprot": 7403,
-      "gene_only": 15,
+      "gene_only": 0,
       "source_rows": 7418
     },
     "PDC000118": {
       "file": "PDC000118.json",
-      "sha256": "7a184a406ffe449eca9c228179bfa18b7b90bd6ef5133227c896c4b52626a4e7",
-      "entries": 8818,
+      "sha256": "9e5dfbed7f24aaaf88e8bbdac587e1597e55f272c6c6f7c3fdb4855f63c2f6f9",
+      "entries": 8805,
       "with_uniprot": 8805,
-      "gene_only": 13,
+      "gene_only": 0,
       "source_rows": 8818
     },
     "PDC000120": {
       "file": "PDC000120.json",
-      "sha256": "6cf59f1ceed8e4a21860c34ff8e51b1f12fa49c2a3cfd064c771df0335da21ad",
-      "entries": 10491,
+      "sha256": "a418d232423756c1e6f5e417020335dd7e4b81724e5ac4957c4213b1e458635a",
+      "entries": 10476,
       "with_uniprot": 10476,
-      "gene_only": 15,
+      "gene_only": 0,
       "source_rows": 10491
     },
     "PDC000125": {
       "file": "PDC000125.json",
-      "sha256": "2ef7c51c206bdd873cc7e6baaf34ffd223c672869d2dd070876bbef8026e44d3",
-      "entries": 10768,
+      "sha256": "4ca3324b34abeb9323ff2780c7474c89f8da2e2e26b7dc843d9b0c4ea2233169",
+      "entries": 10751,
       "with_uniprot": 10751,
-      "gene_only": 17,
+      "gene_only": 0,
       "source_rows": 10768
     },
     "PDC000127": {
       "file": "PDC000127.json",
-      "sha256": "9e2415e55795dc15e61f7a4396326d4c555ae2497d098c209f124274202c50a3",
-      "entries": 9964,
+      "sha256": "150b64259701725716d656ee99cd03fb95a99de8446a5fcd5791b0e19b9c4db7",
+      "entries": 9948,
       "with_uniprot": 9948,
-      "gene_only": 16,
+      "gene_only": 0,
       "source_rows": 9964
     },
     "PDC000153": {
       "file": "PDC000153.json",
-      "sha256": "58bd348d5a130c0755c2a9cf4ce300ab7468531e8e212d7b2ee11da5d5622275",
-      "entries": 11029,
+      "sha256": "8def8950d39c8f4710121997966006bd83d6a420fcea5b537bc334b9b920b166",
+      "entries": 11011,
       "with_uniprot": 11011,
-      "gene_only": 18,
+      "gene_only": 0,
       "source_rows": 11029
     },
     "PDC000180": {
       "file": "PDC000180.json",
-      "sha256": "23ff963c56c41b5aedde835e52f8fbce94ad021538e6a1f59869c4b6b4ce77c1",
-      "entries": 7154,
+      "sha256": "055020c7cac808a52c58b71130142eb8cc772682a09ebf6e2ca8273ae247ae2c",
+      "entries": 7145,
       "with_uniprot": 7145,
-      "gene_only": 9,
+      "gene_only": 0,
       "source_rows": 7154
     },
     "PDC000198": {
       "file": "PDC000198.json",
-      "sha256": "6c026f1b16db5c54b75e40207be6cf87cf995491cde4ad5ea05ec6c2b882d57d",
-      "entries": 10249,
+      "sha256": "01cd80c58c8599a4215a03b66a8591978b1dc7a13363a533051217faaa69fbb3",
+      "entries": 10231,
       "with_uniprot": 10231,
-      "gene_only": 18,
+      "gene_only": 0,
       "source_rows": 10249
     },
     "PDC000204": {
       "file": "PDC000204.json",
-      "sha256": "7d1de839be5252698be064e8245a739a779a1226fadfcad8b19dcabffc206c6c",
-      "entries": 10977,
+      "sha256": "6ffa82f8ac441b4c40c6ad2910d58c56a9fdcfefe9774ef6ed9c15e2b74b41f7",
+      "entries": 10957,
       "with_uniprot": 10957,
-      "gene_only": 20,
+      "gene_only": 0,
       "source_rows": 10977
     },
     "PDC000219": {
       "file": "PDC000219.json",
-      "sha256": "36e1b7113a374228dae42c467a941f684c5fe7699405928ae5c2f09550394cb3",
-      "entries": 11208,
+      "sha256": "fd5ece13bcfa82b6342e6e41ffadf163696e86d8ac027a90995bb7943ceb281c",
+      "entries": 11191,
       "with_uniprot": 11191,
-      "gene_only": 17,
+      "gene_only": 0,
       "source_rows": 11208
     },
     "PDC000221": {
       "file": "PDC000221.json",
-      "sha256": "863a94a4b1b086e8170fc666babe8916c235c7fa84ecf6f81cff0782079a6b79",
-      "entries": 10250,
+      "sha256": "76cab8037ae9585f72e80f0f32629c991c5dcb5d3c3d778d7a413f0ef1ea413c",
+      "entries": 10234,
       "with_uniprot": 10234,
-      "gene_only": 16,
+      "gene_only": 0,
       "source_rows": 10250
     },
     "PDC000234": {
       "file": "PDC000234.json",
-      "sha256": "f6550aa1f4d2612a01d98dd5e9638c298184dd74fb39632d77dc4cf413705387",
-      "entries": 11485,
+      "sha256": "d86b3def58f5bd734db28ee05054a3af4ddbd5035ccb6a42e6c38418660e1c16",
+      "entries": 11464,
       "with_uniprot": 11464,
-      "gene_only": 21,
+      "gene_only": 0,
       "source_rows": 11485
     },
     "PDC000248": {
       "file": "PDC000248.json",
-      "sha256": "914de0ce8860ad40c7735a526dcf604b4f77a6738325573efa6d33717ad5f930",
-      "entries": 10518,
+      "sha256": "1b7a8ae82bf1878092d87df341b3870a0b6f401f0077e3b7dbbd1408e4491f93",
+      "entries": 10500,
       "with_uniprot": 10500,
-      "gene_only": 18,
+      "gene_only": 0,
       "source_rows": 10518
     },
     "PDC000270": {
       "file": "PDC000270.json",
-      "sha256": "426308a6d48f46305c80633acdb45dc0351e228153d3c3123d9d249ad79fc735",
-      "entries": 10116,
+      "sha256": "ddaa29e63323f51ad8caa5e5682332864d6cb007f58dc64d09c9867c208aa088",
+      "entries": 10099,
       "with_uniprot": 10099,
-      "gene_only": 17,
+      "gene_only": 0,
       "source_rows": 10116
     },
     "PDC000295": {
       "file": "PDC000295.json",
-      "sha256": "96260ee7d1a17273dd69c3d4353aec0d5166971f7491bec59b159a774248a8af",
-      "entries": 5714,
+      "sha256": "b63faddd40c95e97e5caa109fb2339294940e9f9f7921b406edff384e8c6b99d",
+      "entries": 5705,
       "with_uniprot": 5705,
-      "gene_only": 9,
+      "gene_only": 0,
       "source_rows": 5714
     },
     "PDC000315": {
       "file": "PDC000315.json",
-      "sha256": "bd1a822d938f1ac5aeda547b19d1f22667a6c8a0fea3a91b6c2af2209bd8580e",
-      "entries": 6561,
+      "sha256": "3479e641bcec80a83bcd0184cda12686ce7c6fee3e0924b5e5f6ea340213aaab",
+      "entries": 6553,
       "with_uniprot": 6553,
-      "gene_only": 8,
+      "gene_only": 0,
       "source_rows": 6561
     },
     "PDC000316": {
       "file": "PDC000316.json",
-      "sha256": "fa51c020fb6bcf4f5b5ba394eedf69d7803c459d0ed6d405a86b450fa3fc6e3e",
-      "entries": 6931,
+      "sha256": "44fdb218fb964a39a0e365d003364916758271bb835e87c92a1dc29318e4fd2c",
+      "entries": 6923,
       "with_uniprot": 6923,
-      "gene_only": 8,
+      "gene_only": 0,
       "source_rows": 6931
     },
     "PDC000317": {
       "file": "PDC000317.json",
-      "sha256": "8051b1ec836878019163b9dca0461dc427296f15d37a9f005641a044691c67a8",
-      "entries": 6198,
+      "sha256": "f49942ef1eb6274a24c159ab374746c3f61697330a9a910891a174b1131efab5",
+      "entries": 6191,
       "with_uniprot": 6191,
-      "gene_only": 7,
+      "gene_only": 0,
       "source_rows": 6198
     },
     "PDC000325": {
       "file": "PDC000325.json",
-      "sha256": "708538a030199855c2648109240c65179633c25f5350f7ed4dcba40a3f7f8f00",
-      "entries": 8842,
+      "sha256": "06aa8c5f0a2815e6dabd111149d08ab63e17927ab1e0c030afd5db23ac662f9b",
+      "entries": 8828,
       "with_uniprot": 8828,
-      "gene_only": 14,
+      "gene_only": 0,
       "source_rows": 8842
     },
     "PDC000342": {
       "file": "PDC000342.json",
-      "sha256": "004db2710db5290c766e950d406b901447bda0e4203c976453985ede1b51a9cf",
-      "entries": 11406,
+      "sha256": "0ec2dac9f534a48fabc05824e042c42deb8625a3268f44afe69eafc4c6d7939a",
+      "entries": 11372,
       "with_uniprot": 11372,
-      "gene_only": 34,
+      "gene_only": 0,
       "source_rows": 11406
     },
     "PDC000356": {
       "file": "PDC000356.json",
-      "sha256": "12d4bce82648912d597dcbec53de76245d38e5e16dc81af80a773f9058204308",
-      "entries": 8282,
+      "sha256": "6f6e7d36e03da3eb55af6589d1d3831db30256f46acd417d694021e9bf7860f1",
+      "entries": 8258,
       "with_uniprot": 8258,
-      "gene_only": 24,
+      "gene_only": 0,
       "source_rows": 8282
     },
     "PDC000358": {
       "file": "PDC000358.json",
-      "sha256": "65eec5234e3a5e2f8129c078000d4be3eec63206e9c3b000e7aa369ea1e642c3",
-      "entries": 6738,
+      "sha256": "c43166c9d96659c0dcf3687cd6a44c18d1a249a3bf74524052707d3132185abc",
+      "entries": 6730,
       "with_uniprot": 6730,
-      "gene_only": 8,
+      "gene_only": 0,
       "source_rows": 6738
     },
     "PDC000360": {
       "file": "PDC000360.json",
-      "sha256": "7a73fa77cba1acf3313374b0c5d3d482bf2c2f4c0d64105861092e10921cbeda",
-      "entries": 9235,
+      "sha256": "210b3ed14f27fc8fd6fb5b0ee8a7360322b66712b78e5529745e95abaae1d169",
+      "entries": 9222,
       "with_uniprot": 9222,
-      "gene_only": 13,
+      "gene_only": 0,
       "source_rows": 9235
     },
     "PDC000362": {
       "file": "PDC000362.json",
-      "sha256": "d8d964f497e27678947ca1cb3bea7a98a535a4dd5df8295f32472459e0f5442e",
-      "entries": 8081,
+      "sha256": "027e84654d8eb852d0559da7c1f86e738f2c62b9a8666dc895d82ebe1a3076bd",
+      "entries": 8068,
       "with_uniprot": 8068,
-      "gene_only": 13,
+      "gene_only": 0,
       "source_rows": 8081
     },
     "PDC000393": {
       "file": "PDC000393.json",
-      "sha256": "09afdb5a14cef2d6b9a10f26304b78d22df869282b1917a60f8c77d91f995d46",
-      "entries": 7411,
+      "sha256": "75c5d02b5c32b8dba4b343b95bdcc55fe6ab4e5995536b3ad1bf8874abb715b8",
+      "entries": 7398,
       "with_uniprot": 7398,
-      "gene_only": 13,
+      "gene_only": 0,
       "source_rows": 7411
     },
     "PDC000398": {
       "file": "PDC000398.json",
-      "sha256": "a5269fe63bc9f64734ee81293dcd84172b87c6be51ec3ef58280c52aff89dc4a",
-      "entries": 7015,
+      "sha256": "03722f9ec5dda0c8db04741cb3bcf19f941820f453d324da4518bb979a5ce8eb",
+      "entries": 7007,
       "with_uniprot": 7007,
-      "gene_only": 8,
+      "gene_only": 0,
       "source_rows": 7015
     },
     "PDC000400": {
       "file": "PDC000400.json",
-      "sha256": "c280ba828c9b70b356e163a561751d42d93d1eafeb5e648d0f12578cd2f21b91",
-      "entries": 6483,
+      "sha256": "aed3fcabc5a1259b037c3bad54b468c45fc27e3736349a037b869defa7dabcb9",
+      "entries": 6474,
       "with_uniprot": 6474,
-      "gene_only": 9,
+      "gene_only": 0,
       "source_rows": 6483
     },
     "PDC000402": {
       "file": "PDC000402.json",
-      "sha256": "f03196ddea8e0b1afdef2bd244dfb6bf65e41305c0c1dad0a3e5ee18fda2aeff",
-      "entries": 6338,
+      "sha256": "a5eec9163e651cb59b2eba82faf5e647cd626448a630ce34ad591afb2f60c3b5",
+      "entries": 6329,
       "with_uniprot": 6329,
-      "gene_only": 9,
+      "gene_only": 0,
       "source_rows": 6338
     },
     "PDC000408": {
       "file": "PDC000408.json",
-      "sha256": "aeeccf323ac2bc78665371d29d3ee73b6981ea34532cfdd71ed6e4930bac4e41",
-      "entries": 8844,
+      "sha256": "f4f4f75383cd3a0a2bd45142efc936300afab0ff3f14a10c1d461e03e8a5e7ae",
+      "entries": 8832,
       "with_uniprot": 8832,
-      "gene_only": 12,
+      "gene_only": 0,
       "source_rows": 8844
     },
     "PDC000434": {
       "file": "PDC000434.json",
-      "sha256": "e2a006ac00e8731d54f28580c0875c3d5edd67ee6e0b37e78180e06fcad7df1c",
-      "entries": 9009,
+      "sha256": "6223efb278b94cc85b7a5d65c5cb91b9f0ec67e397dc36425b5a90d795da07ab",
+      "entries": 8997,
       "with_uniprot": 8997,
-      "gene_only": 12,
+      "gene_only": 0,
       "source_rows": 9009
     },
     "PDC000439": {
       "file": "PDC000439.json",
-      "sha256": "b25db09a0e0618c1cfaef61228c285e51a48b3a1d1d3810ae9e978617f1c2df1",
-      "entries": 10934,
+      "sha256": "2f2242ca2a1d704fb7d7efc288e46e8c5de0b519a0f1dfadadabe4a5e964e00f",
+      "entries": 10919,
       "with_uniprot": 10919,
-      "gene_only": 15,
+      "gene_only": 0,
       "source_rows": 10934
     },
     "PDC000446": {
       "file": "PDC000446.json",
-      "sha256": "b7b78dfdc41b31f3ea7d265e6810434e6158edd19741d072d6ff73436a9be7d9",
-      "entries": 11159,
+      "sha256": "7349e9957edbdf43083743a2f64ea6fbbacb9692676fdb38a6fc5b47c2fafcf4",
+      "entries": 11141,
       "with_uniprot": 11141,
-      "gene_only": 18,
+      "gene_only": 0,
       "source_rows": 11159
     },
     "PDC000464": {
       "file": "PDC000464.json",
-      "sha256": "992a57049c225a5232f83302769dadbcf425faa2662ff75fd4e50c8a8ac8ef9b",
-      "entries": 8317,
+      "sha256": "5e5542b53a66fcd7aa2fca19f46fd144484507f9b94f7d0d4516e0929ef0e4e5",
+      "entries": 8305,
       "with_uniprot": 8305,
-      "gene_only": 12,
+      "gene_only": 0,
       "source_rows": 8317
     },
     "PDC000477": {
       "file": "PDC000477.json",
-      "sha256": "ca4d82aafaba64574efbca082d1475aadb0aa60a3c6ac3f673cee1d7c633ac79",
-      "entries": 9149,
+      "sha256": "6e6f370fee859959bfad9d48ce1cf1df57ac5f8d02f2244ffdc78704f0ad81b8",
+      "entries": 9124,
       "with_uniprot": 9124,
-      "gene_only": 25,
+      "gene_only": 0,
       "source_rows": 9149
     },
     "PDC000489": {
       "file": "PDC000489.json",
-      "sha256": "ce9892813cd8c55741edb51ea324e966ec06e56a8d855174ef8a4b9f6247fd19",
-      "entries": 11418,
+      "sha256": "acbbbf16e949d23950e36c266485ee39bc138e2c415443283ab4ae18f70c7153",
+      "entries": 11384,
       "with_uniprot": 11384,
-      "gene_only": 34,
+      "gene_only": 0,
       "source_rows": 11418
     },
     "PDC000514": {
       "file": "PDC000514.json",
-      "sha256": "b7539a0513c0602a13bafc947f6b4879691e1bf332a647b39a393ab48bc20328",
-      "entries": 11320,
+      "sha256": "b75b1de90407e04e386834ec420a9731534bc0b1e818d4a9fa92887b0bfc34dd",
+      "entries": 11292,
       "with_uniprot": 11292,
-      "gene_only": 28,
+      "gene_only": 0,
       "source_rows": 11320
     },
     "PDC000519": {
       "file": "PDC000519.json",
-      "sha256": "7b096ba7d8e1176fc053ad0d27776c7f023ed9dab91171221a0e28714e79cec4",
-      "entries": 11877,
+      "sha256": "099ab3169784aea6e88178995195c2e91058798271e392f9e9185ea992280041",
+      "entries": 11844,
       "with_uniprot": 11844,
-      "gene_only": 33,
+      "gene_only": 0,
       "source_rows": 11877
     },
     "PDC000563": {
       "file": "PDC000563.json",
-      "sha256": "74a3176fde175a997e735ffd10361c6bdc8d74846e39b6040dd764c9c21e1c6c",
-      "entries": 11724,
+      "sha256": "554286b3ca147624367c0a36f9c9fda5a60e046b4171d30ca04388238982ca67",
+      "entries": 11694,
       "with_uniprot": 11694,
-      "gene_only": 30,
+      "gene_only": 0,
       "source_rows": 11724
     },
     "PDC000582": {
       "file": "PDC000582.json",
-      "sha256": "69287700813f8a72ca6188be2dee9676808b8ebd333ebd6bb3ab54786da30bd2",
-      "entries": 9186,
+      "sha256": "bc63a5315b77c7d561ad38ac3c99d3ebcc18fd367b18f2799b36d9d42ab43bd1",
+      "entries": 9161,
       "with_uniprot": 9161,
-      "gene_only": 25,
+      "gene_only": 0,
       "source_rows": 9186
     },
     "PDC000585": {
       "file": "PDC000585.json",
-      "sha256": "77ee79bb4d03243fd821f6127bc6538f4e8fe962902ad353fe7298d6feb7e144",
-      "entries": 9533,
+      "sha256": "738bac1ffb3a2d47cee07bdcdccd6b3efe828cd988679258d8f3a7fd6f04219a",
+      "entries": 9507,
       "with_uniprot": 9507,
-      "gene_only": 26,
+      "gene_only": 0,
       "source_rows": 9533
     },
     "PDC000588": {
       "file": "PDC000588.json",
-      "sha256": "d3903b6eeefde13f218f2476f4f556a2b4e947b3073bd1761fdec7f2c8e4ccd4",
-      "entries": 10057,
+      "sha256": "e1cca690f2ce37206930e486221126f8c19c0609bbdde9f1d4c9eec803aeb218",
+      "entries": 10028,
       "with_uniprot": 10028,
-      "gene_only": 29,
+      "gene_only": 0,
       "source_rows": 10057
     },
     "PDC000590": {
       "file": "PDC000590.json",
-      "sha256": "0e29bfcfb29272e371a9eb1aebfd55d834dfdfc8b41ec043b8ff581d26d05fbb",
-      "entries": 10826,
+      "sha256": "1d4bcee5df64430f6f6e3c96f593a9790feb120a67bb5345cec29e089a1e7866",
+      "entries": 10792,
       "with_uniprot": 10792,
-      "gene_only": 34,
+      "gene_only": 0,
       "source_rows": 10826
     },
     "PXD002004": {
       "file": "PXD002004.json",
-      "sha256": "8199b0cf335ea45ed6064fdaca79d32dc88325b97d3b7be5dc687d43a70ba837",
+      "sha256": "a459ae0675d308fb5f62cbb0adce2035a22a0890e8d0faf3493ce91e033a16a4",
       "entries": 5956,
       "with_uniprot": 5956,
       "gene_only": 0,
@@ -390,7 +390,7 @@
     },
     "PXD005361": {
       "file": "PXD005361.json",
-      "sha256": "fbffbd0c707c27c7ff9f6ae32fbc4d382b6a2e6822cd1918b6a98c2da1d71e10",
+      "sha256": "86384dfff30c9c1a5022c24160f528de2144221493d5e0050823bc9fd31e3d6d",
       "entries": 8590,
       "with_uniprot": 8590,
       "gene_only": 0,
@@ -398,7 +398,7 @@
     },
     "PXD005410": {
       "file": "PXD005410.json",
-      "sha256": "c9ec8ad61cc8d2e41020dc5ede735a5b46c659218dab18f5f98f92a4f7351df4",
+      "sha256": "21c95734e6ed92f0049a9944ca5a581f5457304023bf25f65d4210cddbe6c257",
       "entries": 7736,
       "with_uniprot": 7736,
       "gene_only": 0,
@@ -406,7 +406,7 @@
     },
     "PXD008378": {
       "file": "PXD008378.json",
-      "sha256": "910a3f8d6ca6f8df908c46d56f85a8450dc91e4a4f267dcd3bab8f2c1e8deb6d",
+      "sha256": "0ca212feee3bfa413e8081b15a88804ddb4a11cff1419043584436d56f68bd2b",
       "entries": 2067,
       "with_uniprot": 2067,
       "gene_only": 0,
@@ -414,7 +414,7 @@
     },
     "PXD010557": {
       "file": "PXD010557.json",
-      "sha256": "d061aaaa1ff2a4fb562d9ed9e1b9063237699b114608729ffab77586ebdd357f",
+      "sha256": "9ba213c8dd43463dac9f803ff33f3baeb9ca92b3fda384a9e1fc7912be65fa1e",
       "entries": 8897,
       "with_uniprot": 8897,
       "gene_only": 0,
@@ -422,7 +422,7 @@
     },
     "PXD010744": {
       "file": "PXD010744.json",
-      "sha256": "740d6a9033803e8a57b85a4f672b5b6d1dad6cf8fea50173677dd7e44816cbb8",
+      "sha256": "caae07e47d382266481124162bbcb4be03fbca61f286ac9ccac5e60b534f22f6",
       "entries": 5543,
       "with_uniprot": 5543,
       "gene_only": 0,
@@ -430,7 +430,7 @@
     },
     "PXD010779": {
       "file": "PXD010779.json",
-      "sha256": "49f8f475fc5b4f588a1119d51efa9d3dd4143ec73985c6502ff6b2c761a7bd16",
+      "sha256": "c79fa6dae54fb2cf1ee9a120f5939767d2bc88bc1c23b2b953128cfe7a1e2044",
       "entries": 2480,
       "with_uniprot": 2480,
       "gene_only": 0,
@@ -438,7 +438,7 @@
     },
     "PXD011456": {
       "file": "PXD011456.json",
-      "sha256": "577e84dc884920d917b2038b26627a2d679701e25b0b9fdf420b20057fea26ae",
+      "sha256": "0c5ab766c17b4c1e72e9518fc239f6bb7f8eeda90b2270296741886d9b871f5f",
       "entries": 2508,
       "with_uniprot": 2508,
       "gene_only": 0,
@@ -446,7 +446,7 @@
     },
     "PXD012173": {
       "file": "PXD012173.json",
-      "sha256": "fa085948ef887ebda8a036ac3da412bfd58624a0f836f2199a3917deab0af59c",
+      "sha256": "7321952101de8a1ff5774a1d89c754a697cde633686b4c5b76da50fa259f4d66",
       "entries": 916,
       "with_uniprot": 916,
       "gene_only": 0,
@@ -454,7 +454,7 @@
     },
     "PXD012845": {
       "file": "PXD012845.json",
-      "sha256": "65eed07938f3537290dc9f1ff095ccf63f4a5e714e1166913100c40e61c83b39",
+      "sha256": "8fdf6d3ac73e1ec4ef7a0c992849ad28c24e468d739fa0cb449ac1d458a7b842",
       "entries": 2331,
       "with_uniprot": 2331,
       "gene_only": 0,
@@ -462,7 +462,7 @@
     },
     "PXD013024": {
       "file": "PXD013024.json",
-      "sha256": "6661d275f8526869c635425dd65590e6f5cc7d55dffa3347ed534dca9165e091",
+      "sha256": "be7a39eb570d97e4d635bed245c3866ab7271f3943e6a1ff569c1fb95f315cde",
       "entries": 8752,
       "with_uniprot": 8752,
       "gene_only": 0,
@@ -470,7 +470,7 @@
     },
     "PXD013284": {
       "file": "PXD013284.json",
-      "sha256": "51709963622e4c18611f9b138d7bd6995317a68f6d318f74589bbe2b37f42358",
+      "sha256": "d9cdb5512e9076666af7c2304a8040c6598897bd55ed3267dd8efb512204a478",
       "entries": 8693,
       "with_uniprot": 8693,
       "gene_only": 0,
@@ -478,7 +478,7 @@
     },
     "PXD013408": {
       "file": "PXD013408.json",
-      "sha256": "bc00bea4f3296764c822de701626381ee1a6f53f92d3a247e4b6fc2d975fd041",
+      "sha256": "1306e5780a64932ecdb3e6120aa6ceb1d48624794a1df1353037472607355577",
       "entries": 7774,
       "with_uniprot": 7774,
       "gene_only": 0,
@@ -486,7 +486,7 @@
     },
     "PXD015359": {
       "file": "PXD015359.json",
-      "sha256": "a82bbf4e574d821e52e3f2ec9ac16683dc1b1ac115d0cae0b406d0e3fcaaa3ab",
+      "sha256": "1aa5d93e912782fab00dc58e01c0e2e1964b35e13406bd008aeaf3f5fb9bae6a",
       "entries": 1714,
       "with_uniprot": 1714,
       "gene_only": 0,
@@ -494,7 +494,7 @@
     },
     "PXD016563": {
       "file": "PXD016563.json",
-      "sha256": "55ffa98506b37697c1517eeb77b7f55402799dc04a4f5f68cad2f3f997450bd9",
+      "sha256": "2fc2a4f292eea1577b2bb11e4e2f4f842afd122614630ae3b3e20994509412e0",
       "entries": 5651,
       "with_uniprot": 5651,
       "gene_only": 0,
@@ -502,15 +502,15 @@
     },
     "PXD016999": {
       "file": "PXD016999.json",
-      "sha256": "ae430bfa17e5363a795d2575b0bdf4a1612e4ee55e66f45c9c8f4c73827502e2",
-      "entries": 12408,
+      "sha256": "d53dc399ef4472191d51e81ac4758b0c807091ade1dfd261b3baa1c307c30326",
+      "entries": 12345,
       "with_uniprot": 12345,
-      "gene_only": 63,
+      "gene_only": 0,
       "source_rows": 12627
     },
     "PXD017025": {
       "file": "PXD017025.json",
-      "sha256": "2b25e8bc15dfca3c1403fd197f66f61cffbe9fb160e995b604d00cd721befd4f",
+      "sha256": "24ef24674350dfc2d3bf2e0b149843edbd33680d4e738b75160e96f33944bf43",
       "entries": 10185,
       "with_uniprot": 10185,
       "gene_only": 0,
@@ -518,7 +518,7 @@
     },
     "PXD017291": {
       "file": "PXD017291.json",
-      "sha256": "0bde8ec77d4ab8cad34bb083f00a622f032ba7598cdc633c5df89071b2f7886a",
+      "sha256": "99ea72ab52c83110f9ea8f25fecf1b4fa69fa3f569c01db5f679fc9edabc2e26",
       "entries": 4980,
       "with_uniprot": 4980,
       "gene_only": 0,
@@ -526,7 +526,7 @@
     },
     "PXD017852": {
       "file": "PXD017852.json",
-      "sha256": "5124b7771062077d4951df5de96f0784fefaebfc8056e5a0c685da3c9b7cd75d",
+      "sha256": "2d5bd105461290d671aac21ee676c3f45a7cb3ccbaf4c930de672495529e965b",
       "entries": 6979,
       "with_uniprot": 6979,
       "gene_only": 0,
@@ -534,7 +534,7 @@
     },
     "PXD019544": {
       "file": "PXD019544.json",
-      "sha256": "c8da61e8ca442b9b1c184b743fcb806d99e8e6e0698c8f2533bbe49a564b625b",
+      "sha256": "beba142ba511f546826e851b150527f7e9f2a2bfa7dae58a0be5bdfe6480c0ca",
       "entries": 5643,
       "with_uniprot": 5643,
       "gene_only": 0,
@@ -542,7 +542,7 @@
     },
     "PXD021265_CL": {
       "file": "PXD021265_CL.json",
-      "sha256": "514e2d2d6a0d272c76cdafaf0e088afe38344b377b3d65baea4d09291f79897e",
+      "sha256": "6bb14386ad685e6814fad7c990a8eea5c1b9888cc76d1942a2983fd6addd8354",
       "entries": 8187,
       "with_uniprot": 8187,
       "gene_only": 0,
@@ -550,7 +550,7 @@
     },
     "PXD021265_PC": {
       "file": "PXD021265_PC.json",
-      "sha256": "a89daa428874ae05b456429c67541d1dc254f9b3816e4d9b32fa4a78a8caae51",
+      "sha256": "b741b9e5f6e111f897b84957d162211f18dc8326ee2882eccf6b77c40333c5cc",
       "entries": 5812,
       "with_uniprot": 5812,
       "gene_only": 0,
@@ -558,7 +558,7 @@
     },
     "PXD022252": {
       "file": "PXD022252.json",
-      "sha256": "161fed977169b269716bb6b064171bb9bc9cc4d744992fc4b18095849a33aabb",
+      "sha256": "c051387b33e3ab0ae301f5834f681ffc798e67cb966f9d9505d6e2a153b1d1c6",
       "entries": 7608,
       "with_uniprot": 7608,
       "gene_only": 0,
@@ -566,7 +566,7 @@
     },
     "PXD022733": {
       "file": "PXD022733.json",
-      "sha256": "fa830e3549b544698376d6559ad595b23400181667cfa5da51b3eaa9eab03ef6",
+      "sha256": "a6920735392d2abe0f5449e59029dd74c91dc05d2561b29b36ef5bc5a4c391dd",
       "entries": 2503,
       "with_uniprot": 2503,
       "gene_only": 0,
@@ -574,7 +574,7 @@
     },
     "PXD022834": {
       "file": "PXD022834.json",
-      "sha256": "6da2c471cc468dcc5f2c6b9471b7c767ebd6d7ac1f39bbe03b8ea4d4b7dec306",
+      "sha256": "7dd74a6782d00263026577562d29fb35430ab6584922a4645593b3ce50a09686",
       "entries": 1115,
       "with_uniprot": 1115,
       "gene_only": 0,
@@ -582,7 +582,7 @@
     },
     "PXD023293": {
       "file": "PXD023293.json",
-      "sha256": "688829e7affef3fee5d92700cc7e3c9cf4cbd8190aeb290e5c490ef6ce46ecc4",
+      "sha256": "3ff5d14d38d1388c1002743e103f1f00c2a23ce52fa8f130df34aff8e869ca18",
       "entries": 6841,
       "with_uniprot": 6841,
       "gene_only": 0,
@@ -590,7 +590,7 @@
     },
     "PXD024322": {
       "file": "PXD024322.json",
-      "sha256": "dc64548906ed3d333255d546ace8b250818b8c0c6271a8d992eedc2e17fcb098",
+      "sha256": "6ae336378f5a3d75b2a0f47b477c094a2c795bf85e37bf24e4e990d433274f08",
       "entries": 9088,
       "with_uniprot": 9088,
       "gene_only": 0,
@@ -598,47 +598,47 @@
     },
     "PXD025052": {
       "file": "PXD025052.json",
-      "sha256": "b430ef523f4e9b2444b029d25ea285bcf212f0ecbdf777c165f898ffe1519df6",
-      "entries": 4732,
+      "sha256": "aa261d017244b8db5ebcb9a60ab36cc5a1963499bc9b59c14b500283cc85429c",
+      "entries": 4678,
       "with_uniprot": 4678,
-      "gene_only": 54,
+      "gene_only": 0,
       "source_rows": 4799
     },
     "PXD026279": {
       "file": "PXD026279.json",
-      "sha256": "943f735998b65c2b5a25ab6a353cf3bba478cb9e1c08e0fb30e25773a8ae634b",
-      "entries": 7568,
+      "sha256": "34958c9e6d9ca13407f5f9b9b0903ca6e2c2c37eff24fe874b3bdd3806d17e44",
+      "entries": 7537,
       "with_uniprot": 7537,
-      "gene_only": 31,
+      "gene_only": 0,
       "source_rows": 7906
     },
     "PXD027335": {
       "file": "PXD027335.json",
-      "sha256": "84f83b1bac285f3c36bb133e5d1f1694ec51b200ec56c00a0b254a26f44276f2",
-      "entries": 11137,
+      "sha256": "63d215733c6e10da2be5c237341e9bb766fb52df8ba562dde4a677f45b305816",
+      "entries": 11134,
       "with_uniprot": 11134,
-      "gene_only": 3,
+      "gene_only": 0,
       "source_rows": 11140
     },
     "PXD027339": {
       "file": "PXD027339.json",
-      "sha256": "2bdd131ad871a61d67087e0d4dec9a6dc338749d49411c3109c92da34e438f0c",
-      "entries": 10209,
+      "sha256": "15b0c0f78f5966d7d75a39a610d2e141cd2a175d01b80a9eb66d8fc45735ac55",
+      "entries": 10204,
       "with_uniprot": 10204,
-      "gene_only": 5,
+      "gene_only": 0,
       "source_rows": 10209
     },
     "PXD027341": {
       "file": "PXD027341.json",
-      "sha256": "954676bb6af073f5283095920075e24c70a7a893c3d4cd46695fa1a17c64075d",
-      "entries": 7810,
+      "sha256": "63b8fe7b31c8fa1563f2e09f6bb882c8500d3c69769a408f022d6051b23cdf51",
+      "entries": 7809,
       "with_uniprot": 7809,
-      "gene_only": 1,
+      "gene_only": 0,
       "source_rows": 7810
     },
     "PXD028285": {
       "file": "PXD028285.json",
-      "sha256": "67522622a40be6bcf2cecaee20a9d592c530c5bbabfb38325abf85d33014d15e",
+      "sha256": "59d924a8b9a8899d75ba3adefcf4a7ae3356fb1c748a05a12654b9be887dbb4b",
       "entries": 9462,
       "with_uniprot": 9462,
       "gene_only": 0,
@@ -646,7 +646,7 @@
     },
     "PXD029320": {
       "file": "PXD029320.json",
-      "sha256": "b07862bd524196ea4b38afe84a5f575a5c3a1b132b20ea5f7dad600830640dc6",
+      "sha256": "1b653e8b56c0ff5ca62688f78dbe9af1914a97b317c8adcd38d0f860ca9014e8",
       "entries": 1295,
       "with_uniprot": 1295,
       "gene_only": 0,
@@ -654,7 +654,7 @@
     },
     "PXD030034": {
       "file": "PXD030034.json",
-      "sha256": "30cd18a55f6f7ce9d5bb28a64365780bb66d954dcc0782207b76bdb268649a06",
+      "sha256": "6cc96a3454ae40fbe327bd0117d986c6842dbeec30e7826098af13fac957169a",
       "entries": 8220,
       "with_uniprot": 8220,
       "gene_only": 0,
@@ -662,7 +662,7 @@
     },
     "PXD030092": {
       "file": "PXD030092.json",
-      "sha256": "ca012ccb0b5462d4d88f7c75110e84628c5f11acaf4a57b27c456408b10231ac",
+      "sha256": "743ef69266c8eb4fbf8c9d29b517ec1aaffbd9c65732a5c89403a7d5c363b1da",
       "entries": 8549,
       "with_uniprot": 8549,
       "gene_only": 0,
@@ -670,7 +670,7 @@
     },
     "PXD030671": {
       "file": "PXD030671.json",
-      "sha256": "53ed417f389e6bfc4b8aa5a5bfa241e44aa8ecb54dfb7f22e5c757ba17e5b4b6",
+      "sha256": "553b78fe378f4a7794d7104e96c67ba0217a7c263cabd926831c8900e9739bfa",
       "entries": 3932,
       "with_uniprot": 3932,
       "gene_only": 0,
@@ -678,7 +678,7 @@
     },
     "PXD030818": {
       "file": "PXD030818.json",
-      "sha256": "9c40eb17932049cabaaec06dcbc39f7c998476d0cf650a4a277aa719e0ef884b",
+      "sha256": "0feec5ca0c120c6fd237f9b524dfc1114ccfd0215dd2139d7a8ed751f3d964b2",
       "entries": 570,
       "with_uniprot": 570,
       "gene_only": 0,
@@ -686,15 +686,15 @@
     },
     "PXD031107_adult": {
       "file": "PXD031107_adult.json",
-      "sha256": "3412e0a2bfd901835ca007e7967c98859425e7c2b575279be2dc6272cc44ffc9",
-      "entries": 8803,
+      "sha256": "3788f612287495851dbf2ce9bfff1a39e6639f8bffe02a4719de650719001f8f",
+      "entries": 8800,
       "with_uniprot": 8800,
-      "gene_only": 3,
+      "gene_only": 0,
       "source_rows": 8805
     },
     "PXD031107_pediatric": {
       "file": "PXD031107_pediatric.json",
-      "sha256": "ea8809abfdc8d94aad94b98e8c02f17b34ca2692424144122210bf548f17d301",
+      "sha256": "0fe47825bdcc0bbcafe9be28ee29ec47bdf61d3de43f0baddaa8ce7413855a7c",
       "entries": 8562,
       "with_uniprot": 8562,
       "gene_only": 0,
@@ -702,7 +702,7 @@
     },
     "PXD032355": {
       "file": "PXD032355.json",
-      "sha256": "754e5bae5c6c67766fa51152110accaf606c011ea697d245051c002a6831c153",
+      "sha256": "b079a292aa79e0ac95524d233126f8d87277a05f2ebc27286a7bb7f8c1e48285",
       "entries": 6801,
       "with_uniprot": 6801,
       "gene_only": 0,
@@ -710,7 +710,7 @@
     },
     "PXD034370": {
       "file": "PXD034370.json",
-      "sha256": "c342263e2f2ed2042ec8b0ffe387e561869182846e3e804a64148a4b57a69ef7",
+      "sha256": "29b38144488fe1a3eaa4bbb79836ca866f9b993abb1a30931d1fc2951559cf96",
       "entries": 1265,
       "with_uniprot": 1265,
       "gene_only": 0,
@@ -718,7 +718,7 @@
     },
     "PXD036226": {
       "file": "PXD036226.json",
-      "sha256": "5dd20a39c577b053fbcc555a9a8d0a04675254c7c594f355492688eb31754995",
+      "sha256": "822b6c47da93631b0fb40ef1ef410827a06af7697c5e4eec7b19e0559ea662dd",
       "entries": 3290,
       "with_uniprot": 3290,
       "gene_only": 0,
@@ -726,7 +726,7 @@
     },
     "PXD036238": {
       "file": "PXD036238.json",
-      "sha256": "d592b42d0c6f256e58a43b84f31c33d8a021208a0ed767a667832c5f5a8fe269",
+      "sha256": "06c5b448cf98486a62124c2edaaeb3470ba05981b529c86afd9366a51d9bee13",
       "entries": 7235,
       "with_uniprot": 7235,
       "gene_only": 0,
@@ -734,7 +734,7 @@
     },
     "PXD039319": {
       "file": "PXD039319.json",
-      "sha256": "b8140965cbf6cdeeb1085fe803d6c57eced97cc904ee1885e2a29b3e3bfc5ca9",
+      "sha256": "3fc73b83ca96c1892e8d14d047845712a5c31101034b2aa937c06656df93bd30",
       "entries": 2202,
       "with_uniprot": 2202,
       "gene_only": 0,
@@ -742,7 +742,7 @@
     },
     "PXD050642": {
       "file": "PXD050642.json",
-      "sha256": "902aa377c24793e65597bf05b6ed9106b5b798a18671d2a4d016cdd1a3404687",
+      "sha256": "3dc9240562174b5afbb49649c5be02f4e16ba0f5e5beaa071dfcc99eb71507cb",
       "entries": 7042,
       "with_uniprot": 7042,
       "gene_only": 0,
@@ -750,7 +750,7 @@
     },
     "PXD051882": {
       "file": "PXD051882.json",
-      "sha256": "fa9a697080ac94a4857934c719d0b8def4ec529e04ce5fecca7c057635bc2886",
+      "sha256": "5418178198d3a58c39b03afa730b245d35888e02d1f899dbb72a9a27c99e5eb2",
       "entries": 2595,
       "with_uniprot": 2595,
       "gene_only": 0,
@@ -758,7 +758,7 @@
     },
     "PXD051907": {
       "file": "PXD051907.json",
-      "sha256": "0c5f75413d75e6bcdebee536864eb015b6d4f09054467a35f0ef2c6ee96ecd1c",
+      "sha256": "da7311860ae9e29dc375af6b4ae6c71549c12d9247ebbf0245db5fd3f4f5f1b1",
       "entries": 1094,
       "with_uniprot": 1094,
       "gene_only": 0,
@@ -766,7 +766,7 @@
     },
     "PXD052353": {
       "file": "PXD052353.json",
-      "sha256": "3c2e5664454c5bd7788e0d63ff3233b596ac4302a6a301e0b61844defb70a79a",
+      "sha256": "5accb139af30dac6a7081a2002738cf715396edad206eb5a9ee308e46be9b753",
       "entries": 6524,
       "with_uniprot": 6524,
       "gene_only": 0,
@@ -774,7 +774,7 @@
     },
     "PXD054500": {
       "file": "PXD054500.json",
-      "sha256": "3fc75e2f84663e827f0f084a139b7f3269070b3ebd4a8ed89cf118b1c7d1b982",
+      "sha256": "4c01e9b0158bc8c87db459ea02eb4066dad2d083f19812ed9a645e1c7b3e1bb1",
       "entries": 9301,
       "with_uniprot": 9301,
       "gene_only": 0,
@@ -782,7 +782,7 @@
     },
     "PXD055089": {
       "file": "PXD055089.json",
-      "sha256": "b12f936bd7131cf23f36abe995e0bd7290dcc47c112f61032658d7e72a930534",
+      "sha256": "d81532e3c835d4d4b0b7d0e56d12a238d97a0ca6e5ba33253a7236852e4bcf6b",
       "entries": 1060,
       "with_uniprot": 1060,
       "gene_only": 0,
@@ -790,7 +790,7 @@
     },
     "PXD057700": {
       "file": "PXD057700.json",
-      "sha256": "8de55fc74f19e610901321329ee1fda8a39c9da24f2b52149a61714ae81431e3",
+      "sha256": "ba7c3673b2ca28f8bfda458a3a89c2ee47143d9dabbfb3284fde08f92a1483a3",
       "entries": 7572,
       "with_uniprot": 7572,
       "gene_only": 0,
@@ -798,7 +798,7 @@
     },
     "PXD057703": {
       "file": "PXD057703.json",
-      "sha256": "fee8fd1208e690eac0b96328dc8b14d9ee33d17072a0ca552a31d8650db36258",
+      "sha256": "cb6735562a29c3e12d5173f9e3e8973f49d01ac765125e80d72f35b23bfd3266",
       "entries": 8401,
       "with_uniprot": 8401,
       "gene_only": 0,
@@ -806,7 +806,7 @@
     },
     "PXD058995": {
       "file": "PXD058995.json",
-      "sha256": "7ed8fbeb8cdf62866faea28747c97a28f9848a232cee032299720ffcd26948dd",
+      "sha256": "9d11e2488582b8b2dfb320f02f29f50de041941aaf5f6fdbc96515eea0cdff2a",
       "entries": 5696,
       "with_uniprot": 5696,
       "gene_only": 0,
@@ -814,7 +814,7 @@
     },
     "PXD059755": {
       "file": "PXD059755.json",
-      "sha256": "99f887948b57888e2a03da7af3ff4910be162b90ce62f7dac577febbe6913cfb",
+      "sha256": "ae77cc301485c3525971e1c857ed4ff5831cd0108e8e9c67a552531c4f1f282b",
       "entries": 260,
       "with_uniprot": 260,
       "gene_only": 0,
@@ -822,15 +822,15 @@
     },
     "PXD060290": {
       "file": "PXD060290.json",
-      "sha256": "efa753b5a6ed65ace554cb13dff033bf1ebf81ca48e3df431dd0b8f2bbc8fdc2",
-      "entries": 11596,
-      "with_uniprot": 11561,
-      "gene_only": 35,
+      "sha256": "e19e11f39b9ecb3491254410a1660ccecadca4c2fb070e7ab500c2044a2d3d1f",
+      "entries": 11554,
+      "with_uniprot": 11554,
+      "gene_only": 0,
       "source_rows": 11596
     },
     "PXD066224": {
       "file": "PXD066224.json",
-      "sha256": "2d9529a120e04dc8ef27860ee3487ba1c001a58ecd1e7a06d6701ffe609c6d4e",
+      "sha256": "c5974f160564558ed32148e405c6dcdb9804e649dc7ea412c945c3533c369e8c",
       "entries": 9616,
       "with_uniprot": 9616,
       "gene_only": 0,
@@ -838,39 +838,39 @@
     },
     "PXD006291_A431": {
       "file": "PXD006291_A431.json",
-      "sha256": "a8064cee96c756edf73265405af673ce9e559aba04e14aaf6e75aaca75bf1ec2",
-      "entries": 14347,
+      "sha256": "b1cf97ffa0c4a96712e79355759daba04666d73b043cbd98ec2ad65573966c96",
+      "entries": 14314,
       "with_uniprot": 14314,
-      "gene_only": 33,
+      "gene_only": 0,
       "source_rows": 14659
     },
     "PXD006291_tissue": {
       "file": "PXD006291_tissue.json",
-      "sha256": "cadefc674ad8eaf820c60f8ddfd38302c38029b699fd4f3e1ade6c5c6b10cf8b",
-      "entries": 14470,
-      "with_uniprot": 14446,
-      "gene_only": 24,
+      "sha256": "969a0d3a2cce40978d8b0aa223887c81f9b1a00c93671890611527ae859460cf",
+      "entries": 14445,
+      "with_uniprot": 14445,
+      "gene_only": 0,
       "source_rows": 14692
     },
     "PXD006895_total_lysate": {
       "file": "PXD006895_total_lysate.json",
-      "sha256": "117c72908d069d23be28b1e4bc11b2c879b1d2fd3a968c44104346559fa16905",
-      "entries": 10859,
-      "with_uniprot": 10852,
-      "gene_only": 7,
+      "sha256": "dc1e01e57f9771e0e84f97b25ce13377aeec7424def4ca7faa876e9d6866a313",
+      "entries": 10846,
+      "with_uniprot": 10846,
+      "gene_only": 0,
       "source_rows": 10859
     },
     "PXD006895_treatment": {
       "file": "PXD006895_treatment.json",
-      "sha256": "d1ce0c6c7e3641d9103807b128f02665d24bdf16b93aa344cc8bf64f67d7a61e",
-      "entries": 11132,
-      "with_uniprot": 11122,
-      "gene_only": 10,
+      "sha256": "888fe54fbcd73c81f30634a9335dc34fc4a83fbc7b69e85a4094d60894c85dd3",
+      "entries": 11113,
+      "with_uniprot": 11113,
+      "gene_only": 0,
       "source_rows": 11132
     },
     "PXD017853": {
       "file": "PXD017853.json",
-      "sha256": "ae9f7298f5cd1a5d7250dfce97b23e46dd8ce08ba0606efadbda054b307dc070",
+      "sha256": "a67a663e209a2733d6ddfeba96e80ca4e2c04c90f2bf71d0fb45b7a9afb4b9ba",
       "entries": 3305,
       "with_uniprot": 3305,
       "gene_only": 0,
@@ -878,7 +878,7 @@
     },
     "PXD020586_BLAST": {
       "file": "PXD020586_BLAST.json",
-      "sha256": "c1980196cf871dfc0e44566e77d4c23e469ea74b23cabf6b1679a0bb9cc22d2b",
+      "sha256": "ba7491087fa1508b19264db976598875b18c80195515dd9667e6fa877e3fbbd0",
       "entries": 2934,
       "with_uniprot": 2934,
       "gene_only": 0,
@@ -886,7 +886,7 @@
     },
     "PXD020586_BULK": {
       "file": "PXD020586_BULK.json",
-      "sha256": "db0d11b677440d655ea619ae3b4e37359b31fedf6d7453135841beeaffe2ec8e",
+      "sha256": "44e3ec3f1e793147b50e2ad66c6ac4e321b4921be8d428be138bdd44819ba254",
       "entries": 2813,
       "with_uniprot": 2813,
       "gene_only": 0,
@@ -894,7 +894,7 @@
     },
     "PXD020586_LSC": {
       "file": "PXD020586_LSC.json",
-      "sha256": "d5691af9c8b1c53d2c1e654ba3095a0e124665804ea070d4ba96744cf98315ab",
+      "sha256": "7b470e8542b6e304be3912a735fd26660a5b554fc164ca6d03d6df958a09be12",
       "entries": 2699,
       "with_uniprot": 2699,
       "gene_only": 0,
@@ -902,7 +902,7 @@
     },
     "PXD020586_PROG": {
       "file": "PXD020586_PROG.json",
-      "sha256": "70a13183ef189bb68c11c60b31cebdaeb7ebb958b1e9dcc1cf1826ffdef7e778",
+      "sha256": "7f2d6a7ef41c28b05fb64f150dc6840663c56a8f9d26940d82fcbbee96b2b8df",
       "entries": 2526,
       "with_uniprot": 2526,
       "gene_only": 0,
@@ -910,7 +910,7 @@
     },
     "PXD029216": {
       "file": "PXD029216.json",
-      "sha256": "336ade4414ea4733d69902d40e107e81e2a90469939f9c412ed45a7858c4dda2",
+      "sha256": "5b6833aff0a55d5da8789282234782dd0f67de534628a8f6f1ccdd313b00d737",
       "entries": 7412,
       "with_uniprot": 7412,
       "gene_only": 0,
@@ -918,7 +918,7 @@
     },
     "PXD038437": {
       "file": "PXD038437.json",
-      "sha256": "b902256c738d2cd55ce083a83396455d7c542b043b4821c3bef42f57060d6b3c",
+      "sha256": "3e0a1a6b2990be4a6f3357e0be915d32994d530be17ff9b54478a56fbdc52394",
       "entries": 10125,
       "with_uniprot": 10125,
       "gene_only": 0,
@@ -926,7 +926,7 @@
     },
     "PXD045417_BT": {
       "file": "PXD045417_BT.json",
-      "sha256": "8923cb99155d35ccf33a4a6eee6cc9a178d0d798a4ff92cadaa1994804c23eff",
+      "sha256": "5a7f798a09e27d42d5a542e7e0eed39b2ca17bdaff499ba26f679ee5eef230c1",
       "entries": 7543,
       "with_uniprot": 7543,
       "gene_only": 0,
@@ -934,7 +934,7 @@
     },
     "PXD045417_ES": {
       "file": "PXD045417_ES.json",
-      "sha256": "8f5230ba597bbc49715b0d98a167f72c0823e5ef24de6407f5005aee30a28e1e",
+      "sha256": "86e941b94fa4e722d454d9697521894726d01d6b3d4687aa457ef00a96f0dc88",
       "entries": 3591,
       "with_uniprot": 3591,
       "gene_only": 0,
@@ -942,7 +942,7 @@
     },
     "PXD045417_ET": {
       "file": "PXD045417_ET.json",
-      "sha256": "da91c48bdd2b7aaa424fc18040a195a531ff1f14a9c834ab0a66e3f723b58494",
+      "sha256": "ebc6d6dfd1d57baf7accf285cec948cf3a33a95b2f2a6582ce6f1765b3e6fc39",
       "entries": 7854,
       "with_uniprot": 7854,
       "gene_only": 0,
@@ -950,7 +950,7 @@
     },
     "PXD058689_epithelium": {
       "file": "PXD058689_epithelium.json",
-      "sha256": "ef562d6ecbab00483b7b06c774f06b64987ce5af24185e52738f98eff222919c",
+      "sha256": "1d07f371091e9ad4f9d4e93fbac88480ad9ad93eb7ed941f4a70055effe675b8",
       "entries": 6817,
       "with_uniprot": 6817,
       "gene_only": 0,
@@ -958,7 +958,7 @@
     },
     "PXD058689_stroma": {
       "file": "PXD058689_stroma.json",
-      "sha256": "a6a851149d98baf90a974fe1ffc6055a04c5baffb0ff89c0b62958d16ffa590d",
+      "sha256": "89dba61f4b719e2bebe0fd8fa40a75f9f27f82f0ff2d4e6f86717893e3e2640b",
       "entries": 4684,
       "with_uniprot": 4684,
       "gene_only": 0,

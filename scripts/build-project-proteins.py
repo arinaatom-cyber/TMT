@@ -2,7 +2,7 @@
 """Export paired identifier fields from the committed GitHub project packages.
 
 The source packages, quantitative columns and catalogue counts are read-only.
-Rows with identical Protein IDs and Gene cells share one display entry. No
+Rows with identical Protein IDs and Gene UniProt cells share one display entry. No
 external identifier mapping, isoform collapsing or protein-group expansion occurs.
 """
 from __future__ import annotations
@@ -51,23 +51,27 @@ def read_pairs(archive: Path, pid: str):
         member = names[0]
         unique, rows, blank, invalid = set(), 0, 0, []
         with zipped.open(member) as binary:
-            reader = csv.DictReader(io.TextIOWrapper(binary, encoding="utf-8-sig", newline=""))
-            if not {"Protein IDs", "Gene"}.issubset(reader.fieldnames or []):
-                raise ValueError(f"{pid}: identifier columns missing")
+            reader = csv.reader(io.TextIOWrapper(binary, encoding="utf-8-sig", newline=""))
+            header = next(reader, [])
+            if any(header.count(c) != 1 for c in ("Protein IDs", "Gene UniProt")):
+                raise ValueError(f"{pid}: missing or ambiguous Protein IDs / Gene UniProt columns")
+            ui, gi = header.index("Protein IDs"), header.index("Gene UniProt")
             for row in reader:
+                if not row:
+                    continue
                 rows += 1
-                u, g = normalize_empty(row["Protein IDs"]), normalize_empty(row["Gene"])
-                if not u and not g:
+                u, g = normalize_empty(row[ui]), normalize_empty(row[gi])
+                if not u:
                     blank += 1
                     continue
-                if u and not all(UNIPROT.fullmatch(token) for token in re.split(r"[;|\s]+", u) if token):
+                if not all(UNIPROT.fullmatch(token) for token in re.split(r"[;|\s]+", u)):
                     invalid.append({"row": rows + 1, "Protein IDs": u})
                 unique.add((u, g))
         # Hash the precise CSV bytes for reproducibility, without retaining measurements.
         with zipped.open(member) as binary:
             digest = hashlib.file_digest(binary, "sha256").hexdigest()
-    entries = [{"u": u, "g": g} for u, g in sorted(unique, key=lambda p: (not bool(p[0]), p[0], p[1]))]
-    return entries, {"file": member, "sha256": digest, "source_rows": rows, "empty_identifier_rows": blank}, invalid
+    entries = [{"u": u, "g": g} for u, g in sorted(unique)]
+    return entries, {"file": member, "sha256": digest, "source_rows": rows, "rows_without_uniprot": blank}, invalid
 
 
 def main():
@@ -107,8 +111,8 @@ def main():
         entries, source, errors = read_pairs(archive, pid)
         if errors:
             invalid[pid] = errors[:8]
-        source.update({"repository": "arinaatom-cyber/tmt-projects", "commit": commit, "archive": relative, "archive_blob": tracked[relative], "archive_sha256": archive_sha256.hexdigest(), "id_column": "Protein IDs", "gene_column": "Gene"})
-        payload = {"schema": 1, "project_id": pid, "source": source, "proteins": entries}
+        source.update({"repository": "arinaatom-cyber/tmt-projects", "commit": commit, "archive": relative, "archive_blob": tracked[relative], "archive_sha256": archive_sha256.hexdigest(), "id_column": "Protein IDs", "gene_column": "Gene UniProt"})
+        payload = {"schema": 2, "project_id": pid, "source": source, "proteins": entries}
         encoded = (json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
         payloads[pid] = encoded
         metadata[pid] = {"file": f"{pid}.json", "sha256": hashlib.sha256(encoded).hexdigest(), "entries": len(entries), "with_uniprot": sum(bool(e["u"]) for e in entries), "gene_only": sum(not e["u"] for e in entries), "source_rows": source["source_rows"]}
@@ -116,7 +120,7 @@ def main():
             print(f"Checked {i}/{len(projects)} projects", flush=True)
     if invalid:
         raise ValueError("Non-UniProt values require review: " + json.dumps(invalid, ensure_ascii=True))
-    manifest = {"schema": 1, "source_repository": "arinaatom-cyber/tmt-projects", "source_commit": commit, "policy": "Distinct Protein IDs and Gene cell pairs from Result CSV, without external mapping or group expansion.", "projects": metadata}
+    manifest = {"schema": 2, "source_repository": "arinaatom-cyber/tmt-projects", "source_commit": commit, "policy": "Distinct Protein IDs and Gene UniProt pairs from Result rows with a UniProt ID. No external mapping or group expansion.", "projects": metadata}
     if not args.check_only:
         args.output.mkdir(parents=True, exist_ok=True)
         for pid, encoded in payloads.items():

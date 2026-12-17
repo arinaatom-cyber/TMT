@@ -16,10 +16,11 @@ Biological fluids and organoids are excluded. Full inclusion criteria are given
 in [Methods](METHODS.md).
 
 The collection covers **38 broad anatomical classes**, comprising **31 named
-organs and seven broader structures**. Website and archive navigation uses
-**69 categories** with **227 project-category memberships**. Navigation categories
-include anatomical sites, tissues and cell models; they are not separate organs.
-A project may belong to several categories.
+organs and seven broader structures**. The interactive map links the 120 projects
+to **69 categories** through **228 project-category memberships**. These
+categories include anatomical sites, tissues and cell models. A project can
+appear in several categories. Category membership does not specify where
+a specimen was collected.
 
 ## Using the atlas
 
@@ -33,9 +34,20 @@ from the selected organ. Participants and samples may overlap across projects;
 summed donor counts do not represent a deduplicated cohort. Donor totals have
 not been independently verified.
 
-Protein coverage combines identifiers from complete project matrices.
-It does not establish a sample-filtered organ proteome or quantification
-of every listed protein in every sample.
+## Protein search
+
+Open **UniProt IDs and gene names** on a project card to search by accession
+or gene name. The two columns correspond to `Protein IDs` and `Gene UniProt`
+in the same row of the project Result table. The list retains isoform suffixes
+and combines identical pairs. Rows without a UniProt ID are excluded. A missing
+gene name is shown as *Not reported*. Search ignores case and lists exact
+matches before partial matches.
+
+Select **Load protein coverage** to search a category. Category totals and
+comparisons count each UniProt base accession once, irrespective of isoform
+or the number of contributing projects. They include the complete matrices of
+all associated projects. Project filters do not restrict coverage to particular
+samples or tissues. An accession need not have a quantitative value in every sample.
 
 ## Data access
 

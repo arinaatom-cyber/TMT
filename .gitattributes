@@ -1,2 +1,4 @@
 data/project-anatomy.json -text
 data/project-proteins/*.json text eol=lf
+data/organ-proteome.json text eol=lf
+data/organ-proteome.json.gz -text
